@@ -6,11 +6,11 @@
 
 <p align="center">
   <a href="https://clare-nie.github.io/Memory-for-Continual-and-Experiential-Intelligence/"><img src="https://img.shields.io/badge/Project%20Page-Live-1E3A8A?style=flat-square" alt="Project Page"></a>
-  <img src="https://img.shields.io/badge/Survey%20Chapters-36%20Chapters-9A3412?style=flat-square" alt="36 Chapters">
+  <img src="https://img.shields.io/badge/Research%20Modules-10%20Pillars-9A3412?style=flat-square" alt="10 Research Modules">
   <img src="https://img.shields.io/badge/Coverage-2022–2026-4338CA?style=flat-square" alt="Coverage 2022-2026">
 </p>
 
-> A comprehensive, structured survey and frontier index for **Memory for Continual and Experiential Intelligence** — organized across **36 research chapters** into foundational architectures, parametric & native memory, personalized memory, multimodal & streaming memory, retrieval & latent RAG, continual learning, VLA & embodied control, world models, and evaluation benchmarks.
+> A curated paper list and frontier index for **Memory for Continual and Experiential Intelligence** — organizing how intelligent systems compress historical context and past experience for faster, better execution of future tasks.
 
 [Project Page](https://clare-nie.github.io/Memory-for-Continual-and-Experiential-Intelligence/)
 
@@ -18,22 +18,27 @@
 
 ## 📖 Overview
 
-Static language and multimodal models optimize for isolated, single-turn tasks. Achieving **continual and experiential intelligence** requires models and agents to accumulate, compress, consolidate, retrieve, and selectively forget experience across long horizons—without catastrophic forgetting, unbounded KV-cache explosion, or brittle prompt engineering.
+**What is this repository?**  
+**Memory for Continual and Experiential Intelligence** is a structured, continually updated research index tracking papers, model architectures, production systems, and evaluation benchmarks from 2022 to 2026 across LLMs, MLLMs, autonomous agents, embodied VLA, and world models.
 
-Synthesized from **36 systematic survey chapters**, this repository organizes memory research into modular domains:
+**Core Perspective: Memory as Historical Context Compression**  
+At its essence, **memory is the compression of historical context and experience in order to solve future tasks faster and better**. Static models either discard past interactions or re-read raw histories at prohibitive KV-cache and latency cost. True experiential memory distills noisy trajectories, observations, user preferences, and environment dynamics into compact, reusable structures—whether external graphs, sparse KV banks, latent states, or model weights—so future reasoning, adaptation, and control become both more efficient and more capable.
 
-| Module | Core Question | Source Chapters |
-| :--- | :--- | :--- |
-| **Foundations & Surveys** | What separates true experiential memory from an external memo, and why is memory modular & separable? | Ch. 1, 17, 18, 30, 34 |
-| **Foundational Memory Architectures** | How do agentic OS, separable context/KV systems, and production infra store, compress, and manage memory? | Ch. 1, 14, 20, 33, 34 |
-| **Parametric & Native Memory** | How can memory be internalized into test-time states, neural weights, and scalable latent representations? | Ch. 6, 9, 12, 18, 24, 31, 36 |
-| **Personalized Memory & Alignment** | How do models remember user-specific visual concepts, evolving preferences, and personas? | Ch. 2, 4, 7, 8 |
-| **Multimodal & Streaming Memory** | How do lifelong agents process continuous audiovisual streams and interact in real-time full-duplex? | Ch. 3, 21, 27, 35 |
-| **Memory Retrieval & Latent RAG** | How does retrieval evolve from flat chunks to graphs, latent vectors, and omni-modal embeddings? | Ch. 10, 11, 17, 19 |
-| **Memory for Continual Learning** | How can agents self-evolve memory contents, skills, and architectures over continual task streams? | Ch. 18, 30, 32 |
-| **Memory for VLA & Embodied AI** | How do robots combine perceptual-cognitive history and world-action imagination for long-horizon control? | Ch. 15, 16, 22, 26 |
-| **Memory for World Models** | How does memory shift from backward recall to forward spatial, physical, and latent world simulation? | Ch. 13, 22, 23, 25, 28, 29 |
-| **Benchmarks & Evaluation** | How do we measure long-horizon retention, forgetting, continual adaptation, and multimodal grounding? | Ch. 4, 5, 15, 30, 32 |
+**What does this repository include?**  
+The catalog is organized into ten interconnected research modules:
+
+| Module | What It Covers |
+| :--- | :--- |
+| **Surveys & Theoretical Foundations** | Foundational surveys, taxonomies, and theoretical critiques distinguishing static external memos from true experiential memory. |
+| **Foundational Memory Architectures** | Agent memory OS and paging, separable KV and sparse attention infrastructure (Engram, DSA, YOCO), and production memory systems. |
+| **Parametric & Native Memory** | Internalizing compressed history into test-time states (TTT, Titans), neural weights, native memory banks (MemOnce, MemoryLLM), and multi-agent latent memory. |
+| **Personalized Memory & Alignment** | User-specific visual concept memory, camera-roll and egocentric assistants, evolving core memory trees, and dynamic preference alignment. |
+| **Multimodal & Streaming Memory** | Continuous audiovisual memory, long-video reasoning agents, and full-duplex streaming models for real-time interaction. |
+| **Memory Retrieval & Latent RAG** | Structured GraphRAG substrates, hippo-inspired associative retrieval, evolvable latent RAG, and omni-modal embedding retrieval. |
+| **Memory for Continual Learning** | Self-evolving memory contents, learnable memory skills, runtime experiential RL, and continual adaptation without catastrophic forgetting. |
+| **Memory for VLA & Embodied AI** | Perceptual-cognitive robotic history, multi-scale embodied memory, and world-action policy models for long-horizon control. |
+| **Memory for World Models** | Spatial 3D memory, interactive video rollouts, JEPA representation prediction, and unified understanding–generation–action models. |
+| **Benchmarks & Evaluation** | Benchmarks for long-horizon recall, selective forgetting, continual task streams, personalized alignment, and embodied memory. |
 
 ## 📑 Table of Contents
 

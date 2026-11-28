@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Memory for Continual and Experiential Intelligence</title>
-  <meta name="description" content="A comprehensive research index and 36-chapter survey covering foundational memory architectures, parametric memory, personalization, multimodal agents, latent RAG, continual learning, VLA, and world models.">
+  <meta name="description" content="A curated research index for Memory for Continual and Experiential Intelligence — organizing how models compress historical context for faster, better execution of future tasks.">
   <meta property="og:title" content="Memory for Continual and Experiential Intelligence">
-  <meta property="og:description" content="Curated research index spanning 36 chapters across foundational, parametric, personalized, multimodal, continual learning, VLA, and world model memory.">
+  <meta property="og:description" content="Curated research index exploring memory as historical context compression across foundational architectures, parametric memory, personalization, multimodal streaming, continual learning, VLA, and world models.">
   <meta property="og:type" content="website">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -84,13 +84,13 @@
     <!-- Hero Section -->
     <section id="overview" class="max-w-6xl mx-auto px-6 pt-14 pb-12 border-b border-hairline">
       <p class="text-xs font-medium tracking-widest uppercase text-stoneMuted mb-4">
-        Survey &amp; Frontier Index · 36 Research Chapters
+        Curated Research Index · 2022–2026
       </p>
       <h1 class="font-serif text-4xl sm:text-5xl lg:text-[3.5rem] font-semibold tracking-tight text-ink leading-[1.1] max-w-4xl headline-balance mb-6">
         Memory for Continual and Experiential Intelligence
       </h1>
       <p class="text-base sm:text-lg text-stoneMuted max-w-3xl leading-relaxed mb-10">
-        Static language and multimodal models optimize for isolated tasks. Achieving continual and experiential intelligence requires systems that accumulate, compress, consolidate, retrieve, and forget experience across long horizons—bridging foundational architectures, parametric states, personalization, multimodal streaming, continual learning, embodied VLA, and world models.
+        At its core, memory is the compression of historical context and experience for faster, better execution of future tasks. This repository curates frontier papers, system architectures, and benchmarks across ten modules—spanning foundational memory infra, parametric &amp; native memory, personalization, multimodal streaming, latent RAG, continual learning, embodied VLA, world models, and evaluation.
       </p>
 
       <!-- Full-width 4-column Tabular KPI Strip -->
@@ -104,8 +104,8 @@
           <div class="text-xs font-medium text-stoneMuted mt-1">Core Research Modules</div>
         </div>
         <div class="px-6 py-5">
-          <div class="font-mono text-3xl font-medium text-ink tabular-nums">36</div>
-          <div class="text-xs font-medium text-stoneMuted mt-1">Survey Chapters Synthesized</div>
+          <div class="font-mono text-3xl font-medium text-ink tabular-nums" id="stat-repos">--</div>
+          <div class="text-xs font-medium text-stoneMuted mt-1">Open-Source Repositories</div>
         </div>
         <div class="px-6 py-5">
           <div class="font-mono text-3xl font-medium text-ink tabular-nums" id="stat-years">2022–2026</div>
@@ -199,72 +199,72 @@
     const MODULE_META = [
       {
         id: 'Foundations',
+        code: 'MODULE 01',
         label: 'Foundations',
         title: '01. Surveys & Theoretical Foundations',
-        chapters: 'Ch. 1, 17, 18, 30, 34',
         summary: 'Core surveys, modular memory position papers, and critiques separating external memos from true experiential memory.'
       },
       {
         id: 'Architecture',
+        code: 'MODULE 02',
         label: 'Base Architectures',
         title: '02. Foundational Memory Architectures',
-        chapters: 'Ch. 1, 14, 20, 33, 34',
         summary: 'Agent OS paging, hierarchical memory stores, separable KV/lookup systems, and production context infrastructure.'
       },
       {
         id: 'Parametric',
+        code: 'MODULE 03',
         label: 'Parametric Memory',
         title: '03. Parametric & Native Memory',
-        chapters: 'Ch. 6, 9, 12, 18, 24, 31, 36',
         summary: 'Test-time memory, expressive hidden states, MemOnce, neural weights, and multi-agent latent memory.'
       },
       {
         id: 'Personalization',
+        code: 'MODULE 04',
         label: 'Personalized Memory',
         title: '04. Personalized Memory & Alignment',
-        chapters: 'Ch. 2, 4, 7, 8',
         summary: 'User-specific visual concepts, camera-roll & egocentric memory, core memory trees, and preference alignment.'
       },
       {
         id: 'Multimodal',
+        code: 'MODULE 05',
         label: 'Multimodal Memory',
         title: '05. Multimodal & Streaming Memory',
-        chapters: 'Ch. 3, 21, 27, 35',
         summary: 'Audiovisual lifelong agents, long-video reasoning, reflexive memory, and full-duplex streaming models.'
       },
       {
         id: 'Retrieval',
+        code: 'MODULE 06',
         label: 'Retrieval & RAG',
         title: '06. Memory Retrieval & Latent RAG',
-        chapters: 'Ch. 10, 11, 17, 19',
         summary: 'GraphRAG substrates, HippoRAG 2, evolvable latent representations, and omni-modal embedding retrieval.'
       },
       {
         id: 'Continual',
+        code: 'MODULE 07',
         label: 'Continual Learning',
         title: '07. Memory for Continual Learning',
-        chapters: 'Ch. 18, 30, 32',
         summary: 'Self-evolving memory content, learnable memory skills, runtime episodic RL, and meta-evolved architectures.'
       },
       {
         id: 'VLA',
+        code: 'MODULE 08',
         label: 'Memory for VLA',
         title: '08. Memory for VLA & Embodied AI',
-        chapters: 'Ch. 15, 16, 22, 26',
         summary: 'Perceptual-cognitive robotic memory, multi-scale embodied memory, and world-action policy models.'
       },
       {
         id: 'World',
+        code: 'MODULE 09',
         label: 'World Models',
         title: '09. Memory for World Models',
-        chapters: 'Ch. 13, 22, 23, 25, 28, 29',
         summary: 'Spatial 3D memory, interactive video rollouts, JEPA representation prediction, and unified world learners.'
       },
       {
         id: 'Evaluation',
+        code: 'MODULE 10',
         label: 'Evaluation',
         title: '10. Benchmarks & Evaluation',
-        chapters: 'Ch. 4, 5, 15, 30, 32',
         summary: 'Benchmarks testing long-horizon recall, selective forgetting, continual task streams, and embodied control.'
       }
     ];
@@ -357,6 +357,7 @@
       }
 
       document.getElementById('stat-papers').textContent = allPapers.length;
+      document.getElementById('stat-repos').textContent = allPapers.filter(p => Boolean(p.github)).length;
       const years = allPapers.map(p => parseInt(p.year, 10)).filter(y => !isNaN(y));
       if (years.length > 0) {
         document.getElementById('stat-years').textContent = `${Math.min(...years)}–${Math.max(...years)}`;
@@ -383,7 +384,7 @@
         }`;
         btn.innerHTML = `
           <div class="flex items-baseline justify-between gap-2 mb-2">
-            <span class="text-xs font-mono text-stoneMuted">${mod.chapters}</span>
+            <span class="text-xs font-mono text-stoneMuted">${mod.code}</span>
             <span class="text-xs font-mono text-lapis tabular-nums">${count} entries</span>
           </div>
           <h3 class="font-serif text-lg font-semibold text-ink mb-2">${mod.title}</h3>
