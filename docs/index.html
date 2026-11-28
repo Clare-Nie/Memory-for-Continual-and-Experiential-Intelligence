@@ -86,7 +86,6 @@
         <a href="#overview" class="hover:text-ink hover:underline underline-offset-4 transition-colors whitespace-nowrap">Overview</a>
         <a href="#architecture" class="hover:text-ink hover:underline underline-offset-4 transition-colors whitespace-nowrap">Architecture</a>
         <a href="#literature" class="hover:text-ink hover:underline underline-offset-4 transition-colors whitespace-nowrap">Literature</a>
-        <a href="#citation" class="hover:text-ink hover:underline underline-offset-4 transition-colors whitespace-nowrap">Citation</a>
       </nav>
 
       <div class="flex items-center shrink-0">
@@ -136,72 +135,106 @@
         </div>
       </div>
 
-      <!-- Animated Interactive Architecture Flow Diagram -->
-      <div class="bg-white border border-hairline rounded-lg p-5 shadow-sm">
-        <div class="flex items-center justify-between mb-4">
+      <!-- 4-Stage Memory Lifecycle Diagram (Side-by-Side 4 Parts) -->
+      <div class="bg-white border border-hairline rounded-lg p-6 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4 pb-3 border-b border-hairline">
           <div class="flex items-center gap-2">
-            <span class="w-2 h-2 rounded-full bg-forest animate-ping"></span>
-            <span class="text-xs font-mono font-semibold uppercase tracking-wider text-stoneMuted">System Pipeline · Click Part to Filter</span>
+            <span class="w-2.5 h-2.5 rounded-full bg-lapis pulse-glow"></span>
+            <span class="text-xs font-mono font-bold uppercase tracking-wider text-ink">The 4-Stage Memory Lifecycle · 记忆四大核心阶段</span>
           </div>
-          <span class="text-xs text-stoneMuted font-mono">Interactive Flow</span>
+          <span class="text-xs text-stoneMuted font-mono">Continuous Context Compression for Future Tasks</span>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 relative">
-          <!-- Flow Part 1 -->
-          <button type="button" onclick="selectPart('Part1')" class="text-left p-4 rounded-md border border-lapis/30 bg-blue-50/30 hover:border-lapis hover:bg-blue-50/60 transition-all group">
-            <div class="flex items-center justify-between mb-2">
-              <span class="text-[11px] font-mono font-bold text-lapis">PART I · 通用记忆</span>
-              <span class="text-xs font-mono text-lapis/80" id="part1-count">-- entries</span>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 relative">
+          <!-- Stage 1: 构建 Construction -->
+          <div class="p-4 rounded-md border border-lapis/30 bg-blue-50/25 hover:bg-blue-50/50 transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <span class="px-2 py-0.5 rounded text-[10px] font-mono font-bold bg-lapis/10 text-lapis">STAGE 01</span>
+                <span class="text-[11px] font-mono text-stoneMuted">Context Filter</span>
+              </div>
+              <h3 class="font-serif text-base font-semibold text-ink">01 · 构建 Construction</h3>
+              <p class="text-xs font-medium text-lapis mt-0.5 mb-2">压缩与编码历史上下文</p>
+              <ul class="text-xs text-stoneMuted space-y-1.5 leading-relaxed">
+                <li class="flex items-start gap-1.5"><span class="text-lapis">•</span><span>交互日志与音视频流去噪过滤</span></li>
+                <li class="flex items-start gap-1.5"><span class="text-lapis">•</span><span>多模态分块与概念表征提取</span></li>
+                <li class="flex items-start gap-1.5"><span class="text-lapis">•</span><span>瞬时情景经验的高效初捕获</span></li>
+              </ul>
             </div>
-            <h3 class="font-serif text-base font-semibold text-ink group-hover:text-lapis transition-colors">General Memory Systems</h3>
-            <p class="text-xs text-stoneMuted mt-1">Architectures, Parametric &amp; Native, Multimodal, Latent RAG &amp; Personalization.</p>
-            <div class="mt-3 flex items-center gap-1.5 text-[11px] font-medium text-lapis">
-              <span>Filter Part I</span>
-              <span class="group-hover:translate-x-1 transition-transform">→</span>
+            <div class="mt-3 pt-2 border-t border-lapis/10 text-[10px] font-mono text-stoneMuted flex items-center justify-between">
+              <span>Raw Context ➔ Memory</span>
+              <span class="text-lapis font-bold">Compress</span>
             </div>
-          </button>
+          </div>
 
-          <!-- Flow Part 2 -->
-          <button type="button" onclick="selectPart('Part2')" class="text-left p-4 rounded-md border border-forest/30 bg-teal-50/30 hover:border-forest hover:bg-teal-50/60 transition-all group">
-            <div class="flex items-center justify-between mb-2">
-              <span class="text-[11px] font-mono font-bold text-forest">PART II · 下游任务</span>
-              <span class="text-xs font-mono text-forest/80" id="part2-count">-- entries</span>
+          <!-- Stage 2: 巩固 Consolidation -->
+          <div class="p-4 rounded-md border border-forest/30 bg-teal-50/25 hover:bg-teal-50/50 transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <span class="px-2 py-0.5 rounded text-[10px] font-mono font-bold bg-forest/10 text-forest">STAGE 02</span>
+                <span class="text-[11px] font-mono text-stoneMuted">Knowledge Store</span>
+              </div>
+              <h3 class="font-serif text-base font-semibold text-ink">02 · 巩固 Consolidation</h3>
+              <p class="text-xs font-medium text-forest mt-0.5 mb-2">结构化组织与多级内化</p>
+              <ul class="text-xs text-stoneMuted space-y-1.5 leading-relaxed">
+                <li class="flex items-start gap-1.5"><span class="text-forest">•</span><span>记忆知识图谱与分层 OS 调度</span></li>
+                <li class="flex items-start gap-1.5"><span class="text-forest">•</span><span>隐式状态与测试时记忆 (TTT)</span></li>
+                <li class="flex items-start gap-1.5"><span class="text-forest">•</span><span>原生持久记忆库与模型参数内化</span></li>
+              </ul>
             </div>
-            <h3 class="font-serif text-base font-semibold text-ink group-hover:text-forest transition-colors">Downstream Intelligence</h3>
-            <p class="text-xs text-stoneMuted mt-1">Continual Learning, Embodied VLA Robotics &amp; Interactive World Simulation.</p>
-            <div class="mt-3 flex items-center gap-1.5 text-[11px] font-medium text-forest">
-              <span>Filter Part II</span>
-              <span class="group-hover:translate-x-1 transition-transform">→</span>
+            <div class="mt-3 pt-2 border-t border-forest/10 text-[10px] font-mono text-stoneMuted flex items-center justify-between">
+              <span>Ephemeral ➔ Long-Term</span>
+              <span class="text-forest font-bold">Consolidate</span>
             </div>
-          </button>
+          </div>
 
-          <!-- Flow Part 3 -->
-          <button type="button" onclick="selectPart('Part3')" class="text-left p-4 rounded-md border border-terracotta/30 bg-orange-50/30 hover:border-terracotta hover:bg-orange-50/60 transition-all group">
-            <div class="flex items-center justify-between mb-2">
-              <span class="text-[11px] font-mono font-bold text-terracotta">PART III · 综述与评测</span>
-              <span class="text-xs font-mono text-terracotta/80" id="part3-count">-- entries</span>
+          <!-- Stage 3: 使用 Utilization -->
+          <div class="p-4 rounded-md border border-terracotta/30 bg-orange-50/25 hover:bg-orange-50/50 transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <span class="px-2 py-0.5 rounded text-[10px] font-mono font-bold bg-terracotta/10 text-terracotta">STAGE 03</span>
+                <span class="text-[11px] font-mono text-stoneMuted">Action &amp; Policy</span>
+              </div>
+              <h3 class="font-serif text-base font-semibold text-ink">03 · 使用 Utilization</h3>
+              <p class="text-xs font-medium text-terracotta mt-0.5 mb-2">加速并高质量执行未来任务</p>
+              <ul class="text-xs text-stoneMuted space-y-1.5 leading-relaxed">
+                <li class="flex items-start gap-1.5"><span class="text-terracotta">•</span><span>关联图检索与隐式 Latent RAG</span></li>
+                <li class="flex items-start gap-1.5"><span class="text-terracotta">•</span><span>用户个性化偏好引导与对齐</span></li>
+                <li class="flex items-start gap-1.5"><span class="text-terracotta">•</span><span>具身 VLA 控制与世界模型推演</span></li>
+              </ul>
             </div>
-            <h3 class="font-serif text-base font-semibold text-ink group-hover:text-terracotta transition-colors">Surveys &amp; Benchmarks</h3>
-            <p class="text-xs text-stoneMuted mt-1">Foundational Surveys, Taxonomies, Long-Horizon Retention &amp; Policy Control.</p>
-            <div class="mt-3 flex items-center gap-1.5 text-[11px] font-medium text-terracotta">
-              <span>Filter Part III</span>
-              <span class="group-hover:translate-x-1 transition-transform">→</span>
+            <div class="mt-3 pt-2 border-t border-terracotta/10 text-[10px] font-mono text-stoneMuted flex items-center justify-between">
+              <span>Experience ➔ Execution</span>
+              <span class="text-terracotta font-bold">Accelerate</span>
             </div>
-          </button>
+          </div>
+
+          <!-- Stage 4: 更新 Updating -->
+          <div class="p-4 rounded-md border border-indigo-200 bg-indigo-50/25 hover:bg-indigo-50/50 transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <span class="px-2 py-0.5 rounded text-[10px] font-mono font-bold bg-indigo-100 text-indigo-700">STAGE 04</span>
+                <span class="text-[11px] font-mono text-stoneMuted">Self-Evolution</span>
+              </div>
+              <h3 class="font-serif text-base font-semibold text-ink">04 · 更新 Updating</h3>
+              <p class="text-xs font-medium text-indigo-700 mt-0.5 mb-2">经验自进化与动态选择性遗忘</p>
+              <ul class="text-xs text-stoneMuted space-y-1.5 leading-relaxed">
+                <li class="flex items-start gap-1.5"><span class="text-indigo-600">•</span><span>记忆冲突消解与长程时效修正</span></li>
+                <li class="flex items-start gap-1.5"><span class="text-indigo-600">•</span><span>记忆技能自进化 (Meta-RL)</span></li>
+                <li class="flex items-start gap-1.5"><span class="text-indigo-600">•</span><span>陈旧知识剪枝防灾难性遗忘</span></li>
+              </ul>
+            </div>
+            <div class="mt-3 pt-2 border-t border-indigo-100 text-[10px] font-mono text-stoneMuted flex items-center justify-between">
+              <span>Feedback ➔ Adaptation</span>
+              <span class="text-indigo-700 font-bold">Evolve</span>
+            </div>
+          </div>
         </div>
 
-        <!-- 4-Stage Lifecycle Strip inside Diagram -->
+        <!-- Closed Loop Indicator -->
         <div class="mt-4 pt-3 border-t border-hairline flex flex-wrap items-center justify-between text-xs text-stoneMuted">
-          <span class="font-mono font-medium">Memory Lifecycle:</span>
-          <div class="flex items-center gap-3">
-            <span class="font-medium text-ink">01 Compress</span>
-            <span class="text-stoneMuted/50">→</span>
-            <span class="font-medium text-ink">02 Consolidate</span>
-            <span class="text-stoneMuted/50">→</span>
-            <span class="font-medium text-ink">03 Utilize</span>
-            <span class="text-stoneMuted/50">→</span>
-            <span class="font-medium text-ink">04 Update</span>
-          </div>
+          <span class="font-mono text-ink font-medium">Closed-Loop Evolution: 构建 ➔ 巩固 ➔ 使用 ➔ 更新 ➔ 持续进化</span>
+          <a href="#literature" class="font-mono font-medium text-lapis hover:underline">Explore 230+ Research Literature ↓</a>
         </div>
       </div>
     </section>
@@ -247,7 +280,7 @@
     </section>
 
     <!-- Literature Catalog -->
-    <section id="literature" class="scroll-mt-20 max-w-6xl mx-auto px-6 py-12 border-b border-hairline">
+    <section id="literature" class="scroll-mt-20 max-w-6xl mx-auto px-6 py-12">
       <div class="flex flex-col gap-6 mb-8">
         <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
           <div>
@@ -280,25 +313,6 @@
         <div class="py-12 text-sm text-stoneMuted">Loading papers from README.md...</div>
       </div>
     </section>
-
-    <!-- Citation -->
-    <section id="citation" class="scroll-mt-20 max-w-6xl mx-auto px-6 py-12">
-      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-4">
-        <div>
-          <h2 class="font-serif text-2xl font-semibold text-ink tracking-tight">Citation</h2>
-          <p class="text-sm text-stoneMuted mt-1">Reference this index in your research.</p>
-        </div>
-        <button id="copyBibBtn" type="button" class="px-4 py-2 text-xs font-semibold border border-hairline bg-white text-ink rounded-md hover:border-ink transition-colors whitespace-nowrap">
-          Copy BibTeX
-        </button>
-      </div>
-      <pre id="bibtexBlock" class="p-5 bg-white border border-hairline rounded-md font-mono text-xs text-ink overflow-x-auto leading-relaxed">@misc{nie2026memoryintelligence,
-  title  = {Memory for Continual and Experiential Intelligence: A Comprehensive Survey and Frontier Index},
-  author = {Chang Nie},
-  year   = {2026},
-  url    = {https://github.com/Clare-Nie/Memory-for-Continual-and-Experiential-Intelligence}
-}</pre>
-    </section>
   </main>
 
   <footer class="border-t border-hairline bg-limestone/40">
@@ -316,7 +330,7 @@
     const PARTS = [
       { id: 'All', label: 'All Literature', badge: 'All' },
       { id: 'Part1', label: 'Part I · General Memory', badge: '通用记忆', moduleIds: ['Architecture', 'Parametric', 'Personalization', 'Multimodal', 'Retrieval'] },
-      { id: 'Part2', label: 'Part II · Downstream Tasks', badge: '下游任务', moduleIds: ['Continual', 'VLA', 'World'] },
+      { id: 'Part2', label: 'Part II · Downstream Tasks', badge: '下游任务', moduleIds: ['Continual', 'World', 'VLA'] },
       { id: 'Part3', label: 'Part III · Surveys & Benchmarks', badge: '综述与评测', moduleIds: ['Foundations', 'Evaluation'] }
     ];
 
@@ -330,8 +344,8 @@
 
       // Part II
       { id: 'Continual', part: 'Part2', label: 'Continual Learning', title: 'Continual Learning', summary: 'Self-evolving memory skills, runtime episodic RL, and adaptation without catastrophic forgetting.' },
-      { id: 'VLA', part: 'Part2', label: 'Embodied VLA', title: 'Embodied VLA & Robotics', summary: 'Perceptual-cognitive history, multi-scale embodied memory, and world-action policy learning.' },
       { id: 'World', part: 'Part2', label: 'World Models', title: 'World Models & Simulation', summary: 'Spatial 3D memory, interactive video rollouts, JEPA latent prediction, and unified world models.' },
+      { id: 'VLA', part: 'Part2', label: 'Embodied VLA', title: 'Embodied VLA & Robotics', summary: 'Perceptual-cognitive history, multi-scale embodied memory, and world-action policy learning.' },
 
       // Part III
       { id: 'Foundations', part: 'Part3', label: 'Surveys', title: 'Surveys & Foundations', summary: 'System surveys, taxonomies, and critiques separating external memos from true experiential memory.' },
@@ -433,13 +447,16 @@
         document.getElementById('stat-years').textContent = `${Math.min(...years)}–${Math.max(...years)}`;
       }
 
-      // Update Part counts on interactive diagram
+      // Update Part counts on interactive diagram if present
       const p1Count = allPapers.filter(p => PARTS[1].moduleIds.includes(p.module)).length;
       const p2Count = allPapers.filter(p => PARTS[2].moduleIds.includes(p.module)).length;
       const p3Count = allPapers.filter(p => PARTS[3].moduleIds.includes(p.module)).length;
-      document.getElementById('part1-count').textContent = `${p1Count} entries`;
-      document.getElementById('part2-count').textContent = `${p2Count} entries`;
-      document.getElementById('part3-count').textContent = `${p3Count} entries`;
+      const el1 = document.getElementById('part1-count');
+      if (el1) el1.textContent = `${p1Count} entries`;
+      const el2 = document.getElementById('part2-count');
+      if (el2) el2.textContent = `${p2Count} entries`;
+      const el3 = document.getElementById('part3-count');
+      if (el3) el3.textContent = `${p3Count} entries`;
     }
 
     function renderArchitectureCards() {
@@ -678,18 +695,6 @@
       renderPapers();
       document.getElementById('literature').scrollIntoView({ behavior: 'smooth' });
     });
-    document.getElementById('copyBibBtn').addEventListener('click', async () => {
-      const text = document.getElementById('bibtexBlock').textContent;
-      const btn = document.getElementById('copyBibBtn');
-      try {
-        await navigator.clipboard.writeText(text);
-        btn.textContent = 'Copied';
-        setTimeout(() => { btn.textContent = 'Copy BibTeX'; }, 1800);
-      } catch {
-        btn.textContent = 'Copy Failed';
-      }
-    });
-
     init();
   </script>
 </body>

@@ -16,44 +16,33 @@
 
 ## 📖 Overview
 
-> **Memory is the compression of historical context and past experience for faster, better execution of future tasks.**
+> **记忆的本质是将历史上下文与经验进行压缩，以便更快、更好地完成未来任务。**
+> 
+> 一个完整的智能体记忆系统通常涵盖四大核心阶段：**构建 (Construction)、巩固 (Consolidation)、使用 (Utilization) 与更新 (Updating)**。
 
-```text
- ┌────────────────────────────────────────────────────────────────────────┐
- │        Raw Historical Context (Interaction Logs, Videos, Actions)      │
- └───────────────────────────────────┬────────────────────────────────────┘
-                                     │ 01 Construct (Filter & Compress)
-                                     ▼
- ┌────────────────────────────────────────────────────────────────────────┐
- │                   PART I: GENERAL MEMORY SYSTEMS                       │
- │  • System Architectures       • Parametric & Native                    │
- │  • Personalized Memory        • Multimodal & Streaming                 │
- │  • Retrieval & Latent RAG                                              │
- └───────────────────┬────────────────────────────────┬───────────────────┘
-                     │ 02 Consolidate                 │ 03 Utilize & Retrieve
-                     ▼                                ▼
- ┌────────────────────────────────────────────────────────────────────────┐
- │                PART II: DOWNSTREAM TASKS & EMBODIMENT                  │
- │  • Continual Learning   • Embodied VLA   • World Models                │
- └───────────────────────────────────┬────────────────────────────────────┘
-                                     │ 04 Evaluate & Synthesize
-                                     ▼
- ┌────────────────────────────────────────────────────────────────────────┐
- │             PART III: SURVEYS, BENCHMARKS & EVALUATION                 │
- │  • Surveys & Foundations      • Long-Horizon Recall & Retention        │
- │  • Selective Forgetting       • Embodied Policy Evaluation             │
- └────────────────────────────────────────────────────────────────────────┘
-```
+<p align="center">
+  <img src="./assets/memory_lifecycle.svg" alt="The 4-Stage Memory Lifecycle: Construction, Consolidation, Utilization, Updating" width="960">
+</p>
 
 ---
 
 ## 📑 Table of Contents
 
-| Part | Research Modules | Focus |
-| :--- | :--- | :--- |
-| **🏛️ Part I: General Memory**<br>*(通用记忆)* | • [System Architectures](#system-architectures)<br>• [Parametric & Native Memory](#parametric-native-memory)<br>• [Personalized Memory](#personalized-memory)<br>• [Multimodal & Streaming](#multimodal-streaming)<br>• [Retrieval & Latent RAG](#retrieval-latent-rag) | Internalizing, compressing, and structuring experience into scalable memory representations. |
-| **🚀 Part II: Downstream Tasks**<br>*(下游任务与具身)* | • [Continual Learning](#continual-learning)<br>• [Embodied VLA & Robotics](#embodied-vla-robotics)<br>• [World Models & Simulation](#world-models-simulation) | Applying consolidated experience to lifelong adaptation, robot control, and world imagination. |
-| **📊 Part III: Surveys & Benchmarks**<br>*(综述与评测基准)* | • [Surveys & Foundations](#surveys-foundations)<br>• [Benchmarks & Evaluation](#benchmarks-evaluation) | System surveys, taxonomies, retention tests, forgetting benchmarks, and task evaluation. |
+### 🏛️ Part I: General Memory Systems (通用记忆)
+- [System Architectures](#system-architectures)
+- [Parametric & Native Memory](#parametric-native-memory)
+- [Personalized Memory](#personalized-memory)
+- [Multimodal & Streaming](#multimodal-streaming)
+- [Retrieval & Latent RAG](#retrieval-latent-rag)
+
+### 🚀 Part II: Downstream Tasks & Embodiment (下游与具身任务)
+- [Continual Learning](#continual-learning)
+- [World Models & Simulation](#world-models-simulation)
+- [Embodied VLA & Robotics](#embodied-vla-robotics)
+
+### 📊 Part III: Surveys, Benchmarks & Evaluation (综述与评测基准)
+- [Surveys & Foundations](#surveys-foundations)
+- [Benchmarks & Evaluation](#benchmarks-evaluation)
 
 <br>
 
@@ -331,40 +320,6 @@
 
 ---
 
-## 🤖 Embodied VLA & Robotics
-
-> Equipping robots and Vision-Language-Action (VLA) models with perceptual-cognitive history, multi-scale embodied memory, and world-action imagination.
-
-### Embodied VLA Memory
-
-| Date | Paper Title | Venue | Publication | GitHub / Stars |
-| :--- | :--- | :--- | :--- | :--- |
-| 2026.06 | Qwen-RobotWorld Technical Report: Unifying Embodied World Modeling through Language-Conditioned Video Generation | Qwen Team | arXiv | - |
-| 2026.06 | Qwen-RobotManip Technical Report: Alignment Unlocks Scale for Robotic Manipulation Foundation Models | Qwen Team | arXiv | - |
-| 2026.06 | Qwen-RobotNav Technical Report: A Scalable Navigation Model Designed for an Agentic Navigation System | Qwen Team | arXiv | - |
-| 2026.04 | [π0.7: A Steerable Generalist Robotic Foundation Model with Emergent Capabilities](https://arxiv.org/abs/2604.15483) | Physical Intelligence | arXiv | - |
-| 2026.04 | [Learning to Forget -- Hierarchical Episodic Memory for Lifelong Robot Deployment](https://arxiv.org/abs/2604.11306) | Karlsruhe Institute of Technology | arXiv | - |
-| 2026.03 | [MEM: Multi-Scale Embodied Memory for Vision Language Action Models](https://arxiv.org/abs/2603.03596) | Physical Intelligence / Stanford / UC Berkeley | arXiv | - |
-| 2025.10 | [MemER: Scaling Up Memory for Robot Control via Experience Retrieval](https://arxiv.org/abs/2510.20328) | Stanford University | ICLR 2026 | [Project Page](https://jen-pan.github.io/memer/) |
-| 2025.08 | MemoryVLA: Perceptual-Cognitive Memory in Vision-Language-Action Models for Robotic Manipulation | Embodied VLA Research | ICLR 2026 | [shihao1895/MemoryVLA](https://github.com/shihao1895/MemoryVLA) <br> ![GitHub stars](https://badgen.net/github/stars/shihao1895/MemoryVLA?icon=github) |
-
-### World-Action Models & Policy Learning
-
-| Date | Paper Title | Venue | Publication | GitHub / Stars |
-| :--- | :--- | :--- | :--- | :--- |
-| 2026.03 | [Fast-WAM: Do World Action Models Need Test-time Future Imagination?](https://arxiv.org/abs/2603.16666) | HUSTVL | arXiv | [yuantianyuan01/FastWAM](https://github.com/yuantianyuan01/FastWAM) <br> ![GitHub stars](https://badgen.net/github/stars/yuantianyuan01/FastWAM?icon=github) |
-| 2026.02 | [Being-H0.7: A Latent World-Action Model from Egocentric Videos](https://research.beingbeyond.com/being-h07) | BeingBeyond | Project Page | [Project Page](https://research.beingbeyond.com/being-h07) |
-| 2026.02 | BagelVLA: Enhancing Long-Horizon Manipulation via Interleaved Vision-Language-Action Generation | Embodied VLA Research | arXiv | - |
-| 2026.01 | Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning | NVIDIA / Stanford | arXiv | - |
-| 2026.01 | World Action Models Are Zero-shot Policies | Embodied World Models | arXiv | - |
-| 2026.01 | Causal World Modeling for Robot Control | Embodied World Models | arXiv | - |
-| 2024.02 | Unleashing Large-Scale Video Generative Pre-training for Visual Robot Manipulation (UniSim) | UC Berkeley / Google DeepMind | ICLR 2024 | - |
-| 2023.11 | Learning Universal Policies via Text-Guided Video Generation (UniPi) | UC Berkeley / Google DeepMind | NeurIPS 2023 | - |
-
-<br>
-
----
-
 ## 🌍 World Models & Simulation
 
 > Memory shifting from passive log lookup to spatial persistence, feature compression, state-space recurrence, JEPA latent prediction, and unified world simulation.
@@ -412,6 +367,40 @@
 | 2024.02 | V-JEPA: Revisiting Feature Prediction for Learning Visual Representations from Video | Meta FAIR | arXiv | - |
 | 2023.01 | I-JEPA: Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture | Meta FAIR | CVPR 2023 | - |
 | 2022.06 | A Path Towards Autonomous Machine Intelligence (AMI) | Yann LeCun (Meta AI) | Position Paper | - |
+
+<br>
+
+---
+
+## 🤖 Embodied VLA & Robotics
+
+> Equipping robots and Vision-Language-Action (VLA) models with perceptual-cognitive history, multi-scale embodied memory, and world-action imagination.
+
+### Embodied VLA Memory
+
+| Date | Paper Title | Venue | Publication | GitHub / Stars |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026.06 | Qwen-RobotWorld Technical Report: Unifying Embodied World Modeling through Language-Conditioned Video Generation | Qwen Team | arXiv | - |
+| 2026.06 | Qwen-RobotManip Technical Report: Alignment Unlocks Scale for Robotic Manipulation Foundation Models | Qwen Team | arXiv | - |
+| 2026.06 | Qwen-RobotNav Technical Report: A Scalable Navigation Model Designed for an Agentic Navigation System | Qwen Team | arXiv | - |
+| 2026.04 | [π0.7: A Steerable Generalist Robotic Foundation Model with Emergent Capabilities](https://arxiv.org/abs/2604.15483) | Physical Intelligence | arXiv | - |
+| 2026.04 | [Learning to Forget -- Hierarchical Episodic Memory for Lifelong Robot Deployment](https://arxiv.org/abs/2604.11306) | Karlsruhe Institute of Technology | arXiv | - |
+| 2026.03 | [MEM: Multi-Scale Embodied Memory for Vision Language Action Models](https://arxiv.org/abs/2603.03596) | Physical Intelligence / Stanford / UC Berkeley | arXiv | - |
+| 2025.10 | [MemER: Scaling Up Memory for Robot Control via Experience Retrieval](https://arxiv.org/abs/2510.20328) | Stanford University | ICLR 2026 | [Project Page](https://jen-pan.github.io/memer/) |
+| 2025.08 | MemoryVLA: Perceptual-Cognitive Memory in Vision-Language-Action Models for Robotic Manipulation | Embodied VLA Research | ICLR 2026 | [shihao1895/MemoryVLA](https://github.com/shihao1895/MemoryVLA) <br> ![GitHub stars](https://badgen.net/github/stars/shihao1895/MemoryVLA?icon=github) |
+
+### World-Action Models & Policy Learning
+
+| Date | Paper Title | Venue | Publication | GitHub / Stars |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026.03 | [Fast-WAM: Do World Action Models Need Test-time Future Imagination?](https://arxiv.org/abs/2603.16666) | HUSTVL | arXiv | [yuantianyuan01/FastWAM](https://github.com/yuantianyuan01/FastWAM) <br> ![GitHub stars](https://badgen.net/github/stars/yuantianyuan01/FastWAM?icon=github) |
+| 2026.02 | [Being-H0.7: A Latent World-Action Model from Egocentric Videos](https://research.beingbeyond.com/being-h07) | BeingBeyond | Project Page | [Project Page](https://research.beingbeyond.com/being-h07) |
+| 2026.02 | BagelVLA: Enhancing Long-Horizon Manipulation via Interleaved Vision-Language-Action Generation | Embodied VLA Research | arXiv | - |
+| 2026.01 | Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning | NVIDIA / Stanford | arXiv | - |
+| 2026.01 | World Action Models Are Zero-shot Policies | Embodied World Models | arXiv | - |
+| 2026.01 | Causal World Modeling for Robot Control | Embodied World Models | arXiv | - |
+| 2024.02 | Unleashing Large-Scale Video Generative Pre-training for Visual Robot Manipulation (UniSim) | UC Berkeley / Google DeepMind | ICLR 2024 | - |
+| 2023.11 | Learning Universal Policies via Text-Guided Video Generation (UniPi) | UC Berkeley / Google DeepMind | NeurIPS 2023 | - |
 
 <br>
 
@@ -489,16 +478,3 @@
 ## 📝 Notes & Contributing
 
 If we missed any relevant work across foundational architectures, parametric memory, personalization, multimodal/streaming agents, continual learning, VLA, or world models, please feel free to open an issue or submit a pull request.
-
-## ✒️ Citation
-
-If this survey index is helpful for your research, please consider starring or citing the repository:
-
-```bibtex
-@misc{nie2026memoryintelligence,
-  title  = {Memory for Continual and Experiential Intelligence: A Comprehensive Survey and Frontier Index},
-  author = {Chang Nie},
-  year   = {2026},
-  url    = {https://github.com/Clare-Nie/Memory-for-Continual-and-Experiential-Intelligence}
-}
-```
