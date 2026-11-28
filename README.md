@@ -16,70 +16,53 @@
 
 ## 📖 Overview
 
-**What is this repository?**  
-A curated, continually updated research index covering **230+ papers, systems, and benchmarks (2022–2026)** on memory across LLMs, MLLMs, autonomous agents, embodied VLA, and world models.
+> **Memory is the compression of historical context and past experience for faster, better execution of future tasks.**
 
-**Core Thesis & The 4-Stage Memory Lifecycle**  
-At its essence, **memory is the compression of historical context and past experience so that future tasks can be solved faster and better**. Rather than re-reading raw interaction histories at unbounded KV-cache and latency cost, intelligent systems organize memory across four interconnected stages:
+```text
+ ┌────────────────────────────────────────────────────────────────────────┐
+ │        Raw Historical Context (Interaction Logs, Videos, Actions)      │
+ └───────────────────────────────────┬────────────────────────────────────┘
+                                     │ 01 Construct (Filter & Compress)
+                                     ▼
+ ┌────────────────────────────────────────────────────────────────────────┐
+ │                   PART I: GENERAL MEMORY SYSTEMS                       │
+ │  • Foundations & Theory       • System Architectures                   │
+ │  • Parametric & Native        • Personalized Memory                    │
+ │  • Multimodal & Streaming     • Retrieval & Latent RAG                 │
+ └───────────────────┬────────────────────────────────┬───────────────────┘
+                     │ 02 Consolidate                 │ 03 Utilize & Retrieve
+                     ▼                                ▼
+ ┌────────────────────────────────────────────────────────────────────────┐
+ │                PART II: DOWNSTREAM TASKS & EMBODIMENT                  │
+ │  • Continual Learning   • Embodied VLA   • World Models                │
+ └───────────────────────────────────┬────────────────────────────────────┘
+                                     │ 04 Update & Close Loop
+                                     ▼
+ ┌────────────────────────────────────────────────────────────────────────┐
+ │                PART III: BENCHMARKS & EVALUATION                       │
+ │  • Retention & Recall   • Selective Forgetting   • Policy Execution    │
+ └────────────────────────────────────────────────────────────────────────┘
+```
 
-| Stage | Core Purpose | Representative Mechanisms |
-| :--- | :--- | :--- |
-| **1. Construction** | Compress raw context & experience | Filtering, chunking, episodic capture, latent & visual concept encoding |
-| **2. Consolidation** | Structure & internalize knowledge | Memory graphs, hierarchical OS trees, test-time states, parametric weights |
-| **3. Utilization** | Accelerate & improve future tasks | Dual-route / latent RAG, sparse lookup, preference steering, policy & world rollout |
-| **4. Updating** | Evolve & keep memory valid over time | Conflict resolution, continual meta-learning, runtime RL, selective forgetting |
-
-**What does this repository include?**  
-Ten structured research modules spanning foundations, core mechanisms, and downstream intelligence:
-
-| # | Module | Focus & Scope |
-| :---: | :--- | :--- |
-| **01** | [Surveys & Theoretical Foundations](#surveys--theoretical-foundations) | Taxonomies, modular memory critiques, and the boundary between static memos and experiential memory. |
-| **02** | [Foundational Memory Architectures](#foundational-memory-architectures) | Agent memory OS/paging, separable KV & sparse attention (Engram, DSA, YOCO), and production infra. |
-| **03** | [Parametric & Native Memory](#parametric--native-memory) | Test-time memory (TTT, Titans), neural weights, native memory banks (MemOnce, MemoryLLM), and multi-agent latent memory. |
-| **04** | [Personalized Memory & Alignment](#personalized-memory--alignment) | User-specific visual concepts, camera-roll & egocentric memory, core memory trees, and preference alignment. |
-| **05** | [Multimodal & Streaming Memory](#multimodal--streaming-memory) | Lifelong audiovisual memory, long-video reasoning agents, and full-duplex streaming interaction. |
-| **06** | [Memory Retrieval & Latent RAG](#memory-retrieval--latent-rag) | Structured GraphRAG, associative retrieval, evolvable latent RAG, and omni-modal embedding retrieval. |
-| **07** | [Memory for Continual Learning](#memory-for-continual-learning) | Self-evolving memory contents, learnable memory skills, runtime RL, and continual adaptation without forgetting. |
-| **08** | [Memory for VLA & Embodied AI](#memory-for-vla--embodied-ai) | Perceptual-cognitive robotic history, multi-scale embodied memory, and world-action policy learning. |
-| **09** | [Memory for World Models](#memory-for-world-models) | Spatial 3D memory, interactive video rollouts, JEPA state prediction, and unified world models. |
-| **10** | [Benchmarks & Evaluation](#benchmarks--evaluation) | Benchmarks for long-horizon recall, selective forgetting, continual task streams, personalization, and robotics. |
+---
 
 ## 📑 Table of Contents
 
-- [Surveys & Theoretical Foundations](#surveys--theoretical-foundations)
-- [Foundational Memory Architectures](#foundational-memory-architectures)
-  - [Agentic & Hierarchical Memory Systems](#agentic--hierarchical-memory-systems)
-  - [Separable Memory & Sparse Context Infrastructure](#separable-memory--sparse-context-infrastructure)
-  - [Production Context Infrastructure & Coding Agents](#production-context-infrastructure--coding-agents)
-- [Parametric & Native Memory](#parametric--native-memory)
-  - [Test-Time Memory & Expressive States](#test-time-memory--expressive-states)
-  - [Scalable Native & Parametric Memory](#scalable-native--parametric-memory)
-  - [Latent Memory for Multi-Agent Systems](#latent-memory-for-multi-agent-systems)
-- [Personalized Memory & Alignment](#personalized-memory--alignment)
-  - [Personalized Visual & User-Centric Memory](#personalized-visual--user-centric-memory)
-  - [Personalized Alignment & Preference Modeling](#personalized-alignment--preference-modeling)
-- [Multimodal & Streaming Memory](#multimodal--streaming-memory)
-  - [Multimodal Lifelong & Long-Video Memory](#multimodal-lifelong--long-video-memory)
-  - [Streaming & Full-Duplex Interactive Agents](#streaming--full-duplex-interactive-agents)
-- [Memory Retrieval & Latent RAG](#memory-retrieval--latent-rag)
-  - [GraphRAG & Structured Memory Retrieval](#graphrag--structured-memory-retrieval)
-  - [Latent RAG & Evolvable Retrieval](#latent-rag--evolvable-retrieval)
-  - [Omni-modal Embedding Retrieval](#omni-modal-embedding-retrieval)
-- [Memory for Continual Learning](#memory-for-continual-learning)
-- [Memory for VLA & Embodied AI](#memory-for-vla--embodied-ai)
-  - [Embodied VLA Memory](#embodied-vla-memory)
-  - [World-Action Models & Policy Learning](#world-action-models--policy-learning)
-- [Memory for World Models](#memory-for-world-models)
-  - [Video & Interactive World Model Memory](#video--interactive-world-model-memory)
-  - [JEPA & Unified Understanding–Generation–Action](#jepa--unified-understandinggenerationaction)
-- [Benchmarks & Evaluation](#benchmarks--evaluation)
+| Part | Research Modules | Focus |
+| :--- | :--- | :--- |
+| **🏛️ Part I: General Memory**<br>*(通用记忆)* | • [Foundations & Theory](#foundations-theory)<br>• [System Architectures](#system-architectures)<br>• [Parametric & Native Memory](#parametric-native-memory)<br>• [Personalized Memory](#personalized-memory)<br>• [Multimodal & Streaming](#multimodal-streaming)<br>• [Retrieval & Latent RAG](#retrieval-latent-rag) | Internalizing, compressing, and structuring experience into scalable memory representations. |
+| **🚀 Part II: Downstream Tasks**<br>*(下游任务与具身)* | • [Continual Learning](#continual-learning)<br>• [Embodied VLA & Robotics](#embodied-vla-robotics)<br>• [World Models & Simulation](#world-models-simulation) | Applying consolidated experience to lifelong adaptation, robot control, and world imagination. |
+| **📊 Part III: Benchmarks**<br>*(评测与基准)* | • [Benchmarks & Evaluation](#benchmarks-evaluation) | Measuring retention, forgetting, preference alignment, and real-world task execution. |
 
 <br>
 
 ---
 
-## 📚 Surveys & Theoretical Foundations
+# 🏛️ Part I: General Memory Systems
+
+---
+
+## 📚 Foundations & Theory
 
 > Foundational surveys, position papers, and theoretical critiques framing memory as the bridge between in-context learning, in-weight learning, and experiential intelligence.
 
@@ -101,7 +84,7 @@ Ten structured research modules spanning foundations, core mechanisms, and downs
 
 ---
 
-## 🧱 Foundational Memory Architectures
+## 🧱 System Architectures
 
 > Core structural paradigms for storing, organizing, separating, and serving long-term memory across agent operating systems, separable KV/lookup architectures, and production infrastructure.
 
@@ -205,7 +188,7 @@ Ten structured research modules spanning foundations, core mechanisms, and downs
 
 ---
 
-## 👤 Personalized Memory & Alignment
+## 👤 Personalized Memory
 
 > Adapting to individual users over long horizons: visual concept memory, personal photo/egocentric assistants, core memory trees, and preference alignment.
 
@@ -253,7 +236,7 @@ Ten structured research modules spanning foundations, core mechanisms, and downs
 
 ---
 
-## 🎬 Multimodal & Streaming Memory
+## 🎬 Multimodal & Streaming
 
 > Continuous audiovisual memory, long-video reasoning agents, and full-duplex streaming models moving from turn-based chat to continuous interaction.
 
@@ -283,7 +266,7 @@ Ten structured research modules spanning foundations, core mechanisms, and downs
 
 ---
 
-## 🔍 Memory Retrieval & Latent RAG
+## 🔍 Retrieval & Latent RAG
 
 > Moving beyond flat chunk similarity toward graph-structured memory substrates, evolvable latent retrieval representations, and omni-modal embeddings.
 
@@ -341,7 +324,15 @@ Ten structured research modules spanning foundations, core mechanisms, and downs
 
 ---
 
-## 🔄 Memory for Continual Learning
+<br>
+
+---
+
+# 🚀 Part II: Downstream Tasks & Embodiment
+
+---
+
+## 🔄 Continual Learning
 
 > Self-evolving memory contents, learnable memory skills, runtime RL over episodic experience, and meta-evolution of continual learning architectures.
 
@@ -361,7 +352,7 @@ Ten structured research modules spanning foundations, core mechanisms, and downs
 
 ---
 
-## 🤖 Memory for VLA & Embodied AI
+## 🤖 Embodied VLA & Robotics
 
 > Equipping robots and Vision-Language-Action (VLA) models with perceptual-cognitive history, multi-scale embodied memory, and world-action imagination.
 
@@ -395,7 +386,7 @@ Ten structured research modules spanning foundations, core mechanisms, and downs
 
 ---
 
-## 🌍 Memory for World Models
+## 🌍 World Models & Simulation
 
 > Memory shifting from passive log lookup to spatial persistence, feature compression, state-space recurrence, JEPA latent prediction, and unified world simulation.
 
@@ -444,6 +435,14 @@ Ten structured research modules spanning foundations, core mechanisms, and downs
 | 2022.06 | A Path Towards Autonomous Machine Intelligence (AMI) | Yann LeCun (Meta AI) | Position Paper | - |
 
 <br>
+
+---
+
+<br>
+
+---
+
+# 📊 Part III: Benchmarks & Evaluation
 
 ---
 

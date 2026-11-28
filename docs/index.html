@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Memory for Continual and Experiential Intelligence</title>
-  <meta name="description" content="A curated research index for Memory for Continual and Experiential Intelligence — organizing how models compress historical context for faster, better execution of future tasks.">
+  <meta name="description" content="A curated research index for Memory for Continual and Experiential Intelligence — compressing historical context for faster, better execution of future tasks.">
   <meta property="og:title" content="Memory for Continual and Experiential Intelligence">
-  <meta property="og:description" content="Curated research index exploring memory as historical context compression across foundational architectures, parametric memory, personalization, multimodal streaming, continual learning, VLA, and world models.">
+  <meta property="og:description" content="Curated research index across General Memory, Downstream Tasks, and Evaluation Benchmarks.">
   <meta property="og:type" content="website">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -47,34 +47,52 @@
     .headline-balance {
       text-wrap: balance;
     }
+    @keyframes dashFlow {
+      to {
+        stroke-dashoffset: -24;
+      }
+    }
+    .flow-line {
+      stroke-dasharray: 6, 6;
+      animation: dashFlow 1.4s linear infinite;
+    }
+    @keyframes pulseGlow {
+      0%, 100% { opacity: 0.9; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.015); }
+    }
+    .pulse-glow {
+      animation: pulseGlow 3s ease-in-out infinite;
+    }
     .paper-row {
-      transition: background-color 160ms cubic-bezier(0.16, 1, 0.3, 1);
+      transition: all 160ms cubic-bezier(0.16, 1, 0.3, 1);
     }
     .paper-row:hover {
-      background-color: #F6F3EC;
+      background-color: #F6F2E9;
+      transform: translateX(2px);
     }
   </style>
 </head>
 <body class="antialiased min-h-screen flex flex-col">
 
-  <!-- Top Navigation Bar (3-zone contract) -->
+  <!-- Top Navigation Bar -->
   <header class="sticky top-0 z-40 bg-paper/95 backdrop-blur border-b border-hairline">
     <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between gap-8">
-      <a href="#overview" class="font-serif text-lg font-semibold tracking-tight text-ink whitespace-nowrap shrink-0">
+      <a href="#overview" class="font-serif text-lg font-semibold tracking-tight text-ink whitespace-nowrap shrink-0 flex items-center gap-2">
+        <span class="w-2.5 h-2.5 rounded-full bg-lapis"></span>
         Memory &amp; Continual Intelligence
       </a>
 
       <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-stoneMuted" aria-label="Primary">
-        <a href="#overview" class="hover:text-ink hover:underline underline-offset-4 transition-colors whitespace-nowrap shrink-0">Overview</a>
-        <a href="#modules" class="hover:text-ink hover:underline underline-offset-4 transition-colors whitespace-nowrap shrink-0">Modules</a>
-        <a href="#literature" class="hover:text-ink hover:underline underline-offset-4 transition-colors whitespace-nowrap shrink-0">Literature</a>
-        <a href="#citation" class="hover:text-ink hover:underline underline-offset-4 transition-colors whitespace-nowrap shrink-0">Citation</a>
+        <a href="#overview" class="hover:text-ink hover:underline underline-offset-4 transition-colors whitespace-nowrap">Overview</a>
+        <a href="#architecture" class="hover:text-ink hover:underline underline-offset-4 transition-colors whitespace-nowrap">Architecture</a>
+        <a href="#literature" class="hover:text-ink hover:underline underline-offset-4 transition-colors whitespace-nowrap">Literature</a>
+        <a href="#citation" class="hover:text-ink hover:underline underline-offset-4 transition-colors whitespace-nowrap">Citation</a>
       </nav>
 
       <div class="flex items-center shrink-0">
         <a href="https://github.com/Clare-Nie/Memory-for-Continual-and-Experiential-Intelligence" target="_blank" rel="noopener noreferrer"
-           class="px-4 py-2 text-xs font-semibold text-white bg-ink rounded-md hover:bg-lapis transition-colors whitespace-nowrap shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-lapis">
-          GitHub Repository
+           class="px-4 py-2 text-xs font-semibold text-white bg-ink rounded-md hover:bg-lapis transition-colors whitespace-nowrap shrink-0">
+          GitHub Repo
         </a>
       </div>
     </div>
@@ -82,88 +100,159 @@
 
   <main class="flex-1">
     <!-- Hero Section -->
-    <section id="overview" class="scroll-mt-20 max-w-6xl mx-auto px-6 pt-14 pb-12 border-b border-hairline">
-      <p class="text-xs font-medium tracking-widest uppercase text-stoneMuted mb-4">
-        Curated Research Index · 2022–2026
-      </p>
-      <h1 class="font-serif text-4xl sm:text-5xl lg:text-[3.5rem] font-semibold tracking-tight text-ink leading-[1.1] max-w-4xl headline-balance mb-6">
-        Memory for Continual and Experiential Intelligence
+    <section id="overview" class="scroll-mt-20 max-w-6xl mx-auto px-6 pt-12 pb-10 border-b border-hairline">
+      <div class="flex items-center gap-2 mb-3">
+        <span class="inline-flex items-center px-2.5 py-0.5 rounded text-[11px] font-mono font-semibold bg-lapis/10 text-lapis">
+          CURATED RESEARCH INDEX
+        </span>
+        <span class="text-xs font-mono text-stoneMuted">· 2022–2026</span>
+      </div>
+
+      <h1 class="font-serif text-3xl sm:text-5xl lg:text-[3.25rem] font-semibold tracking-tight text-ink leading-[1.12] max-w-4xl headline-balance mb-4">
+        Memory for Continual &amp; <span class="text-lapis">Experiential Intelligence</span>
       </h1>
-      <p class="text-base sm:text-lg text-stoneMuted max-w-3xl leading-relaxed mb-10">
-        At its core, memory is the compression of historical context and experience for faster, better execution of future tasks. This repository organizes frontier papers, architectures, and benchmarks across ten research modules and four core memory operations.
+      
+      <p class="text-base sm:text-lg text-stoneMuted max-w-3xl leading-relaxed mb-8">
+        Memory is the compression of historical context and past experience for faster, better execution of future tasks.
       </p>
 
-      <!-- Full-width 4-column Tabular KPI Strip -->
-      <div class="grid grid-cols-2 lg:grid-cols-4 border border-hairline bg-white rounded-md divide-y lg:divide-y-0 lg:divide-x divide-hairline mb-6">
-        <div class="px-6 py-5">
+      <!-- KPI Strip -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 border border-hairline bg-white rounded-md divide-y lg:divide-y-0 lg:divide-x divide-hairline mb-8">
+        <div class="px-5 py-4">
           <div class="font-mono text-3xl font-medium text-ink tabular-nums" id="stat-papers">--</div>
-          <div class="text-xs font-medium text-stoneMuted mt-1">Papers &amp; Systems Indexed</div>
+          <div class="text-xs font-medium text-stoneMuted mt-1">Papers &amp; Systems</div>
         </div>
-        <div class="px-6 py-5">
-          <div class="font-mono text-3xl font-medium text-ink tabular-nums" id="stat-modules">10</div>
-          <div class="text-xs font-medium text-stoneMuted mt-1">Core Research Modules</div>
+        <div class="px-5 py-4">
+          <div class="font-mono text-3xl font-medium text-ink tabular-nums">3 Parts</div>
+          <div class="text-xs font-medium text-stoneMuted mt-1">General · Downstream · Eval</div>
         </div>
-        <div class="px-6 py-5">
+        <div class="px-5 py-4">
           <div class="font-mono text-3xl font-medium text-ink tabular-nums" id="stat-repos">--</div>
-          <div class="text-xs font-medium text-stoneMuted mt-1">Open-Source Repositories</div>
+          <div class="text-xs font-medium text-stoneMuted mt-1">Open-Source Codebases</div>
         </div>
-        <div class="px-6 py-5">
+        <div class="px-5 py-4">
           <div class="font-mono text-3xl font-medium text-ink tabular-nums" id="stat-years">2022–2026</div>
-          <div class="text-xs font-medium text-stoneMuted mt-1">Chronological Coverage</div>
+          <div class="text-xs font-medium text-stoneMuted mt-1">Chronological Horizon</div>
         </div>
       </div>
 
-      <!-- 4-Stage Memory Lifecycle Strip -->
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border border-hairline bg-limestone/35 rounded-md divide-y sm:divide-y-0 sm:divide-x divide-hairline">
-        <div class="px-5 py-4">
-          <div class="text-[11px] font-mono font-medium text-lapis mb-1">01 · CONSTRUCTION</div>
-          <div class="font-serif text-base font-semibold text-ink mb-1">Compress Context</div>
-          <p class="text-xs text-stoneMuted leading-relaxed">Filter, encode, and distill raw histories, streams, and trajectories into compact units.</p>
+      <!-- Animated Interactive Architecture Flow Diagram -->
+      <div class="bg-white border border-hairline rounded-lg p-5 shadow-sm">
+        <div class="flex items-center justify-between mb-4">
+          <div class="flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-forest animate-ping"></span>
+            <span class="text-xs font-mono font-semibold uppercase tracking-wider text-stoneMuted">System Pipeline · Click Part to Filter</span>
+          </div>
+          <span class="text-xs text-stoneMuted font-mono">Interactive Flow</span>
         </div>
-        <div class="px-5 py-4">
-          <div class="text-[11px] font-mono font-medium text-forest mb-1">02 · CONSOLIDATION</div>
-          <div class="font-serif text-base font-semibold text-ink mb-1">Structure &amp; Store</div>
-          <p class="text-xs text-stoneMuted leading-relaxed">Organize and internalize across graphs, OS hierarchies, latent banks, or neural weights.</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 relative">
+          <!-- Flow Part 1 -->
+          <button type="button" onclick="selectPart('Part1')" class="text-left p-4 rounded-md border border-lapis/30 bg-blue-50/30 hover:border-lapis hover:bg-blue-50/60 transition-all group">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-[11px] font-mono font-bold text-lapis">PART I · 通用记忆</span>
+              <span class="text-xs font-mono text-lapis/80" id="part1-count">-- entries</span>
+            </div>
+            <h3 class="font-serif text-base font-semibold text-ink group-hover:text-lapis transition-colors">General Memory Systems</h3>
+            <p class="text-xs text-stoneMuted mt-1">Architectures, Parametric &amp; Native, Multimodal, Latent RAG &amp; Personalization.</p>
+            <div class="mt-3 flex items-center gap-1.5 text-[11px] font-medium text-lapis">
+              <span>Filter Part I</span>
+              <span class="group-hover:translate-x-1 transition-transform">→</span>
+            </div>
+          </button>
+
+          <!-- Flow Part 2 -->
+          <button type="button" onclick="selectPart('Part2')" class="text-left p-4 rounded-md border border-forest/30 bg-teal-50/30 hover:border-forest hover:bg-teal-50/60 transition-all group">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-[11px] font-mono font-bold text-forest">PART II · 下游任务</span>
+              <span class="text-xs font-mono text-forest/80" id="part2-count">-- entries</span>
+            </div>
+            <h3 class="font-serif text-base font-semibold text-ink group-hover:text-forest transition-colors">Downstream Intelligence</h3>
+            <p class="text-xs text-stoneMuted mt-1">Continual Learning, Embodied VLA Robotics &amp; Interactive World Simulation.</p>
+            <div class="mt-3 flex items-center gap-1.5 text-[11px] font-medium text-forest">
+              <span>Filter Part II</span>
+              <span class="group-hover:translate-x-1 transition-transform">→</span>
+            </div>
+          </button>
+
+          <!-- Flow Part 3 -->
+          <button type="button" onclick="selectPart('Part3')" class="text-left p-4 rounded-md border border-terracotta/30 bg-orange-50/30 hover:border-terracotta hover:bg-orange-50/60 transition-all group">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-[11px] font-mono font-bold text-terracotta">PART III · 评测基准</span>
+              <span class="text-xs font-mono text-terracotta/80" id="part3-count">-- entries</span>
+            </div>
+            <h3 class="font-serif text-base font-semibold text-ink group-hover:text-terracotta transition-colors">Benchmarks &amp; Eval</h3>
+            <p class="text-xs text-stoneMuted mt-1">Long-Horizon Recall, Selective Forgetting, Dynamic Alignment &amp; Control.</p>
+            <div class="mt-3 flex items-center gap-1.5 text-[11px] font-medium text-terracotta">
+              <span>Filter Part III</span>
+              <span class="group-hover:translate-x-1 transition-transform">→</span>
+            </div>
+          </button>
         </div>
-        <div class="px-5 py-4">
-          <div class="text-[11px] font-mono font-medium text-terracotta mb-1">03 · UTILIZATION</div>
-          <div class="font-serif text-base font-semibold text-ink mb-1">Retrieve &amp; Act</div>
-          <p class="text-xs text-stoneMuted leading-relaxed">Route, recall, and condition to accelerate reasoning, personalization, and control.</p>
-        </div>
-        <div class="px-5 py-4">
-          <div class="text-[11px] font-mono font-medium text-ink mb-1">04 · UPDATING</div>
-          <div class="font-serif text-base font-semibold text-ink mb-1">Evolve &amp; Forget</div>
-          <p class="text-xs text-stoneMuted leading-relaxed">Resolve conflicts, meta-evolve memory skills, and prune stale knowledge over time.</p>
+
+        <!-- 4-Stage Lifecycle Strip inside Diagram -->
+        <div class="mt-4 pt-3 border-t border-hairline flex flex-wrap items-center justify-between text-xs text-stoneMuted">
+          <span class="font-mono font-medium">Memory Lifecycle:</span>
+          <div class="flex items-center gap-3">
+            <span class="font-medium text-ink">01 Compress</span>
+            <span class="text-stoneMuted/50">→</span>
+            <span class="font-medium text-ink">02 Consolidate</span>
+            <span class="text-stoneMuted/50">→</span>
+            <span class="font-medium text-ink">03 Utilize</span>
+            <span class="text-stoneMuted/50">→</span>
+            <span class="font-medium text-ink">04 Update</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Research Modules Map -->
-    <section id="modules" class="scroll-mt-20 max-w-6xl mx-auto px-6 py-14 border-b border-hairline">
+    <!-- Research Architecture (Grouped into Part I, II, III) -->
+    <section id="architecture" class="scroll-mt-20 max-w-6xl mx-auto px-6 py-12 border-b border-hairline">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
         <div>
           <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-ink tracking-tight">Research Architecture</h2>
-          <p class="text-sm text-stoneMuted mt-2 max-w-2xl">
-            Select any module below to inspect its literature track in the catalog.
-          </p>
+          <p class="text-sm text-stoneMuted mt-1">Organized across General Memory, Downstream Intelligence, and Evaluation.</p>
         </div>
         <button id="resetModuleBtn" type="button" class="text-xs font-semibold text-lapis hover:underline self-start sm:self-auto whitespace-nowrap">
-          View All Modules
+          View All Literature
         </button>
       </div>
 
-      <div id="moduleGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-        <!-- Populated dynamically -->
+      <!-- Part I Cards -->
+      <div class="mb-8">
+        <div class="flex items-center gap-2 mb-3">
+          <span class="px-2 py-0.5 rounded text-[11px] font-mono font-bold bg-lapis/10 text-lapis">PART I</span>
+          <h3 class="font-serif text-lg font-semibold text-ink">General Memory Systems · 通用记忆</h3>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3" id="part1Grid"></div>
+      </div>
+
+      <!-- Part II Cards -->
+      <div class="mb-8">
+        <div class="flex items-center gap-2 mb-3">
+          <span class="px-2 py-0.5 rounded text-[11px] font-mono font-bold bg-forest/10 text-forest">PART II</span>
+          <h3 class="font-serif text-lg font-semibold text-ink">Downstream Tasks &amp; Embodiment · 下游与具身任务</h3>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3" id="part2Grid"></div>
+      </div>
+
+      <!-- Part III Cards -->
+      <div>
+        <div class="flex items-center gap-2 mb-3">
+          <span class="px-2 py-0.5 rounded text-[11px] font-mono font-bold bg-terracotta/10 text-terracotta">PART III</span>
+          <h3 class="font-serif text-lg font-semibold text-ink">Benchmarks &amp; Evaluation · 评测与基准</h3>
+        </div>
+        <div class="grid grid-cols-1 gap-3" id="part3Grid"></div>
       </div>
     </section>
 
     <!-- Literature Catalog -->
-    <section id="literature" class="scroll-mt-20 max-w-6xl mx-auto px-6 py-14 border-b border-hairline">
+    <section id="literature" class="scroll-mt-20 max-w-6xl mx-auto px-6 py-12 border-b border-hairline">
       <div class="flex flex-col gap-6 mb-8">
         <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
           <div>
             <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-ink tracking-tight">Literature Catalog</h2>
-            <p class="text-sm text-stoneMuted mt-1 tabular-nums" id="countDisplay">Loading repository index...</p>
+            <p class="text-sm text-stoneMuted mt-1 tabular-nums" id="countDisplay">Loading catalog...</p>
           </div>
 
           <div class="w-full lg:w-96">
@@ -171,32 +260,35 @@
             <input
               type="search"
               id="searchInput"
-              placeholder="Search title, venue, publication, or sub-track..."
+              placeholder="Search title, venue, or author..."
               class="w-full px-4 py-2.5 text-sm bg-white border border-hairline rounded-md text-ink placeholder:text-stoneMuted/70 focus:outline-none focus:border-lapis transition-colors"
             >
           </div>
         </div>
 
-        <!-- Module Filter Buttons (clean wrapping, no clipping) -->
-        <div class="flex flex-wrap items-center gap-1.5" id="filterContainer" role="tablist" aria-label="Filter by research module">
-          <!-- Populated dynamically -->
+        <!-- 2-Tier Filter: Part Filter First -->
+        <div class="space-y-2.5">
+          <!-- Part Tabs -->
+          <div class="flex flex-wrap items-center gap-2" id="partTabsContainer" role="tablist"></div>
+          <!-- Module Sub-Tabs -->
+          <div class="flex flex-wrap items-center gap-1.5" id="moduleChipsContainer" role="tablist"></div>
         </div>
       </div>
 
-      <!-- Loading / Error / Paper Groups -->
-      <div id="papersContainer" class="space-y-12">
+      <!-- Papers List -->
+      <div id="papersContainer" class="space-y-10">
         <div class="py-12 text-sm text-stoneMuted">Loading papers from README.md...</div>
       </div>
     </section>
 
     <!-- Citation -->
-    <section id="citation" class="scroll-mt-20 max-w-6xl mx-auto px-6 py-14">
+    <section id="citation" class="scroll-mt-20 max-w-6xl mx-auto px-6 py-12">
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-4">
         <div>
           <h2 class="font-serif text-2xl font-semibold text-ink tracking-tight">Citation</h2>
-          <p class="text-sm text-stoneMuted mt-1">Reference this curated survey index in your research.</p>
+          <p class="text-sm text-stoneMuted mt-1">Reference this index in your research.</p>
         </div>
-        <button id="copyBibBtn" type="button" class="px-4 py-2 text-xs font-semibold border border-hairline bg-white text-ink rounded-md hover:border-ink transition-colors whitespace-nowrap shrink-0 self-start sm:self-auto">
+        <button id="copyBibBtn" type="button" class="px-4 py-2 text-xs font-semibold border border-hairline bg-white text-ink rounded-md hover:border-ink transition-colors whitespace-nowrap">
           Copy BibTeX
         </button>
       </div>
@@ -211,7 +303,7 @@
 
   <footer class="border-t border-hairline bg-limestone/40">
     <div class="max-w-6xl mx-auto px-6 py-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-stoneMuted">
-      <span>Memory for Continual and Experiential Intelligence · Maintained by Clare-Nie</span>
+      <span>Memory for Continual &amp; Experiential Intelligence · Maintained by Clare-Nie</span>
       <div class="flex items-center gap-6">
         <a href="#overview" class="hover:text-ink hover:underline">Back to Top</a>
         <a href="https://github.com/Clare-Nie/Memory-for-Continual-and-Experiential-Intelligence" target="_blank" rel="noopener noreferrer" class="hover:text-ink hover:underline">GitHub</a>
@@ -221,93 +313,46 @@
   </footer>
 
   <script>
+    const PARTS = [
+      { id: 'All', label: 'All Literature', badge: 'All' },
+      { id: 'Part1', label: 'Part I · General Memory', badge: '通用记忆', moduleIds: ['Foundations', 'Architecture', 'Parametric', 'Personalization', 'Multimodal', 'Retrieval'] },
+      { id: 'Part2', label: 'Part II · Downstream Tasks', badge: '下游任务', moduleIds: ['Continual', 'VLA', 'World'] },
+      { id: 'Part3', label: 'Part III · Benchmarks', badge: '评测基准', moduleIds: ['Evaluation'] }
+    ];
+
     const MODULE_META = [
-      {
-        id: 'Foundations',
-        code: 'MODULE 01',
-        label: 'Foundations',
-        title: '01. Surveys & Theoretical Foundations',
-        summary: 'Core surveys, modular memory position papers, and critiques separating external memos from true experiential memory.'
-      },
-      {
-        id: 'Architecture',
-        code: 'MODULE 02',
-        label: 'Base Architectures',
-        title: '02. Foundational Memory Architectures',
-        summary: 'Agent OS paging, hierarchical memory stores, separable KV/lookup systems, and production context infrastructure.'
-      },
-      {
-        id: 'Parametric',
-        code: 'MODULE 03',
-        label: 'Parametric Memory',
-        title: '03. Parametric & Native Memory',
-        summary: 'Test-time memory, expressive hidden states, MemOnce, neural weights, and multi-agent latent memory.'
-      },
-      {
-        id: 'Personalization',
-        code: 'MODULE 04',
-        label: 'Personalized Memory',
-        title: '04. Personalized Memory & Alignment',
-        summary: 'User-specific visual concepts, camera-roll & egocentric memory, core memory trees, and preference alignment.'
-      },
-      {
-        id: 'Multimodal',
-        code: 'MODULE 05',
-        label: 'Multimodal Memory',
-        title: '05. Multimodal & Streaming Memory',
-        summary: 'Audiovisual lifelong agents, long-video reasoning, reflexive memory, and full-duplex streaming models.'
-      },
-      {
-        id: 'Retrieval',
-        code: 'MODULE 06',
-        label: 'Retrieval & RAG',
-        title: '06. Memory Retrieval & Latent RAG',
-        summary: 'GraphRAG substrates, HippoRAG 2, evolvable latent representations, and omni-modal embedding retrieval.'
-      },
-      {
-        id: 'Continual',
-        code: 'MODULE 07',
-        label: 'Continual Learning',
-        title: '07. Memory for Continual Learning',
-        summary: 'Self-evolving memory content, learnable memory skills, runtime episodic RL, and meta-evolved architectures.'
-      },
-      {
-        id: 'VLA',
-        code: 'MODULE 08',
-        label: 'Memory for VLA',
-        title: '08. Memory for VLA & Embodied AI',
-        summary: 'Perceptual-cognitive robotic memory, multi-scale embodied memory, and world-action policy models.'
-      },
-      {
-        id: 'World',
-        code: 'MODULE 09',
-        label: 'World Models',
-        title: '09. Memory for World Models',
-        summary: 'Spatial 3D memory, interactive video rollouts, JEPA representation prediction, and unified world learners.'
-      },
-      {
-        id: 'Evaluation',
-        code: 'MODULE 10',
-        label: 'Evaluation',
-        title: '10. Benchmarks & Evaluation',
-        summary: 'Benchmarks testing long-horizon recall, selective forgetting, continual task streams, and embodied control.'
-      }
+      // Part I
+      { id: 'Foundations', part: 'Part1', label: 'Foundations', title: 'Foundations & Theory', summary: 'Taxonomies, modular memory critiques, and experiential intelligence boundaries.' },
+      { id: 'Architecture', part: 'Part1', label: 'Architectures', title: 'System Architectures', summary: 'Agent OS paging, hierarchical stores, separable KV & sparse attention (Engram, DSA, YOCO).' },
+      { id: 'Parametric', part: 'Part1', label: 'Parametric', title: 'Parametric & Native Memory', summary: 'Test-time memory (TTT, Titans), native memory banks (MemOnce, MemoryLLM), and latent memory.' },
+      { id: 'Personalization', part: 'Part1', label: 'Personalization', title: 'Personalized Memory', summary: 'Visual concepts, camera-roll assistants, core memory trees, and preference alignment.' },
+      { id: 'Multimodal', part: 'Part1', label: 'Multimodal', title: 'Multimodal & Streaming', summary: 'Audiovisual lifelong agents, long-video reasoning, and full-duplex streaming models.' },
+      { id: 'Retrieval', part: 'Part1', label: 'Retrieval & RAG', title: 'Retrieval & Latent RAG', summary: 'GraphRAG, HippoRAG 2, evolvable latent representations, and omni-modal embeddings.' },
+
+      // Part II
+      { id: 'Continual', part: 'Part2', label: 'Continual Learning', title: 'Continual Learning', summary: 'Self-evolving memory skills, runtime episodic RL, and adaptation without catastrophic forgetting.' },
+      { id: 'VLA', part: 'Part2', label: 'Embodied VLA', title: 'Embodied VLA & Robotics', summary: 'Perceptual-cognitive history, multi-scale embodied memory, and world-action policy learning.' },
+      { id: 'World', part: 'Part2', label: 'World Models', title: 'World Models & Simulation', summary: 'Spatial 3D memory, interactive video rollouts, JEPA latent prediction, and unified world models.' },
+
+      // Part III
+      { id: 'Evaluation', part: 'Part3', label: 'Benchmarks', title: 'Benchmarks & Evaluation', summary: 'Evaluation suites testing long-horizon recall, selective forgetting, and embodied control.' }
     ];
 
     let allPapers = [];
+    let activePart = 'All';
     let activeModule = 'All';
 
     function mapSectionToModule(heading) {
-      if (/Surveys & Theoretical Foundations/i.test(heading)) return 'Foundations';
-      if (/Foundational Memory Architectures/i.test(heading)) return 'Architecture';
-      if (/Parametric & Native Memory/i.test(heading)) return 'Parametric';
-      if (/Personalized Memory & Alignment/i.test(heading)) return 'Personalization';
-      if (/Multimodal & Streaming Memory/i.test(heading)) return 'Multimodal';
-      if (/Memory Retrieval & Latent RAG/i.test(heading)) return 'Retrieval';
-      if (/Memory for Continual Learning/i.test(heading)) return 'Continual';
-      if (/Memory for VLA/i.test(heading)) return 'VLA';
-      if (/Memory for World Models/i.test(heading)) return 'World';
-      if (/Benchmarks & Evaluation/i.test(heading)) return 'Evaluation';
+      if (/Foundations/i.test(heading)) return 'Foundations';
+      if (/Architectures/i.test(heading)) return 'Architecture';
+      if (/Parametric/i.test(heading)) return 'Parametric';
+      if (/Personalized/i.test(heading)) return 'Personalization';
+      if (/Multimodal/i.test(heading)) return 'Multimodal';
+      if (/Retrieval/i.test(heading)) return 'Retrieval';
+      if (/Continual/i.test(heading)) return 'Continual';
+      if (/VLA/i.test(heading)) return 'VLA';
+      if (/World/i.test(heading)) return 'World';
+      if (/Benchmarks/i.test(heading)) return 'Evaluation';
       return '';
     }
 
@@ -387,86 +432,145 @@
       if (years.length > 0) {
         document.getElementById('stat-years').textContent = `${Math.min(...years)}–${Math.max(...years)}`;
       }
+
+      // Update Part counts on interactive diagram
+      const p1Count = allPapers.filter(p => PARTS[1].moduleIds.includes(p.module)).length;
+      const p2Count = allPapers.filter(p => PARTS[2].moduleIds.includes(p.module)).length;
+      const p3Count = allPapers.filter(p => PARTS[3].moduleIds.includes(p.module)).length;
+      document.getElementById('part1-count').textContent = `${p1Count} entries`;
+      document.getElementById('part2-count').textContent = `${p2Count} entries`;
+      document.getElementById('part3-count').textContent = `${p3Count} entries`;
     }
 
-    function renderModuleCards() {
-      const grid = document.getElementById('moduleGrid');
+    function renderArchitectureCards() {
       const counts = {};
       allPapers.forEach(p => {
         counts[p.module] = (counts[p.module] || 0) + 1;
       });
 
-      grid.innerHTML = '';
-      MODULE_META.forEach(mod => {
-        const count = counts[mod.id] || 0;
-        const isActive = activeModule === mod.id;
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = `text-left p-5 rounded-md border transition-colors ${
-          isActive
-            ? 'bg-white border-lapis ring-1 ring-lapis'
-            : 'bg-white border-hairline hover:border-ink/40'
-        }`;
-        btn.innerHTML = `
-          <div class="flex items-baseline justify-between gap-2 mb-2">
-            <span class="text-xs font-mono text-stoneMuted">${mod.code}</span>
-            <span class="text-xs font-mono text-lapis tabular-nums">${count} entries</span>
-          </div>
-          <h3 class="font-serif text-lg font-semibold text-ink mb-2">${mod.title}</h3>
-          <p class="text-xs text-stoneMuted leading-relaxed">${mod.summary}</p>
-        `;
-        btn.addEventListener('click', () => {
-          activeModule = mod.id;
-          renderFilterButtons();
-          renderModuleCards();
-          renderPapers();
-          document.getElementById('literature').scrollIntoView({ behavior: 'smooth' });
+      const renderInto = (containerId, partId) => {
+        const container = document.getElementById(containerId);
+        container.innerHTML = '';
+        const modules = MODULE_META.filter(m => m.part === partId);
+        modules.forEach(mod => {
+          const count = counts[mod.id] || 0;
+          const isActive = activeModule === mod.id;
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = `text-left p-4 rounded-md border transition-all ${
+            isActive
+              ? 'bg-white border-lapis ring-1 ring-lapis shadow-sm'
+              : 'bg-white border-hairline hover:border-ink/40'
+          }`;
+          btn.innerHTML = `
+            <div class="flex items-baseline justify-between gap-2 mb-1.5">
+              <span class="text-xs font-serif font-semibold text-ink">${mod.title}</span>
+              <span class="text-[11px] font-mono text-lapis tabular-nums shrink-0">${count}</span>
+            </div>
+            <p class="text-xs text-stoneMuted leading-relaxed">${mod.summary}</p>
+          `;
+          btn.addEventListener('click', () => {
+            activePart = mod.part;
+            activeModule = mod.id;
+            renderFilters();
+            renderArchitectureCards();
+            renderPapers();
+            document.getElementById('literature').scrollIntoView({ behavior: 'smooth' });
+          });
+          container.appendChild(btn);
         });
-        grid.appendChild(btn);
-      });
+      };
+
+      renderInto('part1Grid', 'Part1');
+      renderInto('part2Grid', 'Part2');
+      renderInto('part3Grid', 'Part3');
     }
 
-    function renderFilterButtons() {
-      const container = document.getElementById('filterContainer');
-      container.innerHTML = '';
+    function selectPart(partId) {
+      activePart = partId;
+      activeModule = 'All';
+      renderFilters();
+      renderArchitectureCards();
+      renderPapers();
+      document.getElementById('literature').scrollIntoView({ behavior: 'smooth' });
+    }
 
-      const options = [{ id: 'All', label: 'All' }, ...MODULE_META.map(m => ({ id: m.id, label: m.label }))];
-      options.forEach(opt => {
-        const isActive = activeModule === opt.id;
+    function renderFilters() {
+      // 1. Part Tabs
+      const partContainer = document.getElementById('partTabsContainer');
+      partContainer.innerHTML = '';
+      PARTS.forEach(part => {
+        const isActive = activePart === part.id;
         const btn = document.createElement('button');
         btn.type = 'button';
-        btn.setAttribute('role', 'tab');
-        btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
-        btn.className = `px-3.5 py-1.5 text-xs font-medium rounded-md border transition-colors whitespace-nowrap shrink-0 ${
+        btn.className = `px-3.5 py-1.5 text-xs font-medium rounded-md border transition-colors whitespace-nowrap ${
           isActive
             ? 'bg-ink text-white border-ink'
             : 'bg-white text-stoneMuted border-hairline hover:text-ink hover:border-ink/40'
         }`;
-        btn.textContent = opt.label;
+        btn.textContent = part.label;
         btn.addEventListener('click', () => {
-          activeModule = opt.id;
-          renderFilterButtons();
-          renderModuleCards();
+          activePart = part.id;
+          activeModule = 'All';
+          renderFilters();
+          renderArchitectureCards();
           renderPapers();
         });
-        container.appendChild(btn);
+        partContainer.appendChild(btn);
+      });
+
+      // 2. Module Chips
+      const chipContainer = document.getElementById('moduleChipsContainer');
+      chipContainer.innerHTML = '';
+
+      let availableModules = MODULE_META;
+      if (activePart !== 'All') {
+        availableModules = MODULE_META.filter(m => m.part === activePart);
+      }
+
+      const chips = [{ id: 'All', label: 'All Sub-Tracks' }, ...availableModules.map(m => ({ id: m.id, label: m.label }))];
+      chips.forEach(chip => {
+        const isActive = activeModule === chip.id;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = `px-2.5 py-1 text-[11px] font-mono rounded border transition-colors whitespace-nowrap ${
+          isActive
+            ? 'bg-lapis/10 text-lapis border-lapis/40 font-semibold'
+            : 'bg-paper text-stoneMuted border-hairline hover:text-ink'
+        }`;
+        btn.textContent = chip.label;
+        btn.addEventListener('click', () => {
+          activeModule = chip.id;
+          renderFilters();
+          renderArchitectureCards();
+          renderPapers();
+        });
+        chipContainer.appendChild(btn);
       });
     }
 
     function renderPapers() {
       const query = document.getElementById('searchInput').value.trim().toLowerCase();
+      
       const filtered = allPapers.filter(p => {
+        let matchPart = true;
+        if (activePart !== 'All') {
+          const partObj = PARTS.find(pt => pt.id === activePart);
+          matchPart = partObj && partObj.moduleIds.includes(p.module);
+        }
+
         const matchMod = activeModule === 'All' || p.module === activeModule;
         const matchQuery = !query ||
           p.title.toLowerCase().includes(query) ||
           p.venue.toLowerCase().includes(query) ||
           p.pub.toLowerCase().includes(query) ||
           p.subtrack.toLowerCase().includes(query);
-        return matchMod && matchQuery;
+        return matchPart && matchMod && matchQuery;
       });
 
+      const partObj = PARTS.find(pt => pt.id === activePart);
       const modObj = MODULE_META.find(m => m.id === activeModule);
-      const scopeLabel = modObj ? ` in ${modObj.label}` : '';
+      const scopeLabel = modObj ? ` in ${modObj.label}` : (partObj && partObj.id !== 'All' ? ` in ${partObj.label}` : '');
       document.getElementById('countDisplay').textContent = `Showing ${filtered.length} of ${allPapers.length} entries${scopeLabel}`;
 
       const container = document.getElementById('papersContainer');
@@ -475,8 +579,8 @@
       if (filtered.length === 0) {
         container.innerHTML = `
           <div class="py-12 px-6 bg-white border border-hairline rounded-md text-center">
-            <p class="text-sm font-medium text-ink mb-2">No matching papers found</p>
-            <p class="text-xs text-stoneMuted">Try clearing your search query or switching to All modules.</p>
+            <p class="text-sm font-medium text-ink mb-1">No matching papers found</p>
+            <p class="text-xs text-stoneMuted">Try clearing your search query or selecting All Literature.</p>
           </div>
         `;
         return;
@@ -492,7 +596,7 @@
       sortedYears.forEach(year => {
         const section = document.createElement('div');
         section.innerHTML = `
-          <div class="flex items-baseline justify-between border-b border-ink/20 pb-2 mb-4">
+          <div class="flex items-baseline justify-between border-b border-ink/20 pb-2 mb-3">
             <h3 class="font-serif text-xl font-semibold text-ink tabular-nums">${year}</h3>
             <span class="text-xs font-mono text-stoneMuted tabular-nums">${grouped[year].length} entries</span>
           </div>
@@ -502,39 +606,37 @@
 
         grouped[year].forEach(p => {
           const row = document.createElement('div');
-          row.className = 'paper-row px-5 py-4 flex flex-col md:flex-row md:items-center justify-between gap-4';
+          row.className = 'paper-row px-5 py-3.5 flex flex-col md:flex-row md:items-center justify-between gap-3';
 
           const modMeta = MODULE_META.find(m => m.id === p.module);
           const modLabel = modMeta ? modMeta.label : p.module;
 
           const titleNode = p.url
-            ? `<a href="${p.url}" target="_blank" rel="noopener noreferrer" class="text-[15px] font-semibold text-ink hover:text-lapis hover:underline underline-offset-4 leading-snug">${p.title}</a>`
-            : `<span class="text-[15px] font-semibold text-ink leading-snug">${p.title}</span>`;
+            ? `<a href="${p.url}" target="_blank" rel="noopener noreferrer" class="text-[14.5px] font-semibold text-ink hover:text-lapis hover:underline underline-offset-4 leading-snug">${p.title}</a>`
+            : `<span class="text-[14.5px] font-semibold text-ink leading-snug">${p.title}</span>`;
 
           const actionLinks = [];
           if (p.url) {
-            actionLinks.push(`<a href="${p.url}" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 text-xs font-medium text-ink border border-hairline rounded-md bg-paper hover:border-ink/40 transition-colors whitespace-nowrap shrink-0">Paper</a>`);
+            actionLinks.push(`<a href="${p.url}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 text-[11px] font-mono text-ink border border-hairline rounded bg-paper hover:border-ink/40 transition-colors whitespace-nowrap">Paper</a>`);
           }
           if (p.github) {
-            actionLinks.push(`<a href="${p.github}" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 text-xs font-medium text-lapis border border-hairline rounded-md bg-white hover:border-lapis transition-colors whitespace-nowrap shrink-0">Code / Project</a>`);
+            actionLinks.push(`<a href="${p.github}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 text-[11px] font-mono text-lapis border border-hairline rounded bg-white hover:border-lapis transition-colors whitespace-nowrap">Code</a>`);
           }
 
           row.innerHTML = `
             <div class="flex-1 min-w-0">
-              <div class="mb-1.5">${titleNode}</div>
+              <div class="mb-1">${titleNode}</div>
               <div class="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-stoneMuted">
                 <span class="font-mono tabular-nums text-ink">${p.date}</span>
                 <span aria-hidden="true">·</span>
                 <span class="font-medium text-lapis">${modLabel}</span>
-                <span aria-hidden="true">·</span>
-                <span>${p.subtrack}</span>
                 <span aria-hidden="true">·</span>
                 <span>${p.venue}</span>
                 <span aria-hidden="true">·</span>
                 <span>${p.pub}</span>
               </div>
             </div>
-            <div class="flex items-center gap-2 shrink-0">
+            <div class="flex items-center gap-1.5 shrink-0">
               ${actionLinks.join('')}
             </div>
           `;
@@ -558,26 +660,23 @@
           text = await res.text();
         }
         parseReadme(text);
-        renderModuleCards();
-        renderFilterButtons();
+        renderArchitectureCards();
+        renderFilters();
         renderPapers();
       } catch (err) {
         console.error(err);
         document.getElementById('countDisplay').textContent = 'Unable to load catalog';
-        document.getElementById('papersContainer').innerHTML = `
-          <div class="py-10 px-6 bg-white border border-hairline rounded-md">
-            <p class="text-sm font-medium text-terracotta">Failed to load literature index from README.md.</p>
-          </div>
-        `;
       }
     }
 
     document.getElementById('searchInput').addEventListener('input', renderPapers);
     document.getElementById('resetModuleBtn').addEventListener('click', () => {
+      activePart = 'All';
       activeModule = 'All';
-      renderFilterButtons();
-      renderModuleCards();
+      renderFilters();
+      renderArchitectureCards();
       renderPapers();
+      document.getElementById('literature').scrollIntoView({ behavior: 'smooth' });
     });
     document.getElementById('copyBibBtn').addEventListener('click', async () => {
       const text = document.getElementById('bibtexBlock').textContent;
