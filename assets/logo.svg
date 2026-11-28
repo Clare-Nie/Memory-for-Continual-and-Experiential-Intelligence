@@ -33,8 +33,8 @@
     <rect x="14" y="16" width="68" height="20" rx="4" fill="#EFF6FF"/>
     <text x="48" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" fill="#1E3A8A" text-anchor="middle">PART I</text>
     <text x="90" y="31" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#0F172A">General Memory</text>
-    <text x="14" y="60" font-family="ui-sans-serif, sans-serif" font-size="11" fill="#475569">• Foundations &amp; Taxonomies</text>
-    <text x="14" y="78" font-family="ui-sans-serif, sans-serif" font-size="11" fill="#475569">• System Architectures &amp; Native Memory</text>
+    <text x="14" y="60" font-family="ui-sans-serif, sans-serif" font-size="11" fill="#475569">• System Architectures &amp; Native Memory</text>
+    <text x="14" y="78" font-family="ui-sans-serif, sans-serif" font-size="11" fill="#475569">• Parametric States &amp; Test-Time Optimization</text>
     <text x="14" y="96" font-family="ui-sans-serif, sans-serif" font-size="11" fill="#475569">• Multimodal, Latent RAG &amp; Personalization</text>
 
     <!-- Arrow 1 -> 2 -->
@@ -62,10 +62,10 @@
     <rect x="618" y="0" width="270" height="4" rx="2" fill="#9A3412"/>
     <rect x="632" y="16" width="76" height="20" rx="4" fill="#FFF7ED"/>
     <text x="670" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" fill="#9A3412" text-anchor="middle">PART III</text>
-    <text x="716" y="31" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#0F172A">Benchmarks</text>
-    <text x="632" y="60" font-family="ui-sans-serif, sans-serif" font-size="11" fill="#475569">• Long-Horizon Recall &amp; Retention</text>
-    <text x="632" y="78" font-family="ui-sans-serif, sans-serif" font-size="11" fill="#475569">• Selective Forgetting &amp; Validity</text>
-    <text x="632" y="96" font-family="ui-sans-serif, sans-serif" font-size="11" fill="#475569">• Embodied Control &amp; Alignment</text>
+    <text x="716" y="31" font-family="Georgia, serif" font-size="14.5" font-weight="700" fill="#0F172A">Surveys &amp; Benchmarks</text>
+    <text x="632" y="60" font-family="ui-sans-serif, sans-serif" font-size="11" fill="#475569">• System Surveys &amp; Theoretical Taxonomies</text>
+    <text x="632" y="78" font-family="ui-sans-serif, sans-serif" font-size="11" fill="#475569">• Long-Horizon Recall &amp; Selective Forgetting</text>
+    <text x="632" y="96" font-family="ui-sans-serif, sans-serif" font-size="11" fill="#475569">• Embodied Control &amp; Alignment Suites</text>
   </g>
 
   <!-- Bottom Lifecycle Flow -->

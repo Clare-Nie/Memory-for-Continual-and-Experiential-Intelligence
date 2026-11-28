@@ -178,11 +178,11 @@
           <!-- Flow Part 3 -->
           <button type="button" onclick="selectPart('Part3')" class="text-left p-4 rounded-md border border-terracotta/30 bg-orange-50/30 hover:border-terracotta hover:bg-orange-50/60 transition-all group">
             <div class="flex items-center justify-between mb-2">
-              <span class="text-[11px] font-mono font-bold text-terracotta">PART III · 评测基准</span>
+              <span class="text-[11px] font-mono font-bold text-terracotta">PART III · 综述与评测</span>
               <span class="text-xs font-mono text-terracotta/80" id="part3-count">-- entries</span>
             </div>
-            <h3 class="font-serif text-base font-semibold text-ink group-hover:text-terracotta transition-colors">Benchmarks &amp; Eval</h3>
-            <p class="text-xs text-stoneMuted mt-1">Long-Horizon Recall, Selective Forgetting, Dynamic Alignment &amp; Control.</p>
+            <h3 class="font-serif text-base font-semibold text-ink group-hover:text-terracotta transition-colors">Surveys &amp; Benchmarks</h3>
+            <p class="text-xs text-stoneMuted mt-1">Foundational Surveys, Taxonomies, Long-Horizon Retention &amp; Policy Control.</p>
             <div class="mt-3 flex items-center gap-1.5 text-[11px] font-medium text-terracotta">
               <span>Filter Part III</span>
               <span class="group-hover:translate-x-1 transition-transform">→</span>
@@ -240,9 +240,9 @@
       <div>
         <div class="flex items-center gap-2 mb-3">
           <span class="px-2 py-0.5 rounded text-[11px] font-mono font-bold bg-terracotta/10 text-terracotta">PART III</span>
-          <h3 class="font-serif text-lg font-semibold text-ink">Benchmarks &amp; Evaluation · 评测与基准</h3>
+          <h3 class="font-serif text-lg font-semibold text-ink">Surveys &amp; Benchmarks · 综述与评测基准</h3>
         </div>
-        <div class="grid grid-cols-1 gap-3" id="part3Grid"></div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3" id="part3Grid"></div>
       </div>
     </section>
 
@@ -315,14 +315,13 @@
   <script>
     const PARTS = [
       { id: 'All', label: 'All Literature', badge: 'All' },
-      { id: 'Part1', label: 'Part I · General Memory', badge: '通用记忆', moduleIds: ['Foundations', 'Architecture', 'Parametric', 'Personalization', 'Multimodal', 'Retrieval'] },
+      { id: 'Part1', label: 'Part I · General Memory', badge: '通用记忆', moduleIds: ['Architecture', 'Parametric', 'Personalization', 'Multimodal', 'Retrieval'] },
       { id: 'Part2', label: 'Part II · Downstream Tasks', badge: '下游任务', moduleIds: ['Continual', 'VLA', 'World'] },
-      { id: 'Part3', label: 'Part III · Benchmarks', badge: '评测基准', moduleIds: ['Evaluation'] }
+      { id: 'Part3', label: 'Part III · Surveys & Benchmarks', badge: '综述与评测', moduleIds: ['Foundations', 'Evaluation'] }
     ];
 
     const MODULE_META = [
       // Part I
-      { id: 'Foundations', part: 'Part1', label: 'Foundations', title: 'Foundations & Theory', summary: 'Taxonomies, modular memory critiques, and experiential intelligence boundaries.' },
       { id: 'Architecture', part: 'Part1', label: 'Architectures', title: 'System Architectures', summary: 'Agent OS paging, hierarchical stores, separable KV & sparse attention (Engram, DSA, YOCO).' },
       { id: 'Parametric', part: 'Part1', label: 'Parametric', title: 'Parametric & Native Memory', summary: 'Test-time memory (TTT, Titans), native memory banks (MemOnce, MemoryLLM), and latent memory.' },
       { id: 'Personalization', part: 'Part1', label: 'Personalization', title: 'Personalized Memory', summary: 'Visual concepts, camera-roll assistants, core memory trees, and preference alignment.' },
@@ -335,6 +334,7 @@
       { id: 'World', part: 'Part2', label: 'World Models', title: 'World Models & Simulation', summary: 'Spatial 3D memory, interactive video rollouts, JEPA latent prediction, and unified world models.' },
 
       // Part III
+      { id: 'Foundations', part: 'Part3', label: 'Surveys', title: 'Surveys & Foundations', summary: 'System surveys, taxonomies, and critiques separating external memos from true experiential memory.' },
       { id: 'Evaluation', part: 'Part3', label: 'Benchmarks', title: 'Benchmarks & Evaluation', summary: 'Evaluation suites testing long-horizon recall, selective forgetting, and embodied control.' }
     ];
 
@@ -343,7 +343,7 @@
     let activeModule = 'All';
 
     function mapSectionToModule(heading) {
-      if (/Foundations/i.test(heading)) return 'Foundations';
+      if (/Surveys/i.test(heading) || /Foundations/i.test(heading)) return 'Foundations';
       if (/Architectures/i.test(heading)) return 'Architecture';
       if (/Parametric/i.test(heading)) return 'Parametric';
       if (/Personalized/i.test(heading)) return 'Personalization';

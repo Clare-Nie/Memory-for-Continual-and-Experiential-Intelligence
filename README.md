@@ -26,9 +26,9 @@
                                      ▼
  ┌────────────────────────────────────────────────────────────────────────┐
  │                   PART I: GENERAL MEMORY SYSTEMS                       │
- │  • Foundations & Theory       • System Architectures                   │
- │  • Parametric & Native        • Personalized Memory                    │
- │  • Multimodal & Streaming     • Retrieval & Latent RAG                 │
+ │  • System Architectures       • Parametric & Native                    │
+ │  • Personalized Memory        • Multimodal & Streaming                 │
+ │  • Retrieval & Latent RAG                                              │
  └───────────────────┬────────────────────────────────┬───────────────────┘
                      │ 02 Consolidate                 │ 03 Utilize & Retrieve
                      ▼                                ▼
@@ -36,11 +36,12 @@
  │                PART II: DOWNSTREAM TASKS & EMBODIMENT                  │
  │  • Continual Learning   • Embodied VLA   • World Models                │
  └───────────────────────────────────┬────────────────────────────────────┘
-                                     │ 04 Update & Close Loop
+                                     │ 04 Evaluate & Synthesize
                                      ▼
  ┌────────────────────────────────────────────────────────────────────────┐
- │                PART III: BENCHMARKS & EVALUATION                       │
- │  • Retention & Recall   • Selective Forgetting   • Policy Execution    │
+ │             PART III: SURVEYS, BENCHMARKS & EVALUATION                 │
+ │  • Surveys & Foundations      • Long-Horizon Recall & Retention        │
+ │  • Selective Forgetting       • Embodied Policy Evaluation             │
  └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -50,37 +51,15 @@
 
 | Part | Research Modules | Focus |
 | :--- | :--- | :--- |
-| **🏛️ Part I: General Memory**<br>*(通用记忆)* | • [Foundations & Theory](#foundations-theory)<br>• [System Architectures](#system-architectures)<br>• [Parametric & Native Memory](#parametric-native-memory)<br>• [Personalized Memory](#personalized-memory)<br>• [Multimodal & Streaming](#multimodal-streaming)<br>• [Retrieval & Latent RAG](#retrieval-latent-rag) | Internalizing, compressing, and structuring experience into scalable memory representations. |
+| **🏛️ Part I: General Memory**<br>*(通用记忆)* | • [System Architectures](#system-architectures)<br>• [Parametric & Native Memory](#parametric-native-memory)<br>• [Personalized Memory](#personalized-memory)<br>• [Multimodal & Streaming](#multimodal-streaming)<br>• [Retrieval & Latent RAG](#retrieval-latent-rag) | Internalizing, compressing, and structuring experience into scalable memory representations. |
 | **🚀 Part II: Downstream Tasks**<br>*(下游任务与具身)* | • [Continual Learning](#continual-learning)<br>• [Embodied VLA & Robotics](#embodied-vla-robotics)<br>• [World Models & Simulation](#world-models-simulation) | Applying consolidated experience to lifelong adaptation, robot control, and world imagination. |
-| **📊 Part III: Benchmarks**<br>*(评测与基准)* | • [Benchmarks & Evaluation](#benchmarks-evaluation) | Measuring retention, forgetting, preference alignment, and real-world task execution. |
+| **📊 Part III: Surveys & Benchmarks**<br>*(综述与评测基准)* | • [Surveys & Foundations](#surveys-foundations)<br>• [Benchmarks & Evaluation](#benchmarks-evaluation) | System surveys, taxonomies, retention tests, forgetting benchmarks, and task evaluation. |
 
 <br>
 
 ---
 
 # 🏛️ Part I: General Memory Systems
-
----
-
-## 📚 Foundations & Theory
-
-> Foundational surveys, position papers, and theoretical critiques framing memory as the bridge between in-context learning, in-weight learning, and experiential intelligence.
-
-| Date | Paper Title | Venue | Publication | GitHub / Stars |
-| :--- | :--- | :--- | :--- | :--- |
-| 2026.04 | When Continual Learning Moves to Memory: A Study of Experience Reuse in LLM Agents | Research Study | arXiv | - |
-| 2026.04 | Contextual Agentic Memory is a Memo, Not True Memory | Theoretical Critique | arXiv | - |
-| 2026.03 | [Survey on AI Memory: Theories, Taxonomies, Evaluations, and Emerging Trends](https://baijia.online/homepage/survey/Survey%20on%20AI%20Memory.pdf) | BaiJia AI / BUPT / Huawei | Preprint | [BAI-LAB/Survey-on-AI-Memory](https://github.com/BAI-LAB/Survey-on-AI-Memory) |
-| 2026.03 | Position: Modular Memory is the Key to Continual Learning Agents | Continual Learning Community | ICML 2026 Spotlight | - |
-| 2026.02 | [Anatomy of Agentic Memory: Taxonomy and Empirical Analysis of Evaluation and System Limitations](https://arxiv.org/abs/2602.19320) | Agentic Memory Research Team | arXiv | [FredJiang0324/Anatomy-of-Agentic-Memory](https://github.com/FredJiang0324/Anatomy-of-Agentic-Memory) <br> ![GitHub stars](https://badgen.net/github/stars/FredJiang0324/Anatomy-of-Agentic-Memory?icon=github) |
-| 2025.12 | [Memory in the Age of AI Agents: A Survey](https://arxiv.org/abs/2512.13564) | NUS / Renmin University of China / Fudan / PKU / OPPO | arXiv | [Shichun-Liu/Agent-Memory-Paper-List](https://github.com/Shichun-Liu/Agent-Memory-Paper-List) |
-| 2025.04 | [A Survey of Personalization: From RAG to Agent](https://arxiv.org/abs/2504.10147) | Applied Machine Learning Lab | arXiv | [Applied-Machine-Learning-Lab/Awesome-Personalized-RAG-Agent](https://github.com/Applied-Machine-Learning-Lab/Awesome-Personalized-RAG-Agent) |
-| 2025.01 | Retrieval-Augmented Generation with Graphs (GraphRAG Survey) | GraphRAG Research | arXiv | - |
-| 2025.01 | [Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG](https://arxiv.org/abs/2501.09136) | Southeast University / Nanjing University / UGA / Alibaba | arXiv | - |
-| 2024.12 | [Personalized Multimodal Large Language Models: A Survey](https://arxiv.org/abs/2412.02142) | Adobe Research / UCSD / Salesforce / Amazon / Rochester | arXiv | - |
-| 2024.10 | [Personalization of Large Language Models: A Survey](https://arxiv.org/abs/2411.00027) | Adobe Research / UCSD / Salesforce / Amazon | arXiv | - |
-
-<br>
 
 ---
 
@@ -438,11 +417,29 @@
 
 ---
 
-<br>
+# 📊 Part III: Surveys, Benchmarks & Evaluation
 
 ---
 
-# 📊 Part III: Benchmarks & Evaluation
+## 📚 Surveys & Foundations
+
+> Foundational surveys, position papers, and theoretical critiques framing memory as the bridge between in-context learning, in-weight learning, and experiential intelligence.
+
+| Date | Paper Title | Venue | Publication | GitHub / Stars |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026.04 | When Continual Learning Moves to Memory: A Study of Experience Reuse in LLM Agents | Research Study | arXiv | - |
+| 2026.04 | Contextual Agentic Memory is a Memo, Not True Memory | Theoretical Critique | arXiv | - |
+| 2026.03 | [Survey on AI Memory: Theories, Taxonomies, Evaluations, and Emerging Trends](https://baijia.online/homepage/survey/Survey%20on%20AI%20Memory.pdf) | BaiJia AI / BUPT / Huawei | Preprint | [BAI-LAB/Survey-on-AI-Memory](https://github.com/BAI-LAB/Survey-on-AI-Memory) |
+| 2026.03 | Position: Modular Memory is the Key to Continual Learning Agents | Continual Learning Community | ICML 2026 Spotlight | - |
+| 2026.02 | [Anatomy of Agentic Memory: Taxonomy and Empirical Analysis of Evaluation and System Limitations](https://arxiv.org/abs/2602.19320) | Agentic Memory Research Team | arXiv | [FredJiang0324/Anatomy-of-Agentic-Memory](https://github.com/FredJiang0324/Anatomy-of-Agentic-Memory) <br> ![GitHub stars](https://badgen.net/github/stars/FredJiang0324/Anatomy-of-Agentic-Memory?icon=github) |
+| 2025.12 | [Memory in the Age of AI Agents: A Survey](https://arxiv.org/abs/2512.13564) | NUS / Renmin University of China / Fudan / PKU / OPPO | arXiv | [Shichun-Liu/Agent-Memory-Paper-List](https://github.com/Shichun-Liu/Agent-Memory-Paper-List) |
+| 2025.04 | [A Survey of Personalization: From RAG to Agent](https://arxiv.org/abs/2504.10147) | Applied Machine Learning Lab | arXiv | [Applied-Machine-Learning-Lab/Awesome-Personalized-RAG-Agent](https://github.com/Applied-Machine-Learning-Lab/Awesome-Personalized-RAG-Agent) |
+| 2025.01 | Retrieval-Augmented Generation with Graphs (GraphRAG Survey) | GraphRAG Research | arXiv | - |
+| 2025.01 | [Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG](https://arxiv.org/abs/2501.09136) | Southeast University / Nanjing University / UGA / Alibaba | arXiv | - |
+| 2024.12 | [Personalized Multimodal Large Language Models: A Survey](https://arxiv.org/abs/2412.02142) | Adobe Research / UCSD / Salesforce / Amazon / Rochester | arXiv | - |
+| 2024.10 | [Personalization of Large Language Models: A Survey](https://arxiv.org/abs/2411.00027) | Adobe Research / UCSD / Salesforce / Amazon | arXiv | - |
+
+<br>
 
 ---
 
