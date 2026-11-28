@@ -10,35 +10,40 @@
   <img src="https://img.shields.io/badge/Coverage-2022–2026-4338CA?style=flat-square" alt="Coverage 2022-2026">
 </p>
 
-> A curated paper list and frontier index for **Memory for Continual and Experiential Intelligence** — organizing how intelligent systems compress historical context and past experience for faster, better execution of future tasks.
-
-[Project Page](https://clare-nie.github.io/Memory-for-Continual-and-Experiential-Intelligence/)
+> A curated paper list and frontier index for **Memory for Continual and Experiential Intelligence** — organizing how intelligent systems compress historical context and experience for faster, better execution of future tasks.
 
 ---
 
 ## 📖 Overview
 
 **What is this repository?**  
-**Memory for Continual and Experiential Intelligence** is a structured, continually updated research index tracking papers, model architectures, production systems, and evaluation benchmarks from 2022 to 2026 across LLMs, MLLMs, autonomous agents, embodied VLA, and world models.
+A curated, continually updated research index covering **230+ papers, systems, and benchmarks (2022–2026)** on memory across LLMs, MLLMs, autonomous agents, embodied VLA, and world models.
 
-**Core Perspective: Memory as Historical Context Compression**  
-At its essence, **memory is the compression of historical context and experience in order to solve future tasks faster and better**. Static models either discard past interactions or re-read raw histories at prohibitive KV-cache and latency cost. True experiential memory distills noisy trajectories, observations, user preferences, and environment dynamics into compact, reusable structures—whether external graphs, sparse KV banks, latent states, or model weights—so future reasoning, adaptation, and control become both more efficient and more capable.
+**Core Thesis & The 4-Stage Memory Lifecycle**  
+At its essence, **memory is the compression of historical context and past experience so that future tasks can be solved faster and better**. Rather than re-reading raw interaction histories at unbounded KV-cache and latency cost, intelligent systems organize memory across four interconnected stages:
+
+| Stage | Core Purpose | Representative Mechanisms |
+| :--- | :--- | :--- |
+| **1. Construction** | Compress raw context & experience | Filtering, chunking, episodic capture, latent & visual concept encoding |
+| **2. Consolidation** | Structure & internalize knowledge | Memory graphs, hierarchical OS trees, test-time states, parametric weights |
+| **3. Utilization** | Accelerate & improve future tasks | Dual-route / latent RAG, sparse lookup, preference steering, policy & world rollout |
+| **4. Updating** | Evolve & keep memory valid over time | Conflict resolution, continual meta-learning, runtime RL, selective forgetting |
 
 **What does this repository include?**  
-The catalog is organized into ten interconnected research modules:
+Ten structured research modules spanning foundations, core mechanisms, and downstream intelligence:
 
-| Module | What It Covers |
-| :--- | :--- |
-| **Surveys & Theoretical Foundations** | Foundational surveys, taxonomies, and theoretical critiques distinguishing static external memos from true experiential memory. |
-| **Foundational Memory Architectures** | Agent memory OS and paging, separable KV and sparse attention infrastructure (Engram, DSA, YOCO), and production memory systems. |
-| **Parametric & Native Memory** | Internalizing compressed history into test-time states (TTT, Titans), neural weights, native memory banks (MemOnce, MemoryLLM), and multi-agent latent memory. |
-| **Personalized Memory & Alignment** | User-specific visual concept memory, camera-roll and egocentric assistants, evolving core memory trees, and dynamic preference alignment. |
-| **Multimodal & Streaming Memory** | Continuous audiovisual memory, long-video reasoning agents, and full-duplex streaming models for real-time interaction. |
-| **Memory Retrieval & Latent RAG** | Structured GraphRAG substrates, hippo-inspired associative retrieval, evolvable latent RAG, and omni-modal embedding retrieval. |
-| **Memory for Continual Learning** | Self-evolving memory contents, learnable memory skills, runtime experiential RL, and continual adaptation without catastrophic forgetting. |
-| **Memory for VLA & Embodied AI** | Perceptual-cognitive robotic history, multi-scale embodied memory, and world-action policy models for long-horizon control. |
-| **Memory for World Models** | Spatial 3D memory, interactive video rollouts, JEPA representation prediction, and unified understanding–generation–action models. |
-| **Benchmarks & Evaluation** | Benchmarks for long-horizon recall, selective forgetting, continual task streams, personalized alignment, and embodied memory. |
+| # | Module | Focus & Scope |
+| :---: | :--- | :--- |
+| **01** | [Surveys & Theoretical Foundations](#surveys--theoretical-foundations) | Taxonomies, modular memory critiques, and the boundary between static memos and experiential memory. |
+| **02** | [Foundational Memory Architectures](#foundational-memory-architectures) | Agent memory OS/paging, separable KV & sparse attention (Engram, DSA, YOCO), and production infra. |
+| **03** | [Parametric & Native Memory](#parametric--native-memory) | Test-time memory (TTT, Titans), neural weights, native memory banks (MemOnce, MemoryLLM), and multi-agent latent memory. |
+| **04** | [Personalized Memory & Alignment](#personalized-memory--alignment) | User-specific visual concepts, camera-roll & egocentric memory, core memory trees, and preference alignment. |
+| **05** | [Multimodal & Streaming Memory](#multimodal--streaming-memory) | Lifelong audiovisual memory, long-video reasoning agents, and full-duplex streaming interaction. |
+| **06** | [Memory Retrieval & Latent RAG](#memory-retrieval--latent-rag) | Structured GraphRAG, associative retrieval, evolvable latent RAG, and omni-modal embedding retrieval. |
+| **07** | [Memory for Continual Learning](#memory-for-continual-learning) | Self-evolving memory contents, learnable memory skills, runtime RL, and continual adaptation without forgetting. |
+| **08** | [Memory for VLA & Embodied AI](#memory-for-vla--embodied-ai) | Perceptual-cognitive robotic history, multi-scale embodied memory, and world-action policy learning. |
+| **09** | [Memory for World Models](#memory-for-world-models) | Spatial 3D memory, interactive video rollouts, JEPA state prediction, and unified world models. |
+| **10** | [Benchmarks & Evaluation](#benchmarks--evaluation) | Benchmarks for long-horizon recall, selective forgetting, continual task streams, personalization, and robotics. |
 
 ## 📑 Table of Contents
 
@@ -159,7 +164,7 @@ The catalog is organized into ten interconnected research modules:
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
 | :--- | :--- | :--- | :--- | :--- |
 | 2026.07 | [Metis: Memory Foundation Model](https://arxiv.org/abs/2607.26760) | Foundation Model Research | arXiv | - |
-| 2026.05 | [$\delta$-mem: Efficient Online Memory for Large Language Models](https://arxiv.org/abs/2605.12357) | SUTD / DeCLaRe Lab | arXiv | [declare-lab/delta-Mem](https://github.com/declare-lab/delta-Mem) <br> ![GitHub stars](https://badgen.net/github/stars/declare-lab/delta-Mem?icon=github) |
+| 2026.05 | [δ-mem: Efficient Online Memory for Large Language Models](https://arxiv.org/abs/2605.12357) | SUTD / DeCLaRe Lab | arXiv | [declare-lab/delta-Mem](https://github.com/declare-lab/delta-Mem) <br> ![GitHub stars](https://badgen.net/github/stars/declare-lab/delta-Mem?icon=github) |
 | 2026.05 | Mela: Test-Time Memory Consolidation based on Transformation Hypothesis | Test-Time Memory Research | arXiv | - |
 | 2026.05 | Mem-W: Latent Memory-Native GUI Agents | Agentic GUI Research | arXiv | - |
 | 2026.02 | Memory Caching: RNNs with Growing Memory | Google Research | arXiv | - |
@@ -367,7 +372,7 @@ The catalog is organized into ten interconnected research modules:
 | 2026.06 | Qwen-RobotWorld Technical Report: Unifying Embodied World Modeling through Language-Conditioned Video Generation | Qwen Team | arXiv | - |
 | 2026.06 | Qwen-RobotManip Technical Report: Alignment Unlocks Scale for Robotic Manipulation Foundation Models | Qwen Team | arXiv | - |
 | 2026.06 | Qwen-RobotNav Technical Report: A Scalable Navigation Model Designed for an Agentic Navigation System | Qwen Team | arXiv | - |
-| 2026.04 | [$\pi_{0.7}$: A Steerable Generalist Robotic Foundation Model with Emergent Capabilities](https://arxiv.org/abs/2604.15483) | Physical Intelligence | arXiv | - |
+| 2026.04 | [π0.7: A Steerable Generalist Robotic Foundation Model with Emergent Capabilities](https://arxiv.org/abs/2604.15483) | Physical Intelligence | arXiv | - |
 | 2026.04 | [Learning to Forget -- Hierarchical Episodic Memory for Lifelong Robot Deployment](https://arxiv.org/abs/2604.11306) | Karlsruhe Institute of Technology | arXiv | - |
 | 2026.03 | [MEM: Multi-Scale Embodied Memory for Vision Language Action Models](https://arxiv.org/abs/2603.03596) | Physical Intelligence / Stanford / UC Berkeley | arXiv | - |
 | 2025.10 | [MemER: Scaling Up Memory for Robot Control via Experience Retrieval](https://arxiv.org/abs/2510.20328) | Stanford University | ICLR 2026 | [Project Page](https://jen-pan.github.io/memer/) |

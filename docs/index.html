@@ -82,7 +82,7 @@
 
   <main class="flex-1">
     <!-- Hero Section -->
-    <section id="overview" class="max-w-6xl mx-auto px-6 pt-14 pb-12 border-b border-hairline">
+    <section id="overview" class="scroll-mt-20 max-w-6xl mx-auto px-6 pt-14 pb-12 border-b border-hairline">
       <p class="text-xs font-medium tracking-widest uppercase text-stoneMuted mb-4">
         Curated Research Index · 2022–2026
       </p>
@@ -90,11 +90,11 @@
         Memory for Continual and Experiential Intelligence
       </h1>
       <p class="text-base sm:text-lg text-stoneMuted max-w-3xl leading-relaxed mb-10">
-        At its core, memory is the compression of historical context and experience for faster, better execution of future tasks. This repository curates frontier papers, system architectures, and benchmarks across ten modules—spanning foundational memory infra, parametric &amp; native memory, personalization, multimodal streaming, latent RAG, continual learning, embodied VLA, world models, and evaluation.
+        At its core, memory is the compression of historical context and experience for faster, better execution of future tasks. This repository organizes frontier papers, architectures, and benchmarks across ten research modules and four core memory operations.
       </p>
 
       <!-- Full-width 4-column Tabular KPI Strip -->
-      <div class="grid grid-cols-2 lg:grid-cols-4 border border-hairline bg-white rounded-md divide-y lg:divide-y-0 lg:divide-x divide-hairline">
+      <div class="grid grid-cols-2 lg:grid-cols-4 border border-hairline bg-white rounded-md divide-y lg:divide-y-0 lg:divide-x divide-hairline mb-6">
         <div class="px-6 py-5">
           <div class="font-mono text-3xl font-medium text-ink tabular-nums" id="stat-papers">--</div>
           <div class="text-xs font-medium text-stoneMuted mt-1">Papers &amp; Systems Indexed</div>
@@ -112,10 +112,34 @@
           <div class="text-xs font-medium text-stoneMuted mt-1">Chronological Coverage</div>
         </div>
       </div>
+
+      <!-- 4-Stage Memory Lifecycle Strip -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border border-hairline bg-limestone/35 rounded-md divide-y sm:divide-y-0 sm:divide-x divide-hairline">
+        <div class="px-5 py-4">
+          <div class="text-[11px] font-mono font-medium text-lapis mb-1">01 · CONSTRUCTION</div>
+          <div class="font-serif text-base font-semibold text-ink mb-1">Compress Context</div>
+          <p class="text-xs text-stoneMuted leading-relaxed">Filter, encode, and distill raw histories, streams, and trajectories into compact units.</p>
+        </div>
+        <div class="px-5 py-4">
+          <div class="text-[11px] font-mono font-medium text-forest mb-1">02 · CONSOLIDATION</div>
+          <div class="font-serif text-base font-semibold text-ink mb-1">Structure &amp; Store</div>
+          <p class="text-xs text-stoneMuted leading-relaxed">Organize and internalize across graphs, OS hierarchies, latent banks, or neural weights.</p>
+        </div>
+        <div class="px-5 py-4">
+          <div class="text-[11px] font-mono font-medium text-terracotta mb-1">03 · UTILIZATION</div>
+          <div class="font-serif text-base font-semibold text-ink mb-1">Retrieve &amp; Act</div>
+          <p class="text-xs text-stoneMuted leading-relaxed">Route, recall, and condition to accelerate reasoning, personalization, and control.</p>
+        </div>
+        <div class="px-5 py-4">
+          <div class="text-[11px] font-mono font-medium text-ink mb-1">04 · UPDATING</div>
+          <div class="font-serif text-base font-semibold text-ink mb-1">Evolve &amp; Forget</div>
+          <p class="text-xs text-stoneMuted leading-relaxed">Resolve conflicts, meta-evolve memory skills, and prune stale knowledge over time.</p>
+        </div>
+      </div>
     </section>
 
     <!-- Research Modules Map -->
-    <section id="modules" class="max-w-6xl mx-auto px-6 py-14 border-b border-hairline">
+    <section id="modules" class="scroll-mt-20 max-w-6xl mx-auto px-6 py-14 border-b border-hairline">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
         <div>
           <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-ink tracking-tight">Research Architecture</h2>
@@ -134,7 +158,7 @@
     </section>
 
     <!-- Literature Catalog -->
-    <section id="literature" class="max-w-6xl mx-auto px-6 py-14 border-b border-hairline">
+    <section id="literature" class="scroll-mt-20 max-w-6xl mx-auto px-6 py-14 border-b border-hairline">
       <div class="flex flex-col gap-6 mb-8">
         <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
           <div>
@@ -166,7 +190,7 @@
     </section>
 
     <!-- Citation -->
-    <section id="citation" class="max-w-6xl mx-auto px-6 py-14">
+    <section id="citation" class="scroll-mt-20 max-w-6xl mx-auto px-6 py-14">
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-4">
         <div>
           <h2 class="font-serif text-2xl font-semibold text-ink tracking-tight">Citation</h2>
@@ -189,6 +213,7 @@
     <div class="max-w-6xl mx-auto px-6 py-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-stoneMuted">
       <span>Memory for Continual and Experiential Intelligence · Maintained by Clare-Nie</span>
       <div class="flex items-center gap-6">
+        <a href="#overview" class="hover:text-ink hover:underline">Back to Top</a>
         <a href="https://github.com/Clare-Nie/Memory-for-Continual-and-Experiential-Intelligence" target="_blank" rel="noopener noreferrer" class="hover:text-ink hover:underline">GitHub</a>
         <a href="https://github.com/Clare-Nie/Memory-for-Continual-and-Experiential-Intelligence/issues" target="_blank" rel="noopener noreferrer" class="hover:text-ink hover:underline">Suggest a Paper</a>
       </div>
