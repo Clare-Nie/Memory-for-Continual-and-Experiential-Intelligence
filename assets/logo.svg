@@ -47,7 +47,7 @@
     <rect x="314" y="0" width="270" height="4" rx="2" fill="#0F766E"/>
     <rect x="328" y="16" width="70" height="20" rx="4" fill="#F0FDFA"/>
     <text x="363" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" fill="#0F766E" text-anchor="middle">PART II</text>
-    <text x="406" y="31" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#0F172A">Downstream Tasks</text>
+    <text x="406" y="31" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#0F172A">Other Domains</text>
     <text x="328" y="60" font-family="ui-sans-serif, sans-serif" font-size="11" fill="#475569">• Continual &amp; Lifelong Learning</text>
     <text x="328" y="78" font-family="ui-sans-serif, sans-serif" font-size="11" fill="#475569">• World Models &amp; Physical Simulation</text>
     <text x="328" y="96" font-family="ui-sans-serif, sans-serif" font-size="11" fill="#475569">• Embodied VLA &amp; Robot Manipulation</text>

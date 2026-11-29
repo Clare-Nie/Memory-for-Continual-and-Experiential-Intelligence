@@ -10,7 +10,7 @@
   <rect x="0.5" y="0.5" width="959" height="209" rx="7.5" stroke="#E2DDD2"/>
 
   <!-- Top label -->
-  <text x="480" y="24" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.5" font-weight="600" letter-spacing="2" fill="#78716C" text-anchor="middle">THE 4-STAGE MEMORY LIFECYCLE · 记忆的四大核心阶段</text>
+  <text x="480" y="24" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.5" font-weight="600" letter-spacing="2" fill="#78716C" text-anchor="middle">THE 4-STAGE MEMORY LIFECYCLE · 记忆四大核心阶段</text>
 
   <!-- 4 Cards Side by Side -->
   <!-- Card 1: 构建 -->
@@ -20,10 +20,10 @@
     <rect x="12" y="12" width="68" height="18" rx="3" fill="#EFF6FF"/>
     <text x="46" y="24" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#1E3A8A" text-anchor="middle">01 · 构建</text>
     <text x="12" y="47" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#0F172A">Construction</text>
-    <text x="12" y="63" font-family="ui-sans-serif, sans-serif" font-size="11" font-weight="600" fill="#1E3A8A">压缩与编码历史上下文</text>
-    <text x="12" y="85" font-family="ui-sans-serif, sans-serif" font-size="10.5" fill="#475569">• 过滤交互与多模态流噪声</text>
-    <text x="12" y="103" font-family="ui-sans-serif, sans-serif" font-size="10.5" fill="#475569">• 分块提取与概念表征编码</text>
-    <text x="12" y="121" font-family="ui-sans-serif, sans-serif" font-size="10.5" fill="#475569">• 瞬时经验捕获与情景沉淀</text>
+    <text x="12" y="63" font-family="ui-sans-serif, sans-serif" font-size="11" font-weight="600" fill="#1E3A8A">按形式与类别构建体系</text>
+    <text x="12" y="85" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• 形式划分：Token/参数/隐空间</text>
+    <text x="12" y="103" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• 功能分类：事实/经验/工作记忆</text>
+    <text x="12" y="121" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• 体系维护：分层调度与接口规范</text>
   </g>
 
   <!-- Arrow 1 -> 2 -->
@@ -38,10 +38,10 @@
     <rect x="12" y="12" width="68" height="18" rx="3" fill="#F0FDFA"/>
     <text x="46" y="24" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#0F766E" text-anchor="middle">02 · 巩固</text>
     <text x="12" y="47" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#0F172A">Consolidation</text>
-    <text x="12" y="63" font-family="ui-sans-serif, sans-serif" font-size="11" font-weight="600" fill="#0F766E">结构化组织与多级内化</text>
-    <text x="12" y="85" font-family="ui-sans-serif, sans-serif" font-size="10.5" fill="#475569">• 记忆图谱与分层 OS 调度</text>
-    <text x="12" y="103" font-family="ui-sans-serif, sans-serif" font-size="10.5" fill="#475569">• 隐式状态与测试时记忆 (TTT)</text>
-    <text x="12" y="121" font-family="ui-sans-serif, sans-serif" font-size="10.5" fill="#475569">• 原生记忆库与模型参数内化</text>
+    <text x="12" y="63" font-family="ui-sans-serif, sans-serif" font-size="11" font-weight="600" fill="#0F766E">经验抽象提炼与长程内化</text>
+    <text x="12" y="85" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• 瞬时交互流抽象与反思总结</text>
+    <text x="12" y="103" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• 知识图谱链接与多模态沉淀</text>
+    <text x="12" y="121" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• 测试时训练 (TTT) 与参数固化</text>
   </g>
 
   <!-- Arrow 2 -> 3 -->
@@ -56,10 +56,10 @@
     <rect x="12" y="12" width="68" height="18" rx="3" fill="#FFF7ED"/>
     <text x="46" y="24" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#9A3412" text-anchor="middle">03 · 使用</text>
     <text x="12" y="47" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#0F172A">Utilization</text>
-    <text x="12" y="63" font-family="ui-sans-serif, sans-serif" font-size="11" font-weight="600" fill="#9A3412">加速并高质量执行下游任务</text>
-    <text x="12" y="85" font-family="ui-sans-serif, sans-serif" font-size="10.5" fill="#475569">• 关联图检索与隐式 Latent RAG</text>
-    <text x="12" y="103" font-family="ui-sans-serif, sans-serif" font-size="10.5" fill="#475569">• 个性化偏好引导与交互对齐</text>
-    <text x="12" y="121" font-family="ui-sans-serif, sans-serif" font-size="10.5" fill="#475569">• 具身 VLA 控制与世界模型推演</text>
+    <text x="12" y="63" font-family="ui-sans-serif, sans-serif" font-size="11" font-weight="600" fill="#9A3412">准确检索与易理解转化</text>
+    <text x="12" y="85" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• 准确检索：稠密匹配与图遍历</text>
+    <text x="12" y="103" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• 易理解转化：重构为有效上下文</text>
+    <text x="12" y="121" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• 任务赋能：个性化对齐与具身决策</text>
   </g>
 
   <!-- Arrow 3 -> 4 -->
@@ -74,16 +74,16 @@
     <rect x="12" y="12" width="68" height="18" rx="3" fill="#EEF2FF"/>
     <text x="46" y="24" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#4338CA" text-anchor="middle">04 · 更新</text>
     <text x="12" y="47" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#0F172A">Updating</text>
-    <text x="12" y="63" font-family="ui-sans-serif, sans-serif" font-size="11" font-weight="600" fill="#4338CA">持续自进化与动态选择性遗忘</text>
-    <text x="12" y="85" font-family="ui-sans-serif, sans-serif" font-size="10.5" fill="#475569">• 记忆冲突消解与长程时效修正</text>
-    <text x="12" y="103" font-family="ui-sans-serif, sans-serif" font-size="10.5" fill="#475569">• 记忆技能自适应进化 (Meta-RL)</text>
-    <text x="12" y="121" font-family="ui-sans-serif, sans-serif" font-size="10.5" fill="#475569">• 陈旧知识剪枝防灾难性遗忘</text>
+    <text x="12" y="63" font-family="ui-sans-serif, sans-serif" font-size="11" font-weight="600" fill="#4338CA">增删改查维护与动态自进化</text>
+    <text x="12" y="85" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• 增改：持续写入新知与冲突修正</text>
+    <text x="12" y="103" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• 删查：时效性验证与选择性遗忘</text>
+    <text x="12" y="121" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• 技能自演进：记忆策略自适应闭环</text>
   </g>
 
   <!-- Bottom closed-loop bar -->
   <g transform="translate(24, 186)">
     <path d="M 0 6 L 912 6" stroke="#E2DDD2" stroke-width="1" stroke-dasharray="4,4"/>
-    <rect x="360" y="-3" width="240" height="18" rx="9" fill="#FBF9F5"/>
-    <text x="480" y="10" font-family="ui-monospace, monospace" font-size="10" font-weight="600" fill="#78716C" text-anchor="middle">↻ CLOSED-LOOP EXPERIENCE EVOLUTION</text>
+    <rect x="340" y="-3" width="280" height="18" rx="9" fill="#FBF9F5"/>
+    <text x="480" y="10" font-family="ui-monospace, monospace" font-size="10" font-weight="600" fill="#78716C" text-anchor="middle">↻ CLOSED-LOOP: 构建 ➔ 巩固 ➔ 使用 ➔ 更新</text>
   </g>
 </svg>

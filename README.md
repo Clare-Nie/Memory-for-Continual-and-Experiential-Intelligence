@@ -18,7 +18,11 @@
 
 > **记忆的本质是将历史上下文与经验进行压缩，以便更快、更好地完成未来任务。**
 > 
-> 一个完整的智能体记忆系统通常涵盖四大核心阶段：**构建 (Construction)、巩固 (Consolidation)、使用 (Utilization) 与更新 (Updating)**。
+> 一个完整的智能体记忆系统通常涵盖四大核心阶段：
+> - **构建 (Construction)**：按照不同形式（Token 级、参数化、隐空间）与功能类别（事实记忆、经验记忆、工作记忆）设计、初始化并维护记忆系统体系；
+> - **巩固 (Consolidation)**：将短期交互与瞬时经验进行反思总结、多模态抽象与结构化长程内化（如 TTT 或权重固化）；
+> - **使用 (Utilization)**：准确检索与关联激活记忆，并将其解码转化为易理解、可执行的上下文与表征，赋能任务执行；
+> - **更新 (Updating)**：执行增删改查（CRUD）生命周期维护，包含冲突修正、时效验证、选择性遗忘与技能自进化。
 
 <p align="center">
   <img src="./assets/memory_lifecycle.svg" alt="The 4-Stage Memory Lifecycle: Construction, Consolidation, Utilization, Updating" width="960">
@@ -35,7 +39,7 @@
 - [Multimodal & Streaming](#multimodal-streaming)
 - [Retrieval & Latent RAG](#retrieval-latent-rag)
 
-### 🚀 Part II: Downstream Tasks & Embodiment (下游与具身任务)
+### 🚀 Part II: Other Domains (其他领域：持续学习、世界模型、VLA)
 - [Continual Learning](#continual-learning)
 - [World Models & Simulation](#world-models-simulation)
 - [Embodied VLA & Robotics](#embodied-vla-robotics)
@@ -292,11 +296,7 @@
 
 ---
 
-<br>
-
----
-
-# 🚀 Part II: Downstream Tasks & Embodiment
+# 🚀 Part II: Other Domains (Continual Learning, World Models, VLA)
 
 ---
 
