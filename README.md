@@ -16,13 +16,13 @@
 
 ## 📖 Overview
 
-> **记忆的本质是将历史上下文与经验进行压缩，以便更快、更好地完成未来任务。**
+> **The essence of memory is the compression of historical context and experience for faster, better execution of future tasks.**
 > 
-> 一个完整的智能体记忆系统通常涵盖四大核心阶段：
-> - **构建 (Construction)**：按照不同形式（Token 级、参数化、隐空间）与功能类别（事实记忆、经验记忆、工作记忆）设计、初始化并维护记忆系统体系；
-> - **巩固 (Consolidation)**：将短期交互与瞬时经验进行反思总结、多模态抽象与结构化长程内化（如 TTT 或权重固化）；
-> - **使用 (Utilization)**：准确检索与关联激活记忆，并将其解码转化为易理解、可执行的上下文与表征，赋能任务执行；
-> - **更新 (Updating)**：执行增删改查（CRUD）生命周期维护，包含冲突修正、时效验证、选择性遗忘与技能自进化。
+> A comprehensive agentic memory system typically encompasses four core stages:
+> - **Construction**: Designing, initializing, and maintaining memory systems across various forms (Token-level, Parametric, Latent) and functional categories (Factual, Experiential, Working memory);
+> - **Consolidation**: Distilling short-term interactions and transient experiences through reflection, multi-modal abstraction, and structured long-term internalization (e.g., TTT or weight consolidation);
+> - **Utilization**: Accurately retrieving and activating relevant memories, decoding and transforming them into interpretable, executable contexts and representations to empower task execution;
+> - **Updating**: Performing CRUD lifecycle maintenance, including conflict resolution, temporal validity verification, selective forgetting, and skill self-evolution.
 
 <p align="center">
   <img src="./assets/memory_lifecycle.svg" alt="The 4-Stage Memory Lifecycle: Construction, Consolidation, Utilization, Updating" width="960">

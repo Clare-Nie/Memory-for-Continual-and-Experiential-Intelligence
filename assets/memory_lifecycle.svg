@@ -10,20 +10,20 @@
   <rect x="0.5" y="0.5" width="959" height="209" rx="7.5" stroke="#E2DDD2"/>
 
   <!-- Top label -->
-  <text x="480" y="24" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.5" font-weight="600" letter-spacing="2" fill="#78716C" text-anchor="middle">THE 4-STAGE MEMORY LIFECYCLE · 记忆四大核心阶段</text>
+  <text x="480" y="24" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.5" font-weight="600" letter-spacing="2" fill="#78716C" text-anchor="middle">THE 4-STAGE MEMORY LIFECYCLE</text>
 
   <!-- 4 Cards Side by Side -->
-  <!-- Card 1: 构建 -->
+  <!-- Card 1: Construction -->
   <g transform="translate(24, 38)">
     <rect width="206" height="136" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
     <rect width="206" height="3" rx="1.5" fill="#1E3A8A"/>
-    <rect x="12" y="12" width="68" height="18" rx="3" fill="#EFF6FF"/>
-    <text x="46" y="24" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#1E3A8A" text-anchor="middle">01 · 构建</text>
+    <rect x="12" y="12" width="76" height="18" rx="3" fill="#EFF6FF"/>
+    <text x="50" y="24" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#1E3A8A" text-anchor="middle">STAGE 01</text>
     <text x="12" y="47" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#0F172A">Construction</text>
-    <text x="12" y="63" font-family="ui-sans-serif, sans-serif" font-size="11" font-weight="600" fill="#1E3A8A">按形式与类别构建体系</text>
-    <text x="12" y="85" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• 形式划分：Token/参数/隐空间</text>
-    <text x="12" y="103" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• 功能分类：事实/经验/工作记忆</text>
-    <text x="12" y="121" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• 体系维护：分层调度与接口规范</text>
+    <text x="12" y="63" font-family="ui-sans-serif, sans-serif" font-size="11" font-weight="600" fill="#1E3A8A">System Architecture &amp; Forms</text>
+    <text x="12" y="85" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• Categories: Factual / Experiential / Working</text>
+    <text x="12" y="103" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• Forms: Token-level / Parametric / Latent</text>
+    <text x="12" y="121" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• Maintenance: Topologies &amp; I/O protocols</text>
   </g>
 
   <!-- Arrow 1 -> 2 -->
@@ -31,17 +31,17 @@
     <path d="M 0 0 L 14 0 M 10 -4 L 14 0 L 10 4" stroke="#94A3B8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 
-  <!-- Card 2: 巩固 -->
+  <!-- Card 2: Consolidation -->
   <g transform="translate(256, 38)">
     <rect width="206" height="136" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
     <rect width="206" height="3" rx="1.5" fill="#0F766E"/>
-    <rect x="12" y="12" width="68" height="18" rx="3" fill="#F0FDFA"/>
-    <text x="46" y="24" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#0F766E" text-anchor="middle">02 · 巩固</text>
+    <rect x="12" y="12" width="76" height="18" rx="3" fill="#F0FDFA"/>
+    <text x="50" y="24" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#0F766E" text-anchor="middle">STAGE 02</text>
     <text x="12" y="47" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#0F172A">Consolidation</text>
-    <text x="12" y="63" font-family="ui-sans-serif, sans-serif" font-size="11" font-weight="600" fill="#0F766E">经验抽象提炼与长程内化</text>
-    <text x="12" y="85" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• 瞬时交互流抽象与反思总结</text>
-    <text x="12" y="103" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• 知识图谱链接与多模态沉淀</text>
-    <text x="12" y="121" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• 测试时训练 (TTT) 与参数固化</text>
+    <text x="12" y="63" font-family="ui-sans-serif, sans-serif" font-size="11" font-weight="600" fill="#0F766E">Distillation &amp; Internalization</text>
+    <text x="12" y="85" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• Distilling short-term interaction &amp; reflection</text>
+    <text x="12" y="103" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• Multi-modal graph linking &amp; OS scheduling</text>
+    <text x="12" y="121" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• Latent evolution &amp; test-time training (TTT)</text>
   </g>
 
   <!-- Arrow 2 -> 3 -->
@@ -49,17 +49,17 @@
     <path d="M 0 0 L 14 0 M 10 -4 L 14 0 L 10 4" stroke="#94A3B8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 
-  <!-- Card 3: 使用 -->
+  <!-- Card 3: Utilization -->
   <g transform="translate(488, 38)">
     <rect width="206" height="136" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
     <rect width="206" height="3" rx="1.5" fill="#9A3412"/>
-    <rect x="12" y="12" width="68" height="18" rx="3" fill="#FFF7ED"/>
-    <text x="46" y="24" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#9A3412" text-anchor="middle">03 · 使用</text>
+    <rect x="12" y="12" width="76" height="18" rx="3" fill="#FFF7ED"/>
+    <text x="50" y="24" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#9A3412" text-anchor="middle">STAGE 03</text>
     <text x="12" y="47" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#0F172A">Utilization</text>
-    <text x="12" y="63" font-family="ui-sans-serif, sans-serif" font-size="11" font-weight="600" fill="#9A3412">准确检索与易理解转化</text>
-    <text x="12" y="85" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• 准确检索：稠密匹配与图遍历</text>
-    <text x="12" y="103" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• 易理解转化：重构为有效上下文</text>
-    <text x="12" y="121" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• 任务赋能：个性化对齐与具身决策</text>
+    <text x="12" y="63" font-family="ui-sans-serif, sans-serif" font-size="11" font-weight="600" fill="#9A3412">Retrieval &amp; Transformation</text>
+    <text x="12" y="85" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• Accurate retrieval: Dense matching &amp; RAG</text>
+    <text x="12" y="103" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• Transformation: Decoding into executable context</text>
+    <text x="12" y="121" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• Task empowerment: Alignment &amp; VLA control</text>
   </g>
 
   <!-- Arrow 3 -> 4 -->
@@ -67,23 +67,23 @@
     <path d="M 0 0 L 14 0 M 10 -4 L 14 0 L 10 4" stroke="#94A3B8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 
-  <!-- Card 4: 更新 -->
+  <!-- Card 4: Updating -->
   <g transform="translate(720, 38)">
     <rect width="216" height="136" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
     <rect width="216" height="3" rx="1.5" fill="#4338CA"/>
-    <rect x="12" y="12" width="68" height="18" rx="3" fill="#EEF2FF"/>
-    <text x="46" y="24" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#4338CA" text-anchor="middle">04 · 更新</text>
+    <rect x="12" y="12" width="76" height="18" rx="3" fill="#EEF2FF"/>
+    <text x="50" y="24" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#4338CA" text-anchor="middle">STAGE 04</text>
     <text x="12" y="47" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#0F172A">Updating</text>
-    <text x="12" y="63" font-family="ui-sans-serif, sans-serif" font-size="11" font-weight="600" fill="#4338CA">增删改查维护与动态自进化</text>
-    <text x="12" y="85" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• 增改：持续写入新知与冲突修正</text>
-    <text x="12" y="103" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• 删查：时效性验证与选择性遗忘</text>
-    <text x="12" y="121" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• 技能自演进：记忆策略自适应闭环</text>
+    <text x="12" y="63" font-family="ui-sans-serif, sans-serif" font-size="11" font-weight="600" fill="#4338CA">CRUD Maintenance &amp; Evolution</text>
+    <text x="12" y="85" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• Create/Read: Ingestion &amp; consistency check</text>
+    <text x="12" y="103" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• Update/Delete: Conflict resolution &amp; pruning</text>
+    <text x="12" y="121" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#475569">• Evolution: Meta-RL adaptation &amp; anti-forgetting</text>
   </g>
 
   <!-- Bottom closed-loop bar -->
   <g transform="translate(24, 186)">
     <path d="M 0 6 L 912 6" stroke="#E2DDD2" stroke-width="1" stroke-dasharray="4,4"/>
-    <rect x="340" y="-3" width="280" height="18" rx="9" fill="#FBF9F5"/>
-    <text x="480" y="10" font-family="ui-monospace, monospace" font-size="10" font-weight="600" fill="#78716C" text-anchor="middle">↻ CLOSED-LOOP: 构建 ➔ 巩固 ➔ 使用 ➔ 更新</text>
+    <rect x="310" y="-3" width="340" height="18" rx="9" fill="#FBF9F5"/>
+    <text x="480" y="10" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600" fill="#78716C" text-anchor="middle">↻ CLOSED-LOOP: Construction ➔ Consolidation ➔ Utilization ➔ Updating</text>
   </g>
 </svg>
