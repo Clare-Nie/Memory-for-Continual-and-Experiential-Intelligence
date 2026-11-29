@@ -185,6 +185,7 @@
 
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026.11 | [HyperHarness: Learning to Generate Personalized Agent Harnesses from User Histories](https://arxiv.org/abs/2611.29062) | University of Notre Dame / UC Santa Barbara / Microsoft | arXiv | [TamSiuhin/hyperharness-code](https://github.com/TamSiuhin/hyperharness-code) <br> ![GitHub stars](https://badgen.net/github/stars/TamSiuhin/hyperharness-code?icon=github) |
 | 2026.11 | [Deep Personalization: Continuous Context Observation for Local Proactive Agents (Coco)](https://arxiv.org/abs/2611.13457) | NVIDIA / Stanford / MIT / OpenAI | arXiv | [collaborative-agents/coco](https://github.com/collaborative-agents/coco) <br> ![GitHub stars](https://badgen.net/github/stars/collaborative-agents/coco?icon=github) |
 | 2026.11 | [Pro-Memory: Prospective Memory for Proactive LLM Agents](https://arxiv.org/abs/2611.05731) | UIUC / UIC / IBM Research | arXiv | - |
 | 2026.10 | [ProactMem: Proactive Memory for Event-Driven LLM Agents](https://arxiv.org/abs/2610.36967) | City University of Hong Kong / Tencent / SCUT | arXiv | - |
