@@ -64,6 +64,7 @@
 
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026.07 | [Remember When It Matters: Proactive Memory Agent for Long-Horizon Agents (SETA)](https://arxiv.org/abs/2607.08716) | Meta AI | arXiv | [yifannnwu/proactive-memory-agent](https://github.com/yifannnwu/proactive-memory-agent) <br> ![GitHub stars](https://badgen.net/github/stars/yifannnwu/proactive-memory-agent?icon=github) |
 | 2026.05 | [Belief Memory: Agent Memory Under Partial Observability](https://arxiv.org/abs/2605.05583) | MBZUAI / RIKEN AIP / UT Austin / Wuhan University | arXiv | - |
 | 2026.05 | [MemFlow: Intent-Driven Memory Orchestration for Small Language Model Agents](https://arxiv.org/abs/2605.03312) | New Jersey Institute of Technology | arXiv | - |
 | 2026.04 | [Memory Intelligence Agent (MIA)](https://arxiv.org/abs/2604.04503) | ECNU / Shanghai Innovation Institute / HIT / Xiamen / Shanghai AI Lab | arXiv | [ECNU-SII/MIA](https://github.com/ECNU-SII/MIA) <br> ![GitHub stars](https://badgen.net/github/stars/ECNU-SII/MIA?icon=github) |
@@ -162,12 +163,14 @@
 
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026.10 | [ProMemAgent: Long-Horizon Proactive Assistance with Context-Aware Prospective Memory from Sensory Perceptions](https://arxiv.org/abs/2610.27400) | Columbia University | arXiv | - |
 | 2026.06 | [Personal AI Agent for Camera Roll VQA](https://arxiv.org/abs/2606.05275) | UW-Madison / Korea University / Adobe Research | arXiv | [Project Page](https://thaoshibe.github.io/camroll) |
 | 2026.05 | [Personal Visual Memory from Explicit and Implicit Evidence](https://arxiv.org/abs/2605.28806) | Johns Hopkins / UW-Madison / Adobe Research | arXiv | [viettmab/VisualMem](https://github.com/viettmab/VisualMem) <br> ![GitHub stars](https://badgen.net/github/stars/viettmab/VisualMem?icon=github) |
 | 2026.04 | [EgoSelf: From Memory to Personalized Egocentric Assistant](https://arxiv.org/abs/2604.19564) | Peking University / Hong Kong Polytechnic University | arXiv | [Project Page](https://abie-e.github.io/egoself_project/) |
 | 2026.03 | [**PersonaVLM**: Long-Term Personalized Multimodal LLMs](https://github.com/MiG-NJU/PersonaVLM) | Nanjing University | CVPR 2026 Highlight | [**MiG-NJU/PersonaVLM**](https://github.com/MiG-NJU/PersonaVLM) <br> ![GitHub stars](https://badgen.net/github/stars/MiG-NJU/PersonaVLM?icon=github) |
 | 2026.01 | [Inside Out: Evolving User-Centric Core Memory Trees for Long-Term Personalized Dialogue Systems](https://arxiv.org/abs/2601.05171) | Renmin University / MemTensor / IAAR / Beihang / Nankai | arXiv | [MemTensor/MemOS](https://github.com/MemTensor/MemOS) <br> ![GitHub stars](https://badgen.net/github/stars/MemTensor/MemOS?icon=github) |
 | 2025.11 | [Mem-PAL: Towards Memory-based Personalized Dialogue Assistants for Long-term User-Agent Interaction](https://arxiv.org/abs/2511.13410) | Renmin University / Taobao & Tmall Group | AAAI 2026 | - |
+| 2025.05 | [ContextAgent: Context-Aware Proactive LLM Agents with Open-World Sensory Perceptions](https://arxiv.org/abs/2505.14668) | CUHK / Columbia University | NeurIPS 2025 | [openaiotlab/ContextAgent](https://github.com/openaiotlab/ContextAgent) <br> ![GitHub stars](https://badgen.net/github/stars/openaiotlab/ContextAgent?icon=github) |
 | 2025.02 | [USER-VLM 360: Personalized Vision Language Models with User-aware Tuning for Social Human-Robot Interactions](https://arxiv.org/abs/2502.10636) | Sorbonne University / International University of Rabat | ICMI 2025 | - |
 | 2024.11 | [MC-LLaVA: Multi-Concept Personalized Vision-Language Model](https://arxiv.org/abs/2411.11706) | Shanghai AI Lab / CUHK / Sydney / Tsinghua | arXiv | [arctanxarc/MC-LLaVA](https://github.com/arctanxarc/MC-LLaVA) <br> ![GitHub stars](https://badgen.net/github/stars/arctanxarc/MC-LLaVA?icon=github) |
 | 2024.06 | [Yo'LLaVA: Your Personalized Language and Vision Assistant](https://arxiv.org/abs/2406.09400) | UW-Madison / UC Berkeley | NeurIPS 2024 | [WisconsinAIVision/YoLLaVA](https://github.com/WisconsinAIVision/YoLLaVA) <br> ![GitHub stars](https://badgen.net/github/stars/WisconsinAIVision/YoLLaVA?icon=github) |
@@ -176,13 +179,20 @@
 
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026.11 | [Deep Personalization: Continuous Context Observation for Local Proactive Agents (Coco)](https://arxiv.org/abs/2611.13457) | NVIDIA / Stanford / MIT / OpenAI | arXiv | [collaborative-agents/coco](https://github.com/collaborative-agents/coco) <br> ![GitHub stars](https://badgen.net/github/stars/collaborative-agents/coco?icon=github) |
+| 2026.11 | [Pro-Memory: Prospective Memory for Proactive LLM Agents](https://arxiv.org/abs/2611.05731) | UIUC / UIC / IBM Research | arXiv | - |
+| 2026.10 | [ProactMem: Proactive Memory for Event-Driven LLM Agents](https://arxiv.org/abs/2610.36967) | City University of Hong Kong / Tencent / SCUT | arXiv | - |
+| 2026.10 | [Learning What to Ask for Tomorrow: Active Preference Acquisition for Long-Term Personalized Web Agents (APA)](https://arxiv.org/abs/2610.31107) | Active Preference Research | arXiv | - |
 | 2026.06 | [TriAlign: Towards Universal Truth Consistency in Personalized LLM Alignment](https://arxiv.org/abs/2606.01755) | Monash University | arXiv | - |
 | 2026.06 | [Beyond Isolated Behaviors: Hierarchical User Modeling for LLM Personalization](https://arxiv.org/abs/2606.02300) | Fudan / Shanghai Innovation Institute / OPPO | arXiv | - |
 | 2026.05 | [MATO: Multi-objective Personalized Alignment with Test-time Optimization for Large Language Models](https://arxiv.org/abs/2605.25342) | Monash University / DSTG Australia | arXiv | - |
+| 2026.05 | [MemPrivacy: Privacy-Preserving Personalized Memory Management for Edge-Cloud Agents](https://arxiv.org/abs/2605.09530) | MemTensor / Tongji University | arXiv | [MemTensor/MemPrivacy](https://github.com/MemTensor/MemPrivacy) <br> ![GitHub stars](https://badgen.net/github/stars/MemTensor/MemPrivacy?icon=github) |
 | 2026.04 | [Hierarchical Multi-Persona Induction from User Behavioral Logs: Learning Evidence-Grounded and Truthful Personas](https://arxiv.org/abs/2604.26120) | Emory University / Naver Corporation | arXiv | - |
 | 2026.04 | [Preference Heads in Large Language Models: A Mechanistic Framework for Interpretable Personalization](https://arxiv.org/abs/2604.22345) | McGill / Mila / MBZUAI / Salesforce | arXiv | - |
 | 2026.04 | [Beyond Static Personas: Situational Personality Steering for Large Language Models](https://arxiv.org/abs/2604.13846) | Singapore Management University | arXiv | - |
 | 2026.02 | [Learning Personalized Agents from Human Feedback](https://arxiv.org/abs/2602.16173) | Meta Superintelligence Labs / Princeton / Duke | arXiv | [facebookresearch/PAHF](https://github.com/facebookresearch/PAHF) <br> ![GitHub stars](https://badgen.net/github/stars/facebookresearch/PAHF?icon=github) |
+| 2025.12 | [PersonalAgent: Towards Proactive Personalization through Profile Customization for Individual Users in Dialogues](https://arxiv.org/abs/2512.15302) | Zhejiang University | arXiv | - |
+| 2025.11 | [Training Proactive and Personalized LLM Agents (PPP)](https://arxiv.org/abs/2511.02208) | Carnegie Mellon University | COLM 2026 | [sunnweiwei/PPP-Agent](https://github.com/sunnweiwei/PPP-Agent) <br> ![GitHub stars](https://badgen.net/github/stars/sunnweiwei/PPP-Agent?icon=github) |
 | 2025.10 | [CoPL: Collaborative Preference Learning for Personalizing LLMs](https://arxiv.org/abs/2510.09239) | Alibaba Group / Nanyang Technological University | AAAI 2026 | - |
 | 2025.10 | [POPI: Personalizing LLMs via Optimized Natural Language Preference Inference](https://arxiv.org/abs/2510.17881) | UIUC / Amazon / Notre Dame | arXiv | - |
 | 2025.10 | [Preference-Aware Memory Update for Long-Term LLM Agents](https://arxiv.org/abs/2510.09720) | Hong Kong Polytechnic University | arXiv | - |
@@ -419,6 +429,9 @@
 
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026.10 | [ProactEgoMem: Benchmarking Proactive Memory in Streaming Egocentric Video](https://arxiv.org/abs/2610.30089) | LMU Munich / Google / Stanford | arXiv | [Project Page](https://proactegomem.github.io/) |
+| 2026.09 | [Foundations of Proactive Agents: Principles, Technical Layers, and Proactivity-Gym](https://arxiv.org/abs/2609.37267) | KAIST / University of Minnesota | arXiv | - |
+| 2026.05 | [VitaBench 2.0: Evaluating Personalized and Proactive Agents in Long-Term User Interactions](https://arxiv.org/abs/2605.27141) | Meituan LongCat / NUS / USTC | arXiv | [meituan-longcat/VitaBench-2.0](https://github.com/meituan-longcat/VitaBench-2.0) <br> ![GitHub stars](https://badgen.net/github/stars/meituan-longcat/VitaBench-2.0?icon=github) |
 | 2026.05 | [Preference-Aware Rubric Learning for Personalized Evaluation (PARL)](https://arxiv.org/abs/2605.31545) | NUS / Xiaohongshu / University of Tokyo | arXiv | [SnowCharmQ/PARL](https://github.com/SnowCharmQ/PARL) <br> ![GitHub stars](https://badgen.net/github/stars/SnowCharmQ/PARL?icon=github) |
 | 2026.05 | [WorldMemArena: Evaluating Multimodal Agent Memory Through Action-World Interaction](https://arxiv.org/abs/2605.29341) | UCSB / JPMorgan / ETH Zurich / Stanford / JHU / CMU | arXiv | [Project Page](https://worldmemarena-mem.github.io/) |
 | 2026.05 | [Personalize-then-Store: Benchmarking and Learning Personalized Memory for Long-horizon Agents (PerMemBench)](https://arxiv.org/abs/2605.25535) | KAIST | arXiv | [yeonjun-in/PerMemBench](https://github.com/yeonjun-in/PerMemBench) <br> ![GitHub stars](https://badgen.net/github/stars/yeonjun-in/PerMemBench?icon=github) |
@@ -428,10 +441,12 @@
 | 2026.05 | [RoboMemArena: A Comprehensive and Challenging Robotic Memory Benchmark](https://arxiv.org/abs/2605.10921) | Embodied Robotics Research | arXiv | - |
 | 2026.05 | [Omni-Persona: Systematic Benchmarking and Improving Omnimodal Personalization](https://arxiv.org/abs/2605.09996) | Seoul National University | arXiv | - |
 | 2026.05 | [STALE: Can LLM Agents Know When Their Memories Are No Longer Valid?](https://arxiv.org/abs/2605.06527) | Wuhan University / CUHK / HKUST | arXiv | - |
+| 2026.04 | [PARE: Simulating Active Users to Evaluate Proactive Assistants (Pare-Bench)](https://arxiv.org/abs/2604.00842) | UCSB / UCSC | arXiv | [deepakn97/pare](https://github.com/deepakn97/pare) <br> ![GitHub stars](https://badgen.net/github/stars/deepakn97/pare?icon=github) |
 | 2026.04 | [From Recall to Forgetting: Benchmarking Long-Term Memory for Personalized Agents](https://arxiv.org/abs/2604.20006) | Arizona State University | arXiv | - |
 | 2026.04 | [Personalized Benchmarking: Evaluating LLMs by Individual Preferences](https://arxiv.org/abs/2604.18943) | University of Chicago | Findings of ACL 2026 | - |
 | 2026.04 | [CoPA: Benchmarking Personalized Question Answering with Data-Informed Cognitive Factors](https://arxiv.org/abs/2604.14773) | East China Normal University | arXiv | [bjzgcai/CoPA](https://github.com/bjzgcai/CoPA) <br> ![GitHub stars](https://badgen.net/github/stars/bjzgcai/CoPA?icon=github) |
 | 2026.04 | [Trust Your Memory: Verifiable Control of Smart Homes through Reinforcement Learning with Multi-dimensional Rewards](https://arxiv.org/abs/2604.10110) | AI Research Center, Midea Group | arXiv | - |
+| 2026.03 | [ProactiveBench: Benchmarking Proactiveness in Multimodal Large Language Models](https://arxiv.org/abs/2603.19466) | University of Trento / Bergamo / Inria / FBK | ECCV 2026 | - |
 | 2026.03 | [Persona-MME from **PersonaVLM**: Long-Term Personalized Multimodal LLMs](https://github.com/MiG-NJU/PersonaVLM) | Nanjing University | CVPR 2026 Highlight | [**MiG-NJU/PersonaVLM**](https://github.com/MiG-NJU/PersonaVLM) <br> ![GitHub stars](https://badgen.net/github/stars/MiG-NJU/PersonaVLM?icon=github) |
 | 2026.03 | [AlpsBench: An LLM Personalization Benchmark for Real-Dialogue Memorization and Preference Alignment](https://arxiv.org/abs/2603.26680) | USTC | arXiv | [ThisIsCosine/AlpsBench](https://github.com/ThisIsCosine/AlpsBench) <br> ![GitHub stars](https://badgen.net/github/stars/ThisIsCosine/AlpsBench?icon=github) |
 | 2026.03 | [MemoryCD: Benchmarking Long-Context User Memory of LLM Agents for Lifelong Cross-Domain Personalization](https://arxiv.org/abs/2603.25973) | University of Illinois Chicago | Lifelong Agent @ ICLR 2026 | [AgentMemoryWorld/MemoryCD](https://github.com/AgentMemoryWorld/MemoryCD) <br> ![GitHub stars](https://badgen.net/github/stars/AgentMemoryWorld/MemoryCD?icon=github) |
@@ -444,6 +459,7 @@
 | 2026.01 | [Mem-Gallery: Benchmarking Multimodal Long-Term Conversational Memory for MLLM Agents](https://arxiv.org/abs/2601.03515) | UIUC / MIT-IBM Watson AI Lab / Stony Brook / BNL | arXiv | [YuanchenBei/Mem-Gallery](https://github.com/YuanchenBei/Mem-Gallery) <br> ![GitHub stars](https://badgen.net/github/stars/YuanchenBei/Mem-Gallery?icon=github) |
 | 2026.01 | [KnowMe-Bench: Benchmarking Person Understanding for Lifelong Digital Companions](https://arxiv.org/abs/2601.04745) | UCAS | arXiv | [QuantaAlpha/KnowMeBench](https://github.com/QuantaAlpha/KnowMeBench) <br> ![GitHub stars](https://badgen.net/github/stars/QuantaAlpha/KnowMeBench?icon=github) |
 | 2025.12 | [PERSONAMEM-V2: Towards Personalized Intelligence via Learning Implicit User Personas and Agentic Memory](https://arxiv.org/abs/2512.06688) | University of Pennsylvania | arXiv | [bowen-upenn/PersonaMem-v2](https://github.com/bowen-upenn/PersonaMem-v2) <br> ![GitHub stars](https://badgen.net/github/stars/bowen-upenn/PersonaMem-v2?icon=github) |
+| 2025.06 | [FingerTip 20K: A Benchmark for Proactive and Personalized Mobile LLM Agents](https://arxiv.org/abs/2507.21071) | Tsinghua University (FIB Lab) | ICLR 2026 | [tsinghua-fib-lab/FingerTip-20K](https://github.com/tsinghua-fib-lab/FingerTip-20K) <br> ![GitHub stars](https://badgen.net/github/stars/tsinghua-fib-lab/FingerTip-20K?icon=github) |
 | 2025.06 | [PersonaFeedback: A Large-scale Human-annotated Benchmark For Personalization](https://arxiv.org/abs/2506.12915) | UESTC / OPPO | arXiv | - |
 | 2025.06 | [LaMP-QA: A Benchmark for Personalized Long-form Question Answering](https://arxiv.org/abs/2506.00137) | UMass Amherst | EMNLP 2025 | [LaMP-Benchmark/LaMP-QA](https://github.com/LaMP-Benchmark/LaMP-QA) <br> ![GitHub stars](https://badgen.net/github/stars/LaMP-Benchmark/LaMP-QA?icon=github) |
 | 2025.04 | [Know Me, Respond to Me: Benchmarking LLMs for Dynamic User Profiling and Personalized Responses at Scale (PERSONAMEM)](https://arxiv.org/abs/2504.14225) | University of Pennsylvania | COLM 2025 | [bowen-upenn/PersonaMem](https://github.com/bowen-upenn/PersonaMem) <br> ![GitHub stars](https://badgen.net/github/stars/bowen-upenn/PersonaMem?icon=github) |

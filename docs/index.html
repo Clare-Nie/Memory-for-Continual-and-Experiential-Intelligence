@@ -234,7 +234,7 @@
         <!-- Closed Loop Indicator -->
         <div class="mt-4 pt-3 border-t border-hairline flex flex-wrap items-center justify-between text-xs text-stoneMuted">
           <span class="font-mono text-ink font-medium">Closed-Loop Evolution: Construction ➔ Consolidation ➔ Utilization ➔ Updating ➔ Continuous Evolution</span>
-          <a href="#literature" class="font-mono font-medium text-lapis hover:underline">Explore 237 Research Literature ↓</a>
+          <a id="explore-literature-link" href="#literature" class="font-mono font-medium text-lapis hover:underline">Explore Research Literature ↓</a>
         </div>
       </div>
     </section>
@@ -444,6 +444,8 @@
 
       document.getElementById('stat-papers').textContent = allPapers.length;
       document.getElementById('stat-repos').textContent = allPapers.filter(p => Boolean(p.github)).length;
+      const exploreLink = document.getElementById('explore-literature-link');
+      if (exploreLink) exploreLink.textContent = `Explore ${allPapers.length} Research Literature ↓`;
       const years = allPapers.map(p => parseInt(p.year, 10)).filter(y => !isNaN(y));
       if (years.length > 0) {
         document.getElementById('stat-years').textContent = `${Math.min(...years)}–${Math.max(...years)}`;
