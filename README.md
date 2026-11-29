@@ -99,6 +99,10 @@
 
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026.10 | Claude Duet Proactive Cloud Agent & Unified Editable Memory | Anthropic | Product System | - |
+| 2026.09 | OpenAI Dots (Always-On Cloud Agents powered by GPT-6 Astra) | OpenAI | Product System | - |
+| 2026.09 | Meta Muse (Secure VM, Active Focus & Active Memory) | Meta | Product System | - |
+| 2026.07 | Instinct AI (No-Interface Proactive Personal Agent over Messaging) | Spear Street Technology | Product System | - |
 | 2026.06 | ChatGPT Memory Synthesis System (Dreaming V3) | OpenAI | Product System | - |
 | 2026.02 | Claude Code Persistent Auto-Memory & Cowork Scheduled Tasks | Anthropic | Product System | - |
 | 2026.01 | Google Gemini Personal Intelligence & Cross-App Memory | Google | Product System | - |
