@@ -100,9 +100,11 @@
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
 | :--- | :--- | :--- | :--- | :--- |
 | 2026.06 | ChatGPT Memory Synthesis System (Dreaming V3) | OpenAI | Product System | - |
-| 2026.02 | Claude Code Persistent Auto-Memory System | Anthropic | Product System | - |
+| 2026.02 | Claude Code Persistent Auto-Memory & Cowork Scheduled Tasks | Anthropic | Product System | - |
+| 2026.01 | Google Gemini Personal Intelligence & Cross-App Memory | Google | Product System | - |
 | 2026.01 | OpenAI Codex Two-Tier Codebase & Selection-Diff Memory | OpenAI | Product System | - |
-| 2025.11 | OpenClaw Markdown-first Hybrid Retrieval Agent Memory | OpenClaw | Open Source | - |
+| 2025.11 | OpenClaw Markdown-first Hybrid Retrieval & Heartbeat Active Memory | OpenClaw | Open Source | - |
+| 2025.09 | ChatGPT Pulse Proactive Asynchronous Morning Briefs | OpenAI | Product System | - |
 | 2025.01 | Cognee, Zep (Graphiti), Graphlit & Supermemory Multimodal Context Platforms | Industry Ecosystem | Production Infra | - |
 <br>
 
