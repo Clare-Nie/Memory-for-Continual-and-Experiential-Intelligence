@@ -76,7 +76,6 @@
 | 2025.02 | [A-Mem: Agentic Memory for LLM Agents](https://arxiv.org/abs/2502.12110) | Rutgers University | arXiv | [agiresearch/A-mem](https://github.com/agiresearch/A-mem) <br> ![GitHub stars](https://badgen.net/github/stars/agiresearch/A-mem?icon=github) |
 | 2023.11 | [Think-in-Memory: Recalling and Post-thinking Enable LLMs with Long-Term Memory](https://arxiv.org/abs/2311.08719) | Alibaba Group | arXiv | - |
 | 2023.10 | [MemGPT: Towards LLMs as Operating Systems](https://arxiv.org/abs/2310.08560) | UC Berkeley | arXiv | [letta-ai/letta](https://github.com/letta-ai/letta) <br> ![GitHub stars](https://badgen.net/github/stars/letta-ai/letta?icon=github) |
-
 ### Separable Memory & Sparse Context Infrastructure
 
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
@@ -95,7 +94,6 @@
 | 2025.12 | [DeepSeek Sparse Attention (DSA)](https://arxiv.org/abs/2512.02556) | DeepSeek-AI | arXiv | - |
 | 2025.10 | [Kimi Linear: Kimi Delta Attention (KDA) for Linear Context Compression](https://arxiv.org/abs/2510.26692) | Moonshot AI | arXiv | - |
 | 2024.05 | [You Only Cache Once: Decoder-Decoder Architectures for Language Models (YOCO)](https://arxiv.org/abs/2405.05254) | Microsoft Research | NeurIPS 2024 | - |
-
 ### Production Context Infrastructure & Coding Agents
 
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
@@ -105,7 +103,6 @@
 | 2026.01 | OpenAI Codex Two-Tier Codebase & Selection-Diff Memory | OpenAI | Product System | - |
 | 2025.11 | OpenClaw Markdown-first Hybrid Retrieval Agent Memory | OpenClaw | Open Source | - |
 | 2025.01 | Cognee, Zep (Graphiti), Graphlit & Supermemory Multimodal Context Platforms | Industry Ecosystem | Production Infra | - |
-
 <br>
 
 ---
@@ -130,7 +127,6 @@
 | 2025.01 | [Titans: Learning to Memorize at Test Time](https://arxiv.org/abs/2501.00663) | Google Research | NeurIPS 2025 | - |
 | 2024.07 | [Learning to (Learn at Test Time): RNNs with Expressive Hidden States (TTT)](https://arxiv.org/abs/2407.04620) | Stanford / UCSD / UC Berkeley / Meta | ICML 2025 | - |
 | 2024.06 | Parallelizing Linear Transformers with the Delta Rule over Sequence Length (DeltaNet) | Linear Attention Research | NeurIPS 2024 | - |
-
 ### Scalable Native & Parametric Memory
 
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
@@ -146,7 +142,6 @@
 | 2024.06 | [AI-native Memory: A Pathway from LLMs Towards AGI](https://arxiv.org/abs/2406.18312) | Mindverse AI | arXiv | - |
 | 2024.02 | [MEMORYLLM: Towards Self-Updatable Large Language Models](https://arxiv.org/abs/2402.04624) | UC San Diego / Amazon / UCLA | ICML 2024 | [wangyu-ustc/MemoryLLM](https://github.com/wangyu-ustc/MemoryLLM) <br> ![GitHub stars](https://badgen.net/github/stars/wangyu-ustc/MemoryLLM?icon=github) |
 | 2023.04 | [Scaling Transformer to 1M tokens and beyond with RMT](https://arxiv.org/abs/2304.11062) | MIPT / AIRI / London Institute for Mathematical Sciences | AAAI 2024 | [booydar/recurrent-memory-transformer](https://github.com/booydar/recurrent-memory-transformer) <br> ![GitHub stars](https://badgen.net/github/stars/booydar/recurrent-memory-transformer?icon=github) |
-
 ### Latent Memory for Multi-Agent Systems
 
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
@@ -155,7 +150,6 @@
 | 2026.05 | Dynamic Mixture of Latent Memories for Self-Evolving Agents (MoLEM) | Self-Evolving Agents | arXiv | - |
 | 2026.02 | LatentMem: Customizing Latent Memory for Multi-Agent Systems | Multi-Agent Systems | arXiv | - |
 | 2026.01 | Dual Latent Memory for Visual Multi-agent System (L2-VMAS) | Visual Multi-Agent Research | arXiv | - |
-
 <br>
 
 ---
@@ -178,7 +172,6 @@
 | 2024.11 | [MC-LLaVA: Multi-Concept Personalized Vision-Language Model](https://arxiv.org/abs/2411.11706) | Shanghai AI Lab / CUHK / Sydney / Tsinghua | arXiv | [arctanxarc/MC-LLaVA](https://github.com/arctanxarc/MC-LLaVA) <br> ![GitHub stars](https://badgen.net/github/stars/arctanxarc/MC-LLaVA?icon=github) |
 | 2024.06 | [Yo'LLaVA: Your Personalized Language and Vision Assistant](https://arxiv.org/abs/2406.09400) | UW-Madison / UC Berkeley | NeurIPS 2024 | [WisconsinAIVision/YoLLaVA](https://github.com/WisconsinAIVision/YoLLaVA) <br> ![GitHub stars](https://badgen.net/github/stars/WisconsinAIVision/YoLLaVA?icon=github) |
 | 2024.03 | [MyVLM: Personalizing VLMs for User-Specific Queries](https://arxiv.org/abs/2403.14599) | Snap Research / Tel Aviv University | ECCV 2024 | [snap-research/MyVLM](https://github.com/snap-research/MyVLM) <br> ![GitHub stars](https://badgen.net/github/stars/snap-research/MyVLM?icon=github) |
-
 ### Personalized Alignment & Preference Modeling
 
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
@@ -203,7 +196,6 @@
 | 2024.08 | [Personality Alignment of Large Language Models](https://arxiv.org/abs/2408.11779) | Zhejiang University / Westlake / UCL / Huawei Noah's Ark | ICLR 2025 | [zhu-minjun/PAlign](https://github.com/zhu-minjun/PAlign) <br> ![GitHub stars](https://badgen.net/github/stars/zhu-minjun/PAlign?icon=github) |
 | 2024.06 | [Personalized Pieces: Efficient Personalized Large Language Models through Collaborative Efforts](https://arxiv.org/abs/2406.10471) | University of Notre Dame | EMNLP 2024 | [TamSiuhin/Per-Pcs](https://github.com/TamSiuhin/Per-Pcs) <br> ![GitHub stars](https://badgen.net/github/stars/TamSiuhin/Per-Pcs?icon=github) |
 | 2023.10 | [Personalized Soups: Personalized Large Language Model Alignment via Post-hoc Parameter Merging](https://arxiv.org/abs/2310.11564) | University of Washington / AI2 / KAIST AI / UCSD | arXiv | [joeljang/RLPHF](https://github.com/joeljang/RLPHF) <br> ![GitHub stars](https://badgen.net/github/stars/joeljang/RLPHF?icon=github) |
-
 <br>
 
 ---
@@ -222,7 +214,6 @@
 | 2025.08 | [Seeing, Listening, Remembering, and Reasoning: A Multimodal Agent with Long-Term Memory (M3-Agent)](https://arxiv.org/abs/2508.09736) | ByteDance Seed | ICLR 2026 | [ByteDance-Seed/m3-agent](https://github.com/ByteDance-Seed/m3-agent) <br> ![GitHub stars](https://badgen.net/github/stars/ByteDance-Seed/m3-agent?icon=github) |
 | 2025.07 | [MIRIX: Multi-Agent Memory System for LLM-Based Agents](https://arxiv.org/abs/2507.07957) | MIRIX AI | arXiv | [Mirix-AI/MIRIX](https://github.com/Mirix-AI/MIRIX) <br> ![GitHub stars](https://badgen.net/github/stars/Mirix-AI/MIRIX?icon=github) |
 | 2025.04 | [HippoMM: Hippocampal-inspired Multimodal Memory for Long Audiovisual Event Understanding](https://arxiv.org/abs/2504.10739) | Audiovisual Memory Research | arXiv | [linyueqian/HippoMM](https://github.com/linyueqian/HippoMM) <br> ![GitHub stars](https://badgen.net/github/stars/linyueqian/HippoMM?icon=github) |
-
 ### Streaming & Full-Duplex Interactive Agents
 
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
@@ -233,7 +224,6 @@
 | 2026.07 | [Lychee-FD: Shallow Shared Perception and Deep Parameter Separation for Full-Duplex Speech](https://arxiv.org/abs/2607.06540) | HITsz-TMG | ACL 2026 Outstanding | [HITsz-TMG/Lychee-FD](https://github.com/HITsz-TMG/Lychee-FD) <br> ![GitHub stars](https://badgen.net/github/stars/HITsz-TMG/Lychee-FD?icon=github) |
 | 2026.06 | [Wan-Streamer: End-to-End Streaming Audio-Video Input & Output via Thinker-Performer](https://arxiv.org/abs/2606.25041) | Streaming Generation Research | arXiv | [Project Page](https://www.wan-streamer.com/v0.1/) |
 | 2026.04 | [MiniCPM-o 4.5: Omni-Flow Unified Timeline for Full-Duplex Streaming](https://arxiv.org/abs/2604.27393) | OpenBMB | arXiv | [OpenBMB/MiniCPM-V](https://github.com/OpenBMB/MiniCPM-V) <br> ![GitHub stars](https://badgen.net/github/stars/OpenBMB/MiniCPM-V?icon=github) |
-
 <br>
 
 ---
@@ -270,7 +260,6 @@
 | 2023.07 | [Personalized Retrieval over Millions of Items (XPERT)](https://www.microsoft.com/en-us/research/publication/personalized-retrieval-over-millions-of-items/) | Microsoft Research | SIGIR 2023 | [personalizedretrieval/xpert](https://github.com/personalizedretrieval/xpert) <br> ![GitHub stars](https://badgen.net/github/stars/personalizedretrieval/xpert?icon=github) |
 | 2023.07 | [PersonalTM: Transformer Memory for Personalized Retrieval](https://www.amazon.science/publications/personaltm-transformer-memory-for-personalized-retrieval) | Amazon | SIGIR 2023 | - |
 | 2023.04 | [A Personalized Dense Retrieval Framework for Unified Information Access](https://arxiv.org/abs/2304.13654) | UMass Amherst / Lowe's | SIGIR 2023 | [HansiZeng/UIAA](https://github.com/HansiZeng/UIAA) <br> ![GitHub stars](https://badgen.net/github/stars/HansiZeng/UIAA?icon=github) |
-
 ### Latent RAG & Evolvable Retrieval
 
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
@@ -280,7 +269,6 @@
 | 2026.04 | [Retrieval as Generation: A Unified Framework with Self-Triggered Information Planning](https://arxiv.org/abs/2604.11407) | WisdomShell | arXiv | [WisdomShell/GRIP](https://github.com/WisdomShell/GRIP) <br> ![GitHub stars](https://badgen.net/github/stars/WisdomShell/GRIP?icon=github) |
 | 2026.04 | [Latent Abstraction for Retrieval-Augmented Generation](https://arxiv.org/abs/2604.17866) | Georgia Institute of Technology | arXiv | [Anonymous Code](https://anonymous.4open.science/r/LAnR-48EF/) |
 | 2026.03 | [LaSER: Internalizing Explicit Reasoning into Latent Space for Dense Retrieval](https://arxiv.org/abs/2603.01425) | Renmin University / Alibaba Group | arXiv | [ignorejjj/LaSER](https://github.com/ignorejjj/LaSER) <br> ![GitHub stars](https://badgen.net/github/stars/ignorejjj/LaSER?icon=github) |
-
 ### Omni-modal Embedding Retrieval
 
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
@@ -291,7 +279,6 @@
 | 2025.10 | [SAIL-Embedding Technical Report: Omni-modal Embedding Foundation Model](https://arxiv.org/abs/2510.12709) | ByteDance Douyin Content | arXiv | [BytedanceDouyinContent/SAIL-Embedding](https://huggingface.co/collections/BytedanceDouyinContent/sail-embedding-omni-modal-embedding-foundation-model-68ef7eb079c30e086d68aac6) |
 | 2025.09 | [WAVE: Learning Unified & Versatile Audio-Visual Embeddings with Multimodal LLM](https://arxiv.org/abs/2509.21990) | TCL Research America | ICLR 2026 | [TCL606/WAVE](https://github.com/TCL606/WAVE) <br> ![GitHub stars](https://badgen.net/github/stars/TCL606/WAVE?icon=github) |
 | 2025.01 | [VLM2Vec: Training Vision-Language Models for Massive Multimodal Embedding Tasks](https://arxiv.org/abs/2410.05160) | TIGER-Lab / University of Waterloo | ICLR 2025 | [TIGER-AI-Lab/VLM2Vec](https://github.com/TIGER-AI-Lab/VLM2Vec) <br> ![GitHub stars](https://badgen.net/github/stars/TIGER-AI-Lab/VLM2Vec?icon=github) |
-
 <br>
 
 ---
@@ -315,7 +302,6 @@
 | 2026.02 | Exploratory Memory-Augmented LLM Agent via Hybrid On- and Off-Policy Optimization (EMPO²) | RL Exploration Research | ICLR 2026 | - |
 | 2025.12 | MemEvolve: Meta-Evolution of Agent Memory Systems | Meta-Evolution Research | ICML 2026 | - |
 | 2025.11 | [Evo-Memory: Benchmarking LLM Agent Test-time Learning with Self-Evolving Memory (ReMem)](https://arxiv.org/abs/2511.20857) | Test-Time Evolution Research | arXiv | - |
-
 <br>
 
 ---
@@ -349,7 +335,6 @@
 | 2025.04 | FramePack: Packing Input Frame Context in Next-Frame-Prediction Video Diffusion Models | Stanford University | arXiv | - |
 | 2025.03 | FAR: Long-Context Autoregressive Video Modeling with Next-Frame Prediction | Video Generation Research | arXiv | - |
 | 2025.01 | Long-Context State-Space Video World Models | Stanford / Princeton / Adobe Research | ICCV 2025 | - |
-
 ### JEPA & Unified Understanding–Generation–Action
 
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
@@ -367,7 +352,6 @@
 | 2024.02 | V-JEPA: Revisiting Feature Prediction for Learning Visual Representations from Video | Meta FAIR | arXiv | - |
 | 2023.01 | I-JEPA: Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture | Meta FAIR | CVPR 2023 | - |
 | 2022.06 | A Path Towards Autonomous Machine Intelligence (AMI) | Yann LeCun (Meta AI) | Position Paper | - |
-
 <br>
 
 ---
@@ -388,7 +372,6 @@
 | 2026.03 | [MEM: Multi-Scale Embodied Memory for Vision Language Action Models](https://arxiv.org/abs/2603.03596) | Physical Intelligence / Stanford / UC Berkeley | arXiv | - |
 | 2025.10 | [MemER: Scaling Up Memory for Robot Control via Experience Retrieval](https://arxiv.org/abs/2510.20328) | Stanford University | ICLR 2026 | [Project Page](https://jen-pan.github.io/memer/) |
 | 2025.08 | MemoryVLA: Perceptual-Cognitive Memory in Vision-Language-Action Models for Robotic Manipulation | Embodied VLA Research | ICLR 2026 | [shihao1895/MemoryVLA](https://github.com/shihao1895/MemoryVLA) <br> ![GitHub stars](https://badgen.net/github/stars/shihao1895/MemoryVLA?icon=github) |
-
 ### World-Action Models & Policy Learning
 
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
@@ -401,7 +384,6 @@
 | 2026.01 | Causal World Modeling for Robot Control | Embodied World Models | arXiv | - |
 | 2024.02 | Unleashing Large-Scale Video Generative Pre-training for Visual Robot Manipulation (UniSim) | UC Berkeley / Google DeepMind | ICLR 2024 | - |
 | 2023.11 | Learning Universal Policies via Text-Guided Video Generation (UniPi) | UC Berkeley / Google DeepMind | NeurIPS 2023 | - |
-
 <br>
 
 ---
@@ -427,7 +409,6 @@
 | 2025.01 | [Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG](https://arxiv.org/abs/2501.09136) | Southeast University / Nanjing University / UGA / Alibaba | arXiv | - |
 | 2024.12 | [Personalized Multimodal Large Language Models: A Survey](https://arxiv.org/abs/2412.02142) | Adobe Research / UCSD / Salesforce / Amazon / Rochester | arXiv | - |
 | 2024.10 | [Personalization of Large Language Models: A Survey](https://arxiv.org/abs/2411.00027) | Adobe Research / UCSD / Salesforce / Amazon | arXiv | - |
-
 <br>
 
 ---
@@ -470,7 +451,6 @@
 | 2024.07 | [LongLaMP: A Benchmark for Personalized Long-form Text Generation](https://arxiv.org/abs/2407.11016) | Adobe Research / UMass Amherst / University of Oregon | arXiv | [Hugging Face Dataset](https://huggingface.co/datasets/LongLaMP/LongLaMP) |
 | 2024.02 | [Evaluating Very Long-Term Conversational Memory of LLM Agents (LoCoMo)](https://arxiv.org/abs/2402.17753) | UNC Chapel Hill / Snap Inc. | ACL 2024 | [snap-research/locomo](https://github.com/snap-research/locomo) <br> ![GitHub stars](https://badgen.net/github/stars/snap-research/locomo?icon=github) |
 | 2023.04 | [LaMP: When Large Language Models Meet Personalization](https://arxiv.org/abs/2304.11406) | UMass Amherst / Google Research | ACL 2024 | [LaMP-Benchmark/LaMP](https://github.com/LaMP-Benchmark/LaMP) <br> ![GitHub stars](https://badgen.net/github/stars/LaMP-Benchmark/LaMP?icon=github) |
-
 <br>
 
 ---

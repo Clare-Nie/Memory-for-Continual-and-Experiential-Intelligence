@@ -440,6 +440,8 @@
         }
       }
 
+      allPapers.sort((a, b) => b.date.localeCompare(a.date));
+
       document.getElementById('stat-papers').textContent = allPapers.length;
       document.getElementById('stat-repos').textContent = allPapers.filter(p => Boolean(p.github)).length;
       const years = allPapers.map(p => parseInt(p.year, 10)).filter(y => !isNaN(y));
@@ -584,6 +586,8 @@
           p.subtrack.toLowerCase().includes(query);
         return matchPart && matchMod && matchQuery;
       });
+
+      filtered.sort((a, b) => b.date.localeCompare(a.date));
 
       const partObj = PARTS.find(pt => pt.id === activePart);
       const modObj = MODULE_META.find(m => m.id === activeModule);
