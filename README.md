@@ -477,4 +477,4 @@
 
 ## 📝 Notes & Contributing
 
-If we missed any relevant work across foundational architectures, parametric memory, personalization, multimodal/streaming agents, continual learning, VLA, or world models, please feel free to open an issue or submit a pull request.
+If we missed any relevant work on memory, please feel free to open an issue or submit a pull request.
