@@ -81,12 +81,15 @@
 
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026.11 | [State Space Attention: Learning Context-Dependent Memory Retention (SSA)](https://arxiv.org/abs/2611.33625) | Harvard University | arXiv | [Ege-Cakar/State-Space-Attention](https://github.com/Ege-Cakar/State-Space-Attention) <br> ![GitHub stars](https://badgen.net/github/stars/Ege-Cakar/State-Space-Attention?icon=github) |
+| 2026.11 | [HeadMem: Turning an LLM's Retrieval Heads into a Compact Memory for Later Question](https://arxiv.org/abs/2611.41395) | CUHK / BUPT | arXiv | - |
 | 2026.09 | [Memory Attention](https://arxiv.org/abs/2609.28399) | Separable Memory Research | arXiv | - |
 | 2026.09 | [HySparse2: Hybrid Sparse Attention in MiMo-V3](https://arxiv.org/abs/2609.26368) | Xiaomi MiMo | arXiv | - |
 | 2026.09 | DeepSeek-V4.1-Flash (Pure CSA2, CED, 196B Engram & SWA Bounded Replay) | DeepSeek-AI | Technical Report | - |
 | 2026.08 | [Qwen3.8-Flash-Next (QSA & Decoupled N-gram Embedding)](https://arxiv.org/abs/2608.30320) | Qwen Team | arXiv | - |
 | 2026.07 | [DSpark: Speculative Decoding for Long-Context Serving](https://arxiv.org/abs/2607.05147) | DeepSeek-AI | arXiv | - |
 | 2026.06 | [DeepSeek-V4: CSA2 Sparse Attention](https://arxiv.org/abs/2606.19348) | DeepSeek-AI | arXiv | - |
+| 2026.06 | [MiniMax Sparse Attention (MSA)](https://arxiv.org/abs/2606.13392) | MiniMax | arXiv | [MiniMax-AI/MSA](https://github.com/MiniMax-AI/MSA) <br> ![GitHub stars](https://badgen.net/github/stars/MiniMax-AI/MSA?icon=github) |
 | 2026.06 | [FlashMemory-DeepSeek-V4: Lightning Index Ultra-Long Context via Lookahead Sparse Attention](https://arxiv.org/abs/2606.09079) | Tencent / HKUST(GZ) / Tsinghua University | arXiv | [libertywing/FlashMemory-Deepseek-V4](https://github.com/libertywing/FlashMemory-Deepseek-V4) <br> ![GitHub stars](https://badgen.net/github/stars/libertywing/FlashMemory-Deepseek-V4?icon=github) |
 | 2026.03 | [HiSA: Hierarchical Sparse Indexing for Long-Context Attention](https://arxiv.org/abs/2603.28458) | Peking University / Xiaohongshu | COLM 2026 | - |
 | 2026.03 | [MSA: Memory Sparse Attention for Efficient End-to-End Memory Model Scaling to 100M Tokens](https://arxiv.org/abs/2603.23516) | EverMind AI | arXiv | [EverMind-AI/MSA](https://github.com/EverMind-AI/MSA) <br> ![GitHub stars](https://badgen.net/github/stars/EverMind-AI/MSA?icon=github) |
@@ -122,6 +125,8 @@
 
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026.10 | [MemT-1.0: Towards Memory-Native Evolution](https://arxiv.org/abs/2610.26825) | MemTensor / NVIDIA | arXiv | [MemTensor/MemT-1.0](https://github.com/MemTensor/MemT-1.0) <br> ![GitHub stars](https://badgen.net/github/stars/MemTensor/MemT-1.0?icon=github) |
+| 2026.08 | [LiveMem: Maintaining Memory State Continuity in Long-Running LLM Inference](https://arxiv.org/abs/2608.02515) | NatureSelect.AI / SUSTech / Xidian University | arXiv | [cafeii/LiveMem](https://github.com/cafeii/LiveMem) <br> ![GitHub stars](https://badgen.net/github/stars/cafeii/LiveMem?icon=github) |
 | 2026.07 | [Metis: Memory Foundation Model](https://arxiv.org/abs/2607.26760) | Foundation Model Research | arXiv | - |
 | 2026.05 | [δ-mem: Efficient Online Memory for Large Language Models](https://arxiv.org/abs/2605.12357) | SUTD / DeCLaRe Lab | arXiv | [declare-lab/delta-Mem](https://github.com/declare-lab/delta-Mem) <br> ![GitHub stars](https://badgen.net/github/stars/declare-lab/delta-Mem?icon=github) |
 | 2026.05 | Mela: Test-Time Memory Consolidation based on Transformation Hypothesis | Test-Time Memory Research | arXiv | - |
@@ -185,6 +190,7 @@
 
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026.11 | [PRISM: A Personalized Dual-Memory Self-Evolving Framework](https://arxiv.org/abs/2611.41123) | Nanjing University / Jiutian Research | arXiv | - |
 | 2026.11 | [HyperHarness: Learning to Generate Personalized Agent Harnesses from User Histories](https://arxiv.org/abs/2611.29062) | University of Notre Dame / UC Santa Barbara / Microsoft | arXiv | [TamSiuhin/hyperharness-code](https://github.com/TamSiuhin/hyperharness-code) <br> ![GitHub stars](https://badgen.net/github/stars/TamSiuhin/hyperharness-code?icon=github) |
 | 2026.11 | [Deep Personalization: Continuous Context Observation for Local Proactive Agents (Coco)](https://arxiv.org/abs/2611.13457) | NVIDIA / Stanford / MIT / OpenAI | arXiv | [collaborative-agents/coco](https://github.com/collaborative-agents/coco) <br> ![GitHub stars](https://badgen.net/github/stars/collaborative-agents/coco?icon=github) |
 | 2026.11 | [Pro-Memory: Prospective Memory for Proactive LLM Agents](https://arxiv.org/abs/2611.05731) | UIUC / UIC / IBM Research | arXiv | - |
@@ -436,6 +442,7 @@
 
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026.11 | [OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory](https://arxiv.org/abs/2611.41580) | Tsinghua University / Alibaba Tongyi Lab / Nanjing University | arXiv | [jshmshijh/OmniMemBench](https://github.com/jshmshijh/OmniMemBench) <br> ![GitHub stars](https://badgen.net/github/stars/jshmshijh/OmniMemBench?icon=github) |
 | 2026.10 | [ProactEgoMem: Benchmarking Proactive Memory in Streaming Egocentric Video](https://arxiv.org/abs/2610.30089) | LMU Munich / Google / Stanford | arXiv | [Project Page](https://proactegomem.github.io/) |
 | 2026.09 | [Foundations of Proactive Agents: Principles, Technical Layers, and Proactivity-Gym](https://arxiv.org/abs/2609.37267) | KAIST / University of Minnesota | arXiv | - |
 | 2026.05 | [VitaBench 2.0: Evaluating Personalized and Proactive Agents in Long-Term User Interactions](https://arxiv.org/abs/2605.27141) | Meituan LongCat / NUS / USTC | arXiv | [meituan-longcat/VitaBench-2.0](https://github.com/meituan-longcat/VitaBench-2.0) <br> ![GitHub stars](https://badgen.net/github/stars/meituan-longcat/VitaBench-2.0?icon=github) |
