@@ -64,6 +64,10 @@
 
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026.12 | [E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries](https://arxiv.org/abs/2612.05645) | HKUST / PolyU | arXiv | - |
+| 2026.11 | [MIRIX-2.0: Multi-Agent Memory System](https://arxiv.org/abs/2611.12068) | MIRIX AI | arXiv | [Mirix-AI/MIRIX](https://github.com/Mirix-AI/MIRIX) <br> ![GitHub stars](https://badgen.net/github/stars/Mirix-AI/MIRIX?icon=github) |
+| 2026.11 | [Can LLM Agents Organize Their Own Memory? (SoMem)](https://arxiv.org/abs/2611.11929) | CityU HK / Tencent Jarvis Lab | arXiv | [Qi202/SoMem](https://github.com/Qi202/SoMem) <br> ![GitHub stars](https://badgen.net/github/stars/Qi202/SoMem?icon=github) |
+| 2026.09 | [Just-In-Time Agent Memory with Runtime Agentic Research (GAM)](https://arxiv.org/abs/2609.34385) | BAAI / Peking University / PolyU | arXiv | [VectorSpaceLab/general-agentic-memory](https://github.com/VectorSpaceLab/general-agentic-memory) <br> ![GitHub stars](https://badgen.net/github/stars/VectorSpaceLab/general-agentic-memory?icon=github) |
 | 2026.07 | [Remember When It Matters: Proactive Memory Agent for Long-Horizon Agents (SETA)](https://arxiv.org/abs/2607.08716) | Meta AI | arXiv | [yifannnwu/proactive-memory-agent](https://github.com/yifannnwu/proactive-memory-agent) <br> ![GitHub stars](https://badgen.net/github/stars/yifannnwu/proactive-memory-agent?icon=github) |
 | 2026.05 | [Belief Memory: Agent Memory Under Partial Observability](https://arxiv.org/abs/2605.05583) | MBZUAI / RIKEN AIP / UT Austin / Wuhan University | arXiv | - |
 | 2026.05 | [MemFlow: Intent-Driven Memory Orchestration for Small Language Model Agents](https://arxiv.org/abs/2605.03312) | New Jersey Institute of Technology | arXiv | - |
@@ -71,6 +75,7 @@
 | 2026.04 | [HeLa-Mem: Hebbian Learning and Associative Memory for LLM Agents](https://arxiv.org/abs/2604.16839) | HKUST | arXiv | [ReinerBRO/HeLa-Mem](https://github.com/ReinerBRO/HeLa-Mem) <br> ![GitHub stars](https://badgen.net/github/stars/ReinerBRO/HeLa-Mem?icon=github) |
 | 2026.01 | [EverMemOS: A Self-Organizing Memory Operating System for Structured Long-Horizon Reasoning](https://arxiv.org/abs/2601.02163) | EverMind AI | arXiv | [EverMind-AI/EverMemOS](https://github.com/EverMind-AI/EverMemOS) <br> ![GitHub stars](https://badgen.net/github/stars/EverMind-AI/EverMemOS?icon=github) |
 | 2026.01 | [SimpleMem: Efficient Lifelong Memory for LLM Agents](https://arxiv.org/abs/2601.02553) | AIMing Lab | arXiv | [aiming-lab/SimpleMem](https://github.com/aiming-lab/SimpleMem) <br> ![GitHub stars](https://badgen.net/github/stars/aiming-lab/SimpleMem?icon=github) |
+| 2025.12 | [Hindsight is 20/20: Building Agent Memory that Retains, Recalls, and Reflects](https://arxiv.org/abs/2512.12818) | Vectorize.io / Virginia Tech | arXiv | [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight) <br> ![GitHub stars](https://badgen.net/github/stars/vectorize-io/hindsight?icon=github) |
 | 2025.10 | [LightMem: Lightweight and Efficient Memory-Augmented Generation](https://arxiv.org/abs/2510.18866) | ZJUNLP | ICLR 2026 | [zjunlp/LightMem](https://github.com/zjunlp/LightMem) <br> ![GitHub stars](https://badgen.net/github/stars/zjunlp/LightMem?icon=github) |
 | 2025.06 | [Memory OS of AI Agent](https://arxiv.org/abs/2506.06326) | MemoryOS Team | EMNLP 2025 | - |
 | 2025.04 | [Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory](https://arxiv.org/abs/2504.19413) | Mem0 | arXiv | [mem0ai/mem0](https://github.com/mem0ai/mem0) <br> ![GitHub stars](https://badgen.net/github/stars/mem0ai/mem0?icon=github) |
@@ -102,14 +107,17 @@
 
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026.11 | [The Components of Agent Memory (Anthropic: Sleep-Time Dreaming & Hierarchical Notes)](https://www.anthropic.com/research/components-of-agent-memory) | Anthropic | Research Blog | - |
 | 2026.10 | [Claude Duet: Proactive Cloud Agent & Unified Editable Memory](https://claude.com/resources/articles/claude-duet) | Anthropic | Product System | - |
 | 2026.09 | [OpenAI Dots (Always-On Cloud Agents powered by GPT-6 Astra)](https://openai.com/index/introducing-dots/) | OpenAI | Product System | - |
 | 2026.09 | [Meta Muse (Secure VM, Active Focus & Active Memory)](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/) | Meta | Product System | - |
 | 2026.07 | [Instinct AI (No-Interface Proactive Personal Agent over Messaging)](https://instinct.com/) | Spear Street Technology | Product System | - |
 | 2026.06 | ChatGPT Memory Synthesis System (Dreaming V3) | OpenAI | Product System | - |
 | 2026.02 | Claude Code Persistent Auto-Memory & Cowork Scheduled Tasks | Anthropic | Product System | - |
+| 2026.02 | [Letta Code: Stateful Coding Agents with MemFS & Sleep-Time Dreaming](https://github.com/letta-ai/letta-code) | Letta | Open Source | [letta-ai/letta-code](https://github.com/letta-ai/letta-code) <br> ![GitHub stars](https://badgen.net/github/stars/letta-ai/letta-code?icon=github) |
 | 2026.01 | Google Gemini Personal Intelligence & Cross-App Memory | Google | Product System | - |
 | 2026.01 | OpenAI Codex Two-Tier Codebase & Selection-Diff Memory | OpenAI | Product System | - |
+| 2026.01 | [OpenViking: The Context Database for AI Agents (Hierarchical L0/L1/L2 Filesystem)](https://github.com/volcengine/OpenViking) | ByteDance Volcengine | Open Source | [volcengine/OpenViking](https://github.com/volcengine/OpenViking) <br> ![GitHub stars](https://badgen.net/github/stars/volcengine/OpenViking?icon=github) |
 | 2025.11 | OpenClaw Markdown-first Hybrid Retrieval & Heartbeat Active Memory | OpenClaw | Open Source | - |
 | 2025.09 | ChatGPT Pulse Proactive Asynchronous Morning Briefs | OpenAI | Product System | - |
 | 2025.01 | Cognee, Zep (Graphiti), Graphlit & Supermemory Multimodal Context Platforms | Industry Ecosystem | Production Infra | - |
@@ -259,6 +267,7 @@
 
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026.11 | [Jetriever: Shifting Agent Memory Retrieval from Similarity to Utility](https://arxiv.org/abs/2611.21478) | USTC | arXiv | [imlrz/Jetriever](https://github.com/imlrz/Jetriever) <br> ![GitHub stars](https://badgen.net/github/stars/imlrz/Jetriever?icon=github) |
 | 2026.06 | SAG: SQL-Retrieval Augmented Generation with Query-Time Dynamic Hyperedges | Graph & SQL Memory Research | arXiv | - |
 | 2026.05 | [MemReranker: Reasoning-Aware Reranking for Agent Memory Retrieval](https://arxiv.org/abs/2605.06132) | MemTensor / China Telecom / SJTU | arXiv | [MemTensor/MemOS](https://github.com/MemTensor/MemOS) <br> ![GitHub stars](https://badgen.net/github/stars/MemTensor/MemOS?icon=github) |
 | 2026.05 | [An Agent-Oriented Pluggable Experience-RAG Skill for Experience-Driven Retrieval Strategy Orchestration](https://arxiv.org/abs/2605.03989) | Macao Polytechnic University | arXiv | - |
