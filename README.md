@@ -296,6 +296,7 @@
 
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026.12 | [Mem-∞: Test-time Evolving Memory Embedding Models](https://arxiv.org/abs/2612.05129) | National University of Singapore / EverMind AI | arXiv | - |
 | 2026.06 | EvoEmbedding: Evolvable Representations for Long-Context Retrieval and Agentic Memory | Retrieval Memory Research | arXiv | - |
 | 2026.05 | [LatentRAG: Latent Reasoning and Retrieval for Efficient Agentic RAG](https://arxiv.org/abs/2605.06285) | SJTU / SII / Shanghai AI Laboratory | arXiv | - |
 | 2026.04 | [Retrieval as Generation: A Unified Framework with Self-Triggered Information Planning](https://arxiv.org/abs/2604.11407) | WisdomShell | arXiv | [WisdomShell/GRIP](https://github.com/WisdomShell/GRIP) <br> ![GitHub stars](https://badgen.net/github/stars/WisdomShell/GRIP?icon=github) |
