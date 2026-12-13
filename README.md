@@ -107,10 +107,15 @@
 
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026.11 | [MemoraX: Unified Long-Horizon Memory & Coding Memory (#1 All 3 Tracks, AML Cycle 2)](https://www.memoraxai.com/) | MemoraX AI | Product / Open Source | [memorax-ai/memorax-code](https://github.com/memorax-ai/memorax-code) <br> ![GitHub stars](https://badgen.net/github/stars/memorax-ai/memorax-code?icon=github) |
+| 2026.11 | [AIDBS-Groundata: Enterprise Agentic Textual & Coding Memory (#2 Textual, AML Cycle 2)](https://aidbs.console.aliyun.com/) | Alibaba Cloud DMS | Product System | - |
+| 2026.11 | [Resurface: Long-Context Conversation Memory (#1 Open-Source Textual, AML Cycle 2)](https://github.com/lilysttail/Resurface) | AML Cycle 2 #1 | Open Source | [lilysttail/Resurface](https://github.com/lilysttail/Resurface) <br> ![GitHub stars](https://badgen.net/github/stars/lilysttail/Resurface?icon=github) |
+| 2026.11 | [InsightMem: Hybrid Coding Agent Memory (#1 Open-Source Coding, AML Cycle 2)](https://github.com/Kline-song/InsightMem) | AML Cycle 2 #1 | Open Source | [Kline-song/InsightMem](https://github.com/Kline-song/InsightMem) <br> ![GitHub stars](https://badgen.net/github/stars/Kline-song/InsightMem?icon=github) |
 | 2026.11 | [The Components of Agent Memory (Anthropic: Sleep-Time Dreaming & Hierarchical Notes)](https://www.anthropic.com/research/components-of-agent-memory) | Anthropic | Research Blog | - |
 | 2026.10 | [Claude Duet: Proactive Cloud Agent & Unified Editable Memory](https://claude.com/resources/articles/claude-duet) | Anthropic | Product System | - |
 | 2026.09 | [OpenAI Dots (Always-On Cloud Agents powered by GPT-6 Astra)](https://openai.com/index/introducing-dots/) | OpenAI | Product System | - |
 | 2026.09 | [Meta Muse (Secure VM, Active Focus & Active Memory)](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/) | Meta | Product System | - |
+| 2026.07 | [Trail-Code: Shared Codebase & Team Decision Memory for Coding Agents](https://trailhq.com/trail-code) | TrailHQ | Open Source | [trailhq/Trail-Code](https://github.com/trailhq/Trail-Code) <br> ![GitHub stars](https://badgen.net/github/stars/trailhq/Trail-Code?icon=github) |
 | 2026.07 | [Instinct AI (No-Interface Proactive Personal Agent over Messaging)](https://instinct.com/) | Spear Street Technology | Product System | - |
 | 2026.06 | ChatGPT Memory Synthesis System (Dreaming V3) | OpenAI | Product System | - |
 | 2026.02 | Claude Code Persistent Auto-Memory & Cowork Scheduled Tasks | Anthropic | Product System | - |
@@ -118,8 +123,10 @@
 | 2026.01 | Google Gemini Personal Intelligence & Cross-App Memory | Google | Product System | - |
 | 2026.01 | OpenAI Codex Two-Tier Codebase & Selection-Diff Memory | OpenAI | Product System | - |
 | 2026.01 | [OpenViking: The Context Database for AI Agents (Hierarchical L0/L1/L2 Filesystem)](https://github.com/volcengine/OpenViking) | ByteDance Volcengine | Open Source | [volcengine/OpenViking](https://github.com/volcengine/OpenViking) <br> ![GitHub stars](https://badgen.net/github/stars/volcengine/OpenViking?icon=github) |
+| 2026.01 | [EverOS: Portable Local-First, Markdown-Native & Self-Evolving Memory Layer](https://evermind.ai/everos) | EverMind AI | Open Source | [EverMind-AI/EverOS](https://github.com/EverMind-AI/EverOS) <br> ![GitHub stars](https://badgen.net/github/stars/EverMind-AI/EverOS?icon=github) |
 | 2025.11 | OpenClaw Markdown-first Hybrid Retrieval & Heartbeat Active Memory | OpenClaw | Open Source | - |
 | 2025.09 | ChatGPT Pulse Proactive Asynchronous Morning Briefs | OpenAI | Product System | - |
+| 2025.07 | [memU: Cross-Agent Personal Memory Infrastructure](https://memu.pro) | NevaMind AI | Open Source | [NevaMind-AI/memU](https://github.com/NevaMind-AI/memU) <br> ![GitHub stars](https://badgen.net/github/stars/NevaMind-AI/memU?icon=github) |
 | 2025.01 | Cognee, Zep (Graphiti), Graphlit & Supermemory Multimodal Context Platforms | Industry Ecosystem | Production Infra | - |
 <br>
 
@@ -141,9 +148,12 @@
 | 2026.05 | Mem-W: Latent Memory-Native GUI Agents | Agentic GUI Research | arXiv | - |
 | 2026.02 | Memory Caching: RNNs with Growing Memory | Google Research | arXiv | - |
 | 2026.02 | LycheeMemory: Dynamic Long Context Reasoning over Compressed Memory via End-to-End RL | RL & Long-Context Research | arXiv | - |
+| 2025.12 | [End-to-End Test-Time Training for Long Context (TTT-E2E)](https://arxiv.org/abs/2512.23675) | NVIDIA / Stanford / UCSD / Astera | arXiv | - |
 | 2025.12 | [Nested Learning: The Illusion of Deep Learning Architectures](https://arxiv.org/abs/2512.24695) | Google Research | NeurIPS 2025 | - |
+| 2025.05 | [ATLAS: Learning to Optimally Memorize the Context at Test Time](https://arxiv.org/abs/2505.23735) | Google Research | ICML 2026 | - |
 | 2025.05 | Test-Time Regression: A Unifying Framework for Designing Sequence Models with Associative Memory | Sequence Modeling Research | arXiv | - |
 | 2025.05 | Test-Time Training Done Right | Test-Time Training Research | arXiv | - |
+| 2025.04 | [Sleep-time Compute: Beyond Inference Scaling at Test-time](https://arxiv.org/abs/2504.13171) | UC Berkeley / Letta | arXiv | [letta-ai/sleep-time-compute](https://github.com/letta-ai/sleep-time-compute) <br> ![GitHub stars](https://badgen.net/github/stars/letta-ai/sleep-time-compute?icon=github) |
 | 2025.01 | [Titans: Learning to Memorize at Test Time](https://arxiv.org/abs/2501.00663) | Google Research | NeurIPS 2025 | - |
 | 2024.07 | [Learning to (Learn at Test Time): RNNs with Expressive Hidden States (TTT)](https://arxiv.org/abs/2407.04620) | Stanford / UCSD / UC Berkeley / Meta | ICML 2025 | - |
 | 2024.06 | Parallelizing Linear Transformers with the Delta Rule over Sequence Length (DeltaNet) | Linear Attention Research | NeurIPS 2024 | - |
@@ -152,10 +162,13 @@
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
 | :--- | :--- | :--- | :--- | :--- |
 | 2026.11 | [**MemOnce**: A Scalable Native Memory Architecture for Large Language Models](https://clare-nie.github.io/MemOnce) | Nanjing University | Preprint | [**Clare-Nie/MemOnce**](https://clare-nie.github.io/MemOnce) |
+| 2026.10 | [Memorilla: Latent Semantic Memory for LLMs](https://arxiv.org/abs/2610.21375) | Stanford University (SNAP) | arXiv | [snap-stanford/memorilla](https://github.com/snap-stanford/memorilla) <br> ![GitHub stars](https://badgen.net/github/stars/snap-stanford/memorilla?icon=github) |
 | 2026.05 | MEMO: Memory as a Model | Parametric Memory Research | arXiv | - |
 | 2026.05 | Mem-π: Adaptive Memory through Learning When and What to Generate | Generative Memory Policy | arXiv | - |
+| 2026.02 | [Doc-to-LoRA: Learning to Instantly Internalize Contexts](https://arxiv.org/abs/2602.15902) | Sakana AI | arXiv | [SakanaAI/doc-to-lora](https://github.com/SakanaAI/doc-to-lora) <br> ![GitHub stars](https://badgen.net/github/stars/SakanaAI/doc-to-lora?icon=github) |
 | 2026.02 | [Locas: Your Models are Principled Initializers of Locally-Supported Parametric Memories](https://arxiv.org/abs/2602.05085) | Tencent | arXiv | - |
 | 2026.01 | [FlashMem: Distilling Intrinsic Latent Memory via Computation Reuse](https://arxiv.org/abs/2601.05505) | Beihang University | arXiv | - |
+| 2025.10 | [Continual Learning via Sparse Memory Finetuning](https://arxiv.org/abs/2510.15103) | Meta FAIR | arXiv | - |
 | 2025.09 | [MemGen: Weaving Generative Latent Memory for Self-Evolving Agents](https://arxiv.org/abs/2509.24704) | National University of Singapore | ICLR 2026 | [KANABOON1/MemGen](https://github.com/KANABOON1/MemGen) <br> ![GitHub stars](https://badgen.net/github/stars/KANABOON1/MemGen?icon=github) |
 | 2025.03 | [AI-native Memory 2.0: Second Me](https://arxiv.org/abs/2503.08102) | Mindverse AI | arXiv | [Mindverse/Second-Me](https://github.com/Mindverse/Second-Me) <br> ![GitHub stars](https://badgen.net/github/stars/Mindverse/Second-Me?icon=github) |
 | 2025.02 | [M+: Extending MemoryLLM with Scalable Long-Term Memory](https://arxiv.org/abs/2502.00592) | UC San Diego / MIT-IBM Watson AI Lab / IBM Research / Amazon | ICML 2025 | [wangyu-ustc/MemoryLLM](https://github.com/wangyu-ustc/MemoryLLM) <br> ![GitHub stars](https://badgen.net/github/stars/wangyu-ustc/MemoryLLM?icon=github) |
@@ -239,6 +252,7 @@
 
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026.11 | [Khipu (结绳): Verbatim-Storage Multimodal Memory (#1 Open-Source Multimodal, AML Cycle 2)](https://github.com/Lv999APTITUDE/khipu) | AML Cycle 2 #1 | Open Source | [Lv999APTITUDE/khipu](https://github.com/Lv999APTITUDE/khipu) <br> ![GitHub stars](https://badgen.net/github/stars/Lv999APTITUDE/khipu?icon=github) |
 | 2026.07 | **Light-Omni**: Reflex over Reasoning in Agentic Video Understanding with Long-Term Memory | Nanjing University | arXiv | - |
 | 2025.12 | [WorldMM: Dynamic Multimodal Memory Agent for Long Video Reasoning](https://arxiv.org/abs/2512.02425) | Long Video Memory Research | arXiv | [wgcyeo/WorldMM](https://github.com/wgcyeo/WorldMM) <br> ![GitHub stars](https://badgen.net/github/stars/wgcyeo/WorldMM?icon=github) |
 | 2025.12 | [MemVerse: Multimodal Memory for Lifelong Learning Agents](https://arxiv.org/abs/2512.03627) | Shanghai AI Laboratory | arXiv | [KnowledgeXLab/MemVerse](https://github.com/KnowledgeXLab/MemVerse) <br> ![GitHub stars](https://badgen.net/github/stars/KnowledgeXLab/MemVerse?icon=github) |
@@ -252,6 +266,7 @@
 | 2026.11 | [Higgs Realtime Duplex: Proactive Streaming Interaction & Async Agent Delegation](https://www.boson.ai/blog/higgs-realtime-duplex) | Boson AI | Technical Blog | - |
 | 2026.09 | [Realtime-Venus: Decoupling Interaction Loop and Capability Loop with Long-Video Memory](https://arxiv.org/abs/2609.13814) | Streaming Agent Research | arXiv | - |
 | 2026.09 | [Gander: Cerebellum-Brain Collaboration for Asynchronous Omni-Interaction](https://arxiv.org/abs/2609.08977) | Omni-Interaction Research | arXiv | [Project Page](https://omni-interaction-gander.github.io/Omni-Interaction-Agent/) |
+| 2026.08 | [VoiceMem: Streaming Dual-Brain Memory for Real-Time Interaction](https://arxiv.org/abs/2608.26005) | Tsinghua University | arXiv | [xzf-thu/VoiceMem](https://github.com/xzf-thu/VoiceMem) <br> ![GitHub stars](https://badgen.net/github/stars/xzf-thu/VoiceMem?icon=github) |
 | 2026.07 | [Lychee-FD: Shallow Shared Perception and Deep Parameter Separation for Full-Duplex Speech](https://arxiv.org/abs/2607.06540) | HITsz-TMG | ACL 2026 Outstanding | [HITsz-TMG/Lychee-FD](https://github.com/HITsz-TMG/Lychee-FD) <br> ![GitHub stars](https://badgen.net/github/stars/HITsz-TMG/Lychee-FD?icon=github) |
 | 2026.06 | [Wan-Streamer: End-to-End Streaming Audio-Video Input & Output via Thinker-Performer](https://arxiv.org/abs/2606.25041) | Streaming Generation Research | arXiv | [Project Page](https://www.wan-streamer.com/v0.1/) |
 | 2026.04 | [MiniCPM-o 4.5: Omni-Flow Unified Timeline for Full-Duplex Streaming](https://arxiv.org/abs/2604.27393) | OpenBMB | arXiv | [OpenBMB/MiniCPM-V](https://github.com/OpenBMB/MiniCPM-V) <br> ![GitHub stars](https://badgen.net/github/stars/OpenBMB/MiniCPM-V?icon=github) |
@@ -306,6 +321,7 @@
 
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026.11 | [StreamEmbed: Real-Time Indexing from Pixels for Screenshot Retrieval](https://arxiv.org/abs/2611.18516) | UC Berkeley / Seoul National University | arXiv | - |
 | 2026.05 | [OmniRetriever: Any-to-Any Audio-Video-Text Retrieval via Fusion-as-Teacher Distillation](https://arxiv.org/abs/2605.26641) | UIUC / Meta | arXiv | - |
 | 2026.04 | [MMEB-V3: Measuring the Performance Gaps of Omni-Modality Embedding Models](https://arxiv.org/abs/2604.23321) | CMU / Google DeepMind / TIGER-Lab / Waterloo | arXiv | [MMEB Leaderboard](https://huggingface.co/spaces/TIGER-Lab/MMEB-Leaderboard) |
 | 2025.10 | [Omni-Embed-Nemotron: A Unified Multimodal Retrieval Model for Text, Image, Audio, and Video](https://arxiv.org/abs/2510.03458) | NVIDIA | arXiv | [nvidia/omni-embed-nemotron-3b](https://huggingface.co/nvidia/omni-embed-nemotron-3b) |
@@ -326,6 +342,8 @@
 
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026.10 | [Memory-Centric Continual Learning for AI Agents (MCCL)](https://arxiv.org/abs/2610.29357) | Continual Learning Research | arXiv | - |
+| 2026.05 | [Learning, Fast and Slow: Towards LLMs That Adapt Continually](https://arxiv.org/abs/2605.12484) | UC Berkeley | arXiv | - |
 | 2026.05 | [EvolveMem: Continually Evolving Retrievers via AutoResearch](https://arxiv.org/abs/2605.13941) | Evolving Memory Research | arXiv | - |
 | 2026.04 | Remember Me, Refine Me: A Dynamic Procedural Memory Framework for Experience-Driven Agent Evolution (ReMe) | Procedural Memory Research | arXiv | - |
 | 2026.03 | [AutoSkill: Experience-Driven Lifelong Learning via Skill Self-Evolution](https://arxiv.org/abs/2603.01145) | East China Normal University / Shanghai AI Laboratory | arXiv | [ECNU-ICALK/AutoSkill](https://github.com/ECNU-ICALK/AutoSkill) <br> ![GitHub stars](https://badgen.net/github/stars/ECNU-ICALK/AutoSkill?icon=github) |
@@ -397,6 +415,7 @@
 
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026.12 | [LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning](https://arxiv.org/abs/2612.03534) | Stanford University | arXiv | - |
 | 2026.06 | Qwen-RobotWorld Technical Report: Unifying Embodied World Modeling through Language-Conditioned Video Generation | Qwen Team | arXiv | - |
 | 2026.06 | Qwen-RobotManip Technical Report: Alignment Unlocks Scale for Robotic Manipulation Foundation Models | Qwen Team | arXiv | - |
 | 2026.06 | Qwen-RobotNav Technical Report: A Scalable Navigation Model Designed for an Agentic Navigation System | Qwen Team | arXiv | - |
@@ -452,6 +471,7 @@
 
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026.11 | [Agent Memory Leaderboard (AML Cycle 2): Standardized Evaluation for Textual, Coding & Multimodal Memory](https://agentmemoryleaderboard.ai/) | CSIG / Nanjing University / Zhejiang University / Datawhale | Leaderboard | [AML-memory/agent-memory-leaderboard](https://github.com/AML-memory/agent-memory-leaderboard) <br> ![GitHub stars](https://badgen.net/github/stars/AML-memory/agent-memory-leaderboard?icon=github) |
 | 2026.11 | [OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory](https://arxiv.org/abs/2611.41580) | Tsinghua University / Alibaba Tongyi Lab / Nanjing University | arXiv | [jshmshijh/OmniMemBench](https://github.com/jshmshijh/OmniMemBench) <br> ![GitHub stars](https://badgen.net/github/stars/jshmshijh/OmniMemBench?icon=github) |
 | 2026.10 | [ProactEgoMem: Benchmarking Proactive Memory in Streaming Egocentric Video](https://arxiv.org/abs/2610.30089) | LMU Munich / Google / Stanford | arXiv | [Project Page](https://proactegomem.github.io/) |
 | 2026.09 | [Foundations of Proactive Agents: Principles, Technical Layers, and Proactivity-Gym](https://arxiv.org/abs/2609.37267) | KAIST / University of Minnesota | arXiv | - |
