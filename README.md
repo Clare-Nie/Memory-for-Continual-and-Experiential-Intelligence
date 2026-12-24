@@ -263,6 +263,7 @@
 
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026.12 | [**MiniSkydive**: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://arxiv.org/abs/2612.35593) | Nanjing University | arXiv | [**MiG-NJU/MiniSkydive**](https://github.com/MiG-NJU/MiniSkydive) <br> ![GitHub stars](https://badgen.net/github/stars/MiG-NJU/MiniSkydive?icon=github) |
 | 2026.11 | [Higgs Realtime Duplex: Proactive Streaming Interaction & Async Agent Delegation](https://www.boson.ai/blog/higgs-realtime-duplex) | Boson AI | Technical Blog | - |
 | 2026.09 | [Realtime-Venus: Decoupling Interaction Loop and Capability Loop with Long-Video Memory](https://arxiv.org/abs/2609.13814) | Streaming Agent Research | arXiv | - |
 | 2026.09 | [Gander: Cerebellum-Brain Collaboration for Asynchronous Omni-Interaction](https://arxiv.org/abs/2609.08977) | Omni-Interaction Research | arXiv | [Project Page](https://omni-interaction-gander.github.io/Omni-Interaction-Agent/) |
@@ -365,6 +366,7 @@
 
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026.12 | [Delta3R: Delta Memory for Streaming 3D Reconstruction](https://arxiv.org/abs/2612.31363) | CASIA / Tencent Hunyuan / Peking University / PolyU | arXiv | [Wang-pengfei/WorldMirror-3](https://github.com/Wang-pengfei/WorldMirror-3) <br> ![GitHub stars](https://badgen.net/github/stars/Wang-pengfei/WorldMirror-3?icon=github) |
 | 2026.07 | [AlayaWorld: Long-Horizon and Playable Video World Generation](https://arxiv.org/abs/2608.13492) | Shanda Alaya Lab | arXiv | [AlayaLab/AlayaWorld](https://github.com/AlayaLab/AlayaWorld) <br> ![GitHub stars](https://badgen.net/github/stars/AlayaLab/AlayaWorld?icon=github) |
 | 2026.07 | ABot-World-0: Infinite Interactive World Rollout on a Single Desktop GPU | Alibaba AMAP CV Lab | Technical Report | - |
 | 2026.07 | LingBot-World 2.0: Infinite Worlds with Versatile Interactions | Ant Robbyant | Technical Report | [Robbyant/lingbot-world-v2](https://github.com/Robbyant/lingbot-world-v2) <br> ![GitHub stars](https://badgen.net/github/stars/Robbyant/lingbot-world-v2?icon=github) |
