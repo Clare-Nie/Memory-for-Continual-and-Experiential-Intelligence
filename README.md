@@ -64,6 +64,7 @@
 
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026.12 | [Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents (MemoraX W1)](https://arxiv.org/abs/2612.37536) | MemoraX AI | arXiv | [memorax-ai](https://github.com/memorax-ai) |
 | 2026.12 | [E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries](https://arxiv.org/abs/2612.05645) | HKUST / PolyU | arXiv | - |
 | 2026.11 | [MIRIX-2.0: Multi-Agent Memory System](https://arxiv.org/abs/2611.12068) | MIRIX AI | arXiv | [Mirix-AI/MIRIX](https://github.com/Mirix-AI/MIRIX) <br> ![GitHub stars](https://badgen.net/github/stars/Mirix-AI/MIRIX?icon=github) |
 | 2026.11 | [Can LLM Agents Organize Their Own Memory? (SoMem)](https://arxiv.org/abs/2611.11929) | CityU HK / Tencent Jarvis Lab | arXiv | [Qi202/SoMem](https://github.com/Qi202/SoMem) <br> ![GitHub stars](https://badgen.net/github/stars/Qi202/SoMem?icon=github) |
