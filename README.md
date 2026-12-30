@@ -264,6 +264,7 @@
 
 | Date | Paper Title | Venue | Publication | GitHub / Stars |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026.12 | [**TickCUA**: A Real-Time Computer-Use Agent with 0.2M Parameters](https://arxiv.org/abs/2612.44286) | Sungguk Cha | arXiv | [Code and evaluation](https://huggingface.co/sungguk/TickCUA-0.2M) |
 | 2026.12 | [**MiniSkydive**: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://arxiv.org/abs/2612.35593) | Nanjing University | arXiv | [**MiG-NJU/MiniSkydive**](https://github.com/MiG-NJU/MiniSkydive) <br> ![GitHub stars](https://badgen.net/github/stars/MiG-NJU/MiniSkydive?icon=github) |
 | 2026.11 | [Higgs Realtime Duplex: Proactive Streaming Interaction & Async Agent Delegation](https://www.boson.ai/blog/higgs-realtime-duplex) | Boson AI | Technical Blog | - |
 | 2026.09 | [Realtime-Venus: Decoupling Interaction Loop and Capability Loop with Long-Video Memory](https://arxiv.org/abs/2609.13814) | Streaming Agent Research | arXiv | - |
